@@ -1,0 +1,3701 @@
+{
+ "version": "1.2",
+ "actualizado": "2026-12-23",
+ "nota": "Datos públicos del Mapa vivo de recursos de Mareas.",
+ "ambitos": {
+  "tarragona": {
+   "es": "Camp de Tarragona",
+   "ca": "Camp de Tarragona",
+   "en": "Camp de Tarragona"
+  },
+  "barcelona": {
+   "es": "Barcelona",
+   "ca": "Barcelona",
+   "en": "Barcelona"
+  },
+  "catalunya": {
+   "es": "Toda Cataluña",
+   "ca": "Tot Catalunya",
+   "en": "All of Catalonia"
+  },
+  "valencia": {
+   "es": "Comunitat Valenciana",
+   "ca": "Comunitat Valenciana",
+   "en": "Valencia region"
+  },
+  "andalucia": {
+   "es": "Andalucía",
+   "ca": "Andalusia",
+   "en": "Andalusia"
+  },
+  "estatal": {
+   "es": "Toda España",
+   "ca": "Tot l'Estat",
+   "en": "All of Spain"
+  },
+  "online": {
+   "es": "Online",
+   "ca": "En línia",
+   "en": "Online"
+  },
+  "paris": {
+   "es": "París",
+   "ca": "París",
+   "en": "Paris"
+  }
+ },
+ "temas": {
+  "vm": {
+   "es": "Violencia machista",
+   "ca": "Violència masclista",
+   "en": "Gender-based violence"
+  },
+  "vd": {
+   "es": "Violencia digital y seguridad",
+   "ca": "Violència digital i seguretat",
+   "en": "Digital violence and safety"
+  },
+  "odio": {
+   "es": "Discriminación y delitos de odio",
+   "ca": "Discriminació i delictes d'odi",
+   "en": "Discrimination and hate crime"
+  },
+  "anti": {
+   "es": "Antirracismo",
+   "ca": "Antiracisme",
+   "en": "Anti-racism"
+  },
+  "lgtb": {
+   "es": "LGTBIQA+",
+   "ca": "LGTBIQA+",
+   "en": "LGBTIQA+"
+  },
+  "ext": {
+   "es": "Extranjería y trámites",
+   "ca": "Estrangeria i tràmits",
+   "en": "Immigration and paperwork"
+  },
+  "lab": {
+   "es": "Empleo y derechos laborales",
+   "ca": "Feina i drets laborals",
+   "en": "Work and labour rights"
+  },
+  "viv": {
+   "es": "Vivienda",
+   "ca": "Habitatge",
+   "en": "Housing"
+  },
+  "sal": {
+   "es": "Salud y salud mental",
+   "ca": "Salut i salut mental",
+   "en": "Health and mental health"
+  },
+  "emp": {
+   "es": "Emprendimiento",
+   "ca": "Emprenedoria",
+   "en": "Entrepreneurship"
+  },
+  "cul": {
+   "es": "Cultura y espacios comunitarios",
+   "ca": "Cultura i espais comunitaris",
+   "en": "Culture and community spaces"
+  },
+  "jov": {
+   "es": "Juventud",
+   "ca": "Joventut",
+   "en": "Youth"
+  },
+  "fam": {
+   "es": "Maternidades y familias",
+   "ca": "Maternitats i famílies",
+   "en": "Mothers and families"
+  },
+  "fem": {
+   "es": "Feminismos y comunidad",
+   "ca": "Feminismes i comunitat",
+   "en": "Feminisms and community"
+  },
+  "fin": {
+   "es": "Financiación para colectivas",
+   "ca": "Finançament per a col·lectives",
+   "en": "Funding for groups"
+  }
+ },
+ "recursos": [
+  {
+   "id": "l-112",
+   "estado": "publicado",
+   "bloque": "ayuda",
+   "tipo": "linea",
+   "urgente": true,
+   "nombre": "112 · Emergencias",
+   "desc": {
+    "es": "Emergencias de cualquier tipo, cuando hay peligro ahora.",
+    "ca": "Emergències de qualsevol mena, quan hi ha perill ara.",
+    "en": "Any emergency, when there is danger right now."
+   },
+   "temas": [],
+   "ambito": "estatal",
+   "lugar": "",
+   "gratuito": "sí",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "112"
+   },
+   "horario": "24 h",
+   "fuente": "https://beteve.cat/societat/que-fer-violencia-genere-telefons-whatsapp/",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion",
+   "ayuda": "emer",
+   "ayudaOrden": 0
+  },
+  {
+   "id": "l-016",
+   "estado": "publicado",
+   "bloque": "ayuda",
+   "tipo": "linea",
+   "urgente": true,
+   "nombre": "016 · Atención a víctimas de violencia machista",
+   "desc": {
+    "es": "Información y asesoramiento ante cualquier violencia machista. Por teléfono, WhatsApp, chat o correo.",
+    "ca": "Informació i assessorament davant qualsevol violència masclista. Per telèfon, WhatsApp, xat o correu.",
+    "en": "Information and advice on any gender-based violence. By phone, WhatsApp, chat or email."
+   },
+   "temas": [
+    "vm"
+   ],
+   "ambito": "estatal",
+   "lugar": "",
+   "gratuito": "sí",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "016",
+    "whatsapp": "600 000 016",
+    "email": "016-online@igualdad.gob.es",
+    "web": "https://violenciagenero.igualdad.gob.es/"
+   },
+   "horario": "24 h",
+   "fuente": "https://violenciagenero.igualdad.gob.es/",
+   "comprobado": "2026-12-16",
+   "origen": "transcripcion",
+   "ayuda": "vm",
+   "ayudaOrden": 0
+  },
+  {
+   "id": "l-900900120",
+   "estado": "publicado",
+   "bloque": "ayuda",
+   "tipo": "linea",
+   "urgente": true,
+   "nombre": "900 900 120 · Línia d'atenció contra la violència masclista",
+   "desc": {
+    "es": "Teléfono de la Generalitat: gratuito, confidencial, 24 h y en 124 idiomas. No queda registrado en el móvil.",
+    "ca": "Telèfon de la Generalitat: gratuït, confidencial, 24 h i en 124 idiomes. No queda registrat al mòbil.",
+    "en": "Catalan Government line: free, confidential, 24/7, in 124 languages. It does not show on your phone bill."
+   },
+   "temas": [
+    "vm"
+   ],
+   "ambito": "catalunya",
+   "lugar": "",
+   "gratuito": "sí",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "900 900 120",
+    "email": "900900120@gencat.cat"
+   },
+   "horario": "24 h, 365 días",
+   "fuente": "https://www.3cat.cat/3catinfo/on-demanar-ajuda-si-es-pateix-violencia-masclista/noticia/2906284/",
+   "comprobado": "2026-12-19",
+   "origen": "transcripcion",
+   "ayuda": "vm",
+   "ayudaOrden": 1
+  },
+  {
+   "id": "l-mossos-wa",
+   "estado": "publicado",
+   "bloque": "ayuda",
+   "tipo": "linea",
+   "urgente": true,
+   "nombre": "WhatsApp de Mossos d'Esquadra · violencia machista",
+   "desc": {
+    "es": "Asesoramiento policial y dudas sobre violencia machista por WhatsApp. No es para emergencias: llama al 112.",
+    "ca": "Assessorament policial i dubtes sobre violència masclista per WhatsApp. No és per a emergències: truca al 112.",
+    "en": "Police advice and questions about gender-based violence on WhatsApp. Not for emergencies: call 112."
+   },
+   "temas": [
+    "vm"
+   ],
+   "ambito": "catalunya",
+   "lugar": "",
+   "gratuito": "sí",
+   "papeles": "no consta",
+   "contacto": {
+    "whatsapp": "601 001 122",
+    "email": "mossos.atenciovictimes@gencat.cat"
+   },
+   "horario": "24 h",
+   "fuente": "https://ajuntament.barcelona.cat/dones/sites/default/files/documents/guia_del_bon_tracte_gracia_2025_v3_0.pdf",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion",
+   "ayuda": "vm",
+   "ayudaOrden": 2
+  },
+  {
+   "id": "l-siedigital",
+   "estado": "publicado",
+   "bloque": "ayuda",
+   "tipo": "servicio",
+   "urgente": true,
+   "nombre": "SIE Digital · Servicio de violencia machista digital",
+   "desc": {
+    "es": "Servicio público de la Generalitat para mujeres que viven violencia machista digital: acoso, control del móvil, difusión de imágenes. Atención presencial, online y por teléfono.",
+    "ca": "Servei públic de la Generalitat per a dones que viuen violència masclista digital: assetjament, control del mòbil, difusió d'imatges. Atenció presencial, en línia i per telèfon.",
+    "en": "Public service of the Catalan Government for women facing digital gender-based violence: harassment, phone control, image sharing. In person, online and by phone."
+   },
+   "temas": [
+    "vd",
+    "vm"
+   ],
+   "ambito": "catalunya",
+   "lugar": "",
+   "gratuito": "no consta",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "670 70 70 90",
+    "whatsapp": "670 70 70 90",
+    "telegram": "https://t.me/siedigital",
+    "email": "atencio.siedigital.igualtat@gencat.cat",
+    "web": "https://siedigital.gencat.cat/es/"
+   },
+   "horario": "L–J 9–19 h · V 9–15 h · presencial con cita",
+   "fuente": "https://siedigital.gencat.cat/en/",
+   "comprobado": "2026-12-19",
+   "origen": "transcripcion",
+   "nota": {
+    "es": "En la sesión se nombró como «CIE digital».",
+    "ca": "A la sessió es va anomenar «CIE digital».",
+    "en": "Named “CIE digital” in the session."
+   },
+   "ayuda": "vd",
+   "ayudaOrden": 0
+  },
+  {
+   "id": "l-fembloc",
+   "estado": "publicado",
+   "bloque": "ayuda",
+   "tipo": "linea",
+   "urgente": true,
+   "nombre": "FemBloc",
+   "desc": {
+    "es": "Línea feminista de atención a violencias machistas digitales para mujeres y personas LGTBIQ+. Guías de prevención y respuesta.",
+    "ca": "Línia feminista d'atenció a violències masclistes digitals per a dones i persones LGTBIQ+. Guies de prevenció i resposta.",
+    "en": "Feminist helpline for digital gender-based violence, for women and LGBTIQ+ people. Prevention and response guides."
+   },
+   "temas": [
+    "vd",
+    "lgtb"
+   ],
+   "ambito": "catalunya",
+   "lugar": "",
+   "gratuito": "no consta",
+   "papeles": "no consta",
+   "contacto": {
+    "whatsapp": "643 52 85 73",
+    "otros": "Telegram o Signal: 643 52 85 73",
+    "email": "atencio@fembloc.cat",
+    "web": "https://fembloc.cat/"
+   },
+   "horario": "L, M y J 10–19 h",
+   "fuente": "https://fembloc.cat/",
+   "comprobado": "2026-12-19",
+   "origen": "transcripcion",
+   "ayuda": "vd",
+   "ayudaOrden": 1
+  },
+  {
+   "id": "l-017",
+   "estado": "publicado",
+   "bloque": "ayuda",
+   "tipo": "linea",
+   "urgente": false,
+   "nombre": "017 · Línea de ayuda en ciberseguridad (INCIBE)",
+   "desc": {
+    "es": "Asesora sobre cuentas robadas, estafas y seguridad digital. No es un canal para denunciar.",
+    "ca": "Assessora sobre comptes robats, estafes i seguretat digital. No és un canal per denunciar.",
+    "en": "Advice on hacked accounts, scams and digital security. Not a channel for reporting crimes."
+   },
+   "temas": [
+    "vd"
+   ],
+   "ambito": "estatal",
+   "lugar": "",
+   "gratuito": "sí",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "017",
+    "whatsapp": "900 116 117",
+    "otros": "Telegram @INCIBE017"
+   },
+   "horario": "8–23 h",
+   "fuente": "https://www.incibe.es/",
+   "comprobado": "2026-12-16",
+   "origen": "ampliacion",
+   "ayuda": "vd",
+   "ayudaOrden": 2
+  },
+  {
+   "id": "l-cuesb",
+   "estado": "publicado",
+   "bloque": "ayuda",
+   "tipo": "servicio",
+   "urgente": true,
+   "nombre": "CUESB · Urgencias y emergencias sociales de Barcelona",
+   "desc": {
+    "es": "Atención social urgente en Barcelona las 24 horas, también ante violencia machista o LGTBIfobia fuera del horario de otros servicios.",
+    "ca": "Atenció social urgent a Barcelona les 24 hores, també davant violència masclista o LGTBI-fòbia fora de l'horari d'altres serveis.",
+    "en": "Urgent social care in Barcelona 24/7, including gender-based violence or LGBTI-phobia outside other services' hours."
+   },
+   "temas": [
+    "vm",
+    "lgtb",
+    "viv"
+   ],
+   "ambito": "barcelona",
+   "lugar": "Barcelona · Poblenou",
+   "coords": [
+    41.3978,
+    2.1966
+   ],
+   "gratuito": "sí",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "900 703 030"
+   },
+   "horario": "24 h, 365 días",
+   "fuente": "https://ajuntament.barcelona.cat/lescorts/ca/coneixeu-el-districte/feminismes-i-lgtbi/noticies/serveis-per-prevenir-detectar-i-abordar-els-casos-dlgtbifobia-1526431",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion",
+   "ayuda": "social",
+   "ayudaOrden": 0
+  },
+  {
+   "id": "l-sara",
+   "estado": "publicado",
+   "bloque": "ayuda",
+   "tipo": "servicio",
+   "urgente": false,
+   "nombre": "SARA · Servicio de atención a la violencia machista (Barcelona)",
+   "desc": {
+    "es": "Servicio municipal para mujeres que viven violencia machista. Cita previa por teléfono y atención de urgencia sin cita por las mañanas.",
+    "ca": "Servei municipal per a dones que viuen violència masclista. Cita prèvia per telèfon i atenció d'urgència sense cita als matins.",
+    "en": "City service for women facing gender-based violence. Book by phone; urgent walk-in care in the mornings."
+   },
+   "temas": [
+    "vm"
+   ],
+   "ambito": "barcelona",
+   "lugar": "Barcelona",
+   "gratuito": "sí",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "900 922 357",
+    "web": "https://ajuntament.barcelona.cat/dones/en/bcn-antimasclista"
+   },
+   "horario": "Teléfono L–V 9–14 h y L–J 16–19 h · urgencias sin cita L–V 9–13 h",
+   "fuente": "https://naciodigital.cat/societat/barcelona-lliure-de-violencies-masclistes.html",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion",
+   "ayuda": "vm",
+   "ayudaOrden": 4
+  },
+  {
+   "id": "o-stopncii",
+   "estado": "publicado",
+   "bloque": "online",
+   "tipo": "online",
+   "urgente": false,
+   "nombre": "StopNCII.org",
+   "desc": {
+    "es": "Ayuda a frenar la difusión de imágenes íntimas sin consentimiento: crea una «huella» de la imagen en tu móvil sin subirla. Para mayores de 18. En español.",
+    "ca": "Ajuda a frenar la difusió d'imatges íntimes sense consentiment: crea una «empremta» de la imatge al mòbil sense pujar-la. Per a majors de 18. En castellà.",
+    "en": "Helps stop non-consensual sharing of intimate images: it makes a “fingerprint” of the image on your phone without uploading it. Over-18s only. Available in Spanish."
+   },
+   "temas": [
+    "vd"
+   ],
+   "ambito": "online",
+   "lugar": "",
+   "gratuito": "sí",
+   "papeles": "no consta",
+   "contacto": {
+    "web": "https://stopncii.org/"
+   },
+   "horario": "",
+   "fuente": "https://stopncii.org/",
+   "comprobado": "2026-12-19",
+   "origen": "transcripcion"
+  },
+  {
+   "id": "s-oitnd",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "servicio",
+   "urgente": false,
+   "nombre": "Oficina d'Igualtat de Tracte i No-discriminació",
+   "desc": {
+    "es": "Oficina de la Generalitat para denunciar discriminaciones por origen, racismo, LGTBIfobia y otras. La denuncia puede hacerla cualquier persona que lo vea.",
+    "ca": "Oficina de la Generalitat per denunciar discriminacions per origen, racisme, LGTBI-fòbia i altres. Pot denunciar qualsevol persona que ho vegi.",
+    "en": "Catalan Government office for reporting discrimination based on origin, racism, LGBTI-phobia and more. Anyone who witnesses it can report."
+   },
+   "temas": [
+    "odio",
+    "anti",
+    "lgtb"
+   ],
+   "ambito": "catalunya",
+   "lugar": "",
+   "gratuito": "sí",
+   "papeles": "no consta",
+   "contacto": {
+    "web": "https://tramits.gencat.cat/es/tramits/tramits-temes/22628-Denuncia-per-discriminacio"
+   },
+   "horario": "Online en cualquier momento · presencial con cita",
+   "fuente": "https://tramits.gencat.cat/es/tramits/tramits-temes/22628-Denuncia-per-discriminacio",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion",
+   "ayuda": "odio",
+   "ayudaOrden": 2
+  },
+  {
+   "id": "b-och",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "entidad",
+   "urgente": false,
+   "nombre": "Observatori contra l'Homofòbia",
+   "desc": {
+    "es": "Apoyo, asesoría legal y atención psicológica a personas LGTBI que han sufrido agresiones o discriminación.",
+    "ca": "Suport, assessorament legal i atenció psicològica a persones LGTBI que han patit agressions o discriminació.",
+    "en": "Support, legal advice and psychological care for LGBTI people who have faced attacks or discrimination."
+   },
+   "temas": [
+    "lgtb",
+    "odio"
+   ],
+   "ambito": "barcelona",
+   "lugar": "Barcelona · Gràcia",
+   "coords": [
+    41.4047,
+    2.1574
+   ],
+   "gratuito": "no consta",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "93 217 26 69",
+    "email": "coordinacio@och.cat",
+    "web": "https://www.och.cat"
+   },
+   "horario": "",
+   "fuente": "https://medicosdelmundo.org/app/uploads/2024/12/DIRECTORIO-DELITOS-DE-ODIO-CATALUNYA-CAT-OK.pdf",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion",
+   "ayuda": "odio",
+   "ayudaOrden": 4
+  },
+  {
+   "id": "b-palante",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "entidad",
+   "urgente": false,
+   "nombre": "Mujeres Pa'lante",
+   "desc": {
+    "es": "Asociación de mujeres migradas: asesoría jurídica, psicológica, laboral e informática, formación, talleres feministas y apoyo mutuo.",
+    "ca": "Associació de dones migrades: assessorament jurídic, psicològic, laboral i informàtic, formació, tallers feministes i suport mutu.",
+    "en": "Migrant women's association: legal, psychological, employment and IT advice, training, feminist workshops and mutual aid."
+   },
+   "temas": [
+    "anti",
+    "ext",
+    "lab",
+    "fem"
+   ],
+   "ambito": "barcelona",
+   "lugar": "Barcelona · Sant Antoni",
+   "coords": [
+    41.3793,
+    2.1597
+   ],
+   "gratuito": "no consta",
+   "papeles": "no consta",
+   "contacto": {
+    "instagram": "palantemujeres",
+    "web": "https://guia.barcelona.cat/en/detall/mujeres-pa-lante-s-c-c-l_99400324480.html"
+   },
+   "horario": "L–V 10–17 h",
+   "fuente": "https://barcelona.cat/ciutatcuidadora/es/detail/99400324480",
+   "comprobado": "2026-12-19",
+   "origen": "pizarra"
+  },
+  {
+   "id": "b-singa",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "entidad",
+   "urgente": false,
+   "nombre": "SINGA Barcelona",
+   "desc": {
+    "es": "Conecta a personas migrantes, refugiadas y locales: encuentros, talleres e incubadora gratuita de proyectos (Conexus).",
+    "ca": "Connecta persones migrants, refugiades i locals: trobades, tallers i incubadora gratuïta de projectes (Conexus).",
+    "en": "Connects migrants, refugees and locals: meetups, workshops and a free project incubator (Conexus)."
+   },
+   "temas": [
+    "emp",
+    "lab",
+    "cul"
+   ],
+   "ambito": "barcelona",
+   "lugar": "Barcelona",
+   "gratuito": "no consta",
+   "papeles": "Conexus pedía permiso de residencia o estatuto de refugiada en ediciones anteriores",
+   "contacto": {
+    "web": "https://singa-espana.com/",
+    "instagram": "singa_espana"
+   },
+   "horario": "",
+   "fuente": "https://singa-espana.com/",
+   "comprobado": "2026-12-19",
+   "origen": "pizarra"
+  },
+  {
+   "id": "b-acathi",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "entidad",
+   "urgente": false,
+   "nombre": "ACATHI · Migración, refugio y diversidades LGTBI+",
+   "desc": {
+    "es": "Acogida, apoyo psicológico y jurídico (también extranjería) para personas LGTBIQ+ migrantes y refugiadas. Pruebas de ITS y voluntariado de idiomas.",
+    "ca": "Acollida, suport psicològic i jurídic (també estrangeria) per a persones LGTBIQ+ migrants i refugiades. Proves d'ITS i voluntariat d'idiomes.",
+    "en": "Welcome, psychological and legal support (including immigration) for LGBTIQ+ migrants and refugees. STI testing and language volunteering."
+   },
+   "temas": [
+    "lgtb",
+    "ext",
+    "sal"
+   ],
+   "ambito": "barcelona",
+   "lugar": "Barcelona",
+   "gratuito": "no consta",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "931 931 353",
+    "email": "acathi@acathi.org",
+    "web": "https://www.acathi.org"
+   },
+   "horario": "",
+   "fuente": "https://medicosdelmundo.org/app/uploads/2024/12/DIRECTORIO-DELITOS-DE-ODIO-CATALUNYA-CAT-OK.pdf",
+   "comprobado": "2026-12-19",
+   "origen": "transcripcion",
+   "nota": {
+    "es": "En la sesión se comentó que hoy se dirige sobre todo a hombres.",
+    "ca": "A la sessió es va comentar que avui s'adreça sobretot a homes.",
+    "en": "Participants noted it mostly serves men today."
+   }
+  },
+  {
+   "id": "b-cronopios",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "entidad",
+   "urgente": false,
+   "nombre": "Club Cronopios",
+   "desc": {
+    "es": "Asociación cultural y literaria del Raval: micro abierto, slams, jams y talleres de creación.",
+    "ca": "Associació cultural i literària del Raval: micro obert, slams, jams i tallers de creació.",
+    "en": "Cultural and literary association in the Raval: open mic, slams, jams and creative workshops."
+   },
+   "temas": [
+    "cul"
+   ],
+   "ambito": "barcelona",
+   "lugar": "Barcelona · Raval",
+   "coords": [
+    41.3832,
+    2.1657
+   ],
+   "gratuito": "Entrada gratuita para socias (hacerse socia es gratis)",
+   "papeles": "no consta",
+   "contacto": {
+    "otros": "C. Ferlandina, 16",
+    "web": "https://guia.barcelona.cat/en/detall/associacio-cultural-del-raval-club-cronopios_99400497858.html"
+   },
+   "horario": "",
+   "fuente": "https://ajuntament.barcelona.cat/santmarti/ca/detall/99400497858",
+   "comprobado": "2026-12-19",
+   "origen": "pizarra"
+  },
+  {
+   "id": "b-caladona",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "entidad",
+   "urgente": false,
+   "nombre": "Ca la Dona",
+   "desc": {
+    "es": "Espacio de acción feminista para mujeres, lesbianas y personas trans: grupos, centro de documentación y actividades.",
+    "ca": "Espai d'acció feminista per a dones, lesbianes i persones trans: grups, centre de documentació i activitats.",
+    "en": "Feminist action space for women, lesbians and trans people: groups, documentation centre and events."
+   },
+   "temas": [
+    "fem",
+    "lgtb",
+    "cul"
+   ],
+   "ambito": "barcelona",
+   "lugar": "Barcelona · Gòtic",
+   "coords": [
+    41.3856,
+    2.1757
+   ],
+   "gratuito": "no consta",
+   "papeles": "no consta",
+   "contacto": {
+    "web": "https://caladona.org",
+    "otros": "C. Ripoll, 25"
+   },
+   "horario": "Secretaría L–V 11–14 h y 16–20 h",
+   "fuente": "https://ajuntament.barcelona.cat/memoriademocratica/en/detail/ca-la-dona_97027174315",
+   "comprobado": "2026-12-19",
+   "origen": "pizarra"
+  },
+  {
+   "id": "b-sindillar",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "entidad",
+   "urgente": false,
+   "nombre": "Sindillar / Sindihogar",
+   "desc": {
+    "es": "Sindicato independiente de trabajadoras del hogar y los cuidados, creado por mujeres migradas en 2011. Derechos laborales, formación y apoyo.",
+    "ca": "Sindicat independent de treballadores de la llar i les cures, creat per dones migrades el 2011. Drets laborals, formació i suport.",
+    "en": "Independent union of domestic and care workers, founded by migrant women in 2011. Labour rights, training and support."
+   },
+   "temas": [
+    "lab",
+    "anti",
+    "fem"
+   ],
+   "ambito": "barcelona",
+   "lugar": "Barcelona · Espai Francesca Bonnemaison",
+   "coords": [
+    41.3866,
+    2.1771
+   ],
+   "gratuito": "no consta",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "654 096 620",
+    "email": "sindihogar@hotmail.com"
+   },
+   "horario": "",
+   "fuente": "https://guia.barcelona.cat/en/agenda/detall/sindicat-sindihogar-sindillar_99400497683.html",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion"
+  },
+  {
+   "id": "b-centrelgtbi",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "servicio",
+   "urgente": false,
+   "nombre": "Centre LGTBI de Barcelona",
+   "desc": {
+    "es": "Equipamiento municipal de referencia para personas LGTBI: información, acompañamiento y actividades.",
+    "ca": "Equipament municipal de referència per a persones LGTBI: informació, acompanyament i activitats.",
+    "en": "City centre for LGBTI people: information, support and activities."
+   },
+   "temas": [
+    "lgtb"
+   ],
+   "ambito": "barcelona",
+   "lugar": "Barcelona · Sant Antoni",
+   "coords": [
+    41.3772,
+    2.1609
+   ],
+   "gratuito": "no consta",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "93 880 51 11",
+    "email": "info@centrelgtbibcn.org"
+   },
+   "horario": "",
+   "fuente": "https://ajuntament.barcelona.cat/eixample/sites/default/files/documents/PDF%20interactiu%20Cartografia%20Feminista_0.pdf",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion"
+  },
+  {
+   "id": "b-ond",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "servicio",
+   "urgente": false,
+   "nombre": "Oficina per la No Discriminació (Barcelona)",
+   "desc": {
+    "es": "Atención gratuita y confidencial si sufres discriminación en Barcelona por origen, racismo, género, orientación u otros motivos.",
+    "ca": "Atenció gratuïta i confidencial si pateixes discriminació a Barcelona per origen, racisme, gènere, orientació o altres motius.",
+    "en": "Free, confidential help if you face discrimination in Barcelona because of origin, racism, gender, orientation or other reasons."
+   },
+   "temas": [
+    "odio",
+    "anti",
+    "lgtb"
+   ],
+   "ambito": "barcelona",
+   "lugar": "Barcelona",
+   "gratuito": "sí",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "934 132 003",
+    "email": "ond@bcn.cat",
+    "web": "https://ajuntament.barcelona.cat/oficina-no-discriminacio"
+   },
+   "horario": "L y V 9–14 h · M, X y J 9–20 h",
+   "fuente": "https://medicosdelmundo.org/app/uploads/2024/12/DIRECTORIO-DELITOS-DE-ODIO-CATALUNYA-CAT-OK.pdf",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion"
+  },
+  {
+   "id": "b-sosracisme",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "entidad",
+   "urgente": false,
+   "nombre": "SOS Racisme Catalunya · SAiD",
+   "desc": {
+    "es": "Servicio gratuito para personas que sufren racismo: asesoría jurídica y administrativa, mediación e intervención.",
+    "ca": "Servei gratuït per a persones que pateixen racisme: assessorament jurídic i administratiu, mediació i intervenció.",
+    "en": "Free service for people facing racism: legal and administrative advice, mediation and intervention."
+   },
+   "temas": [
+    "anti",
+    "odio"
+   ],
+   "ambito": "barcelona",
+   "lugar": "Barcelona",
+   "gratuito": "sí",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "934 126 012",
+    "email": "denuncia@sosracisme.org",
+    "web": "https://www.sosracisme.org"
+   },
+   "horario": "",
+   "fuente": "https://medicosdelmundo.org/app/uploads/2024/12/DIRECTORIO-DELITOS-DE-ODIO-CATALUNYA-CAT-OK.pdf",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion",
+   "ayuda": "odio",
+   "ayudaOrden": 3
+  },
+  {
+   "id": "b-iridia",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "entidad",
+   "urgente": false,
+   "nombre": "Irídia · SAIDAVI",
+   "desc": {
+    "es": "Ayuda jurídica y psicosocial gratuita ante abusos de policía o personal de prisiones, también en manifestaciones.",
+    "ca": "Ajuda jurídica i psicosocial gratuïta davant abusos de policia o personal de presons, també en manifestacions.",
+    "en": "Free legal and psychosocial help after abuse by police or prison staff, including at protests."
+   },
+   "temas": [
+    "odio",
+    "anti"
+   ],
+   "ambito": "barcelona",
+   "lugar": "Barcelona",
+   "gratuito": "sí",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "693 287 323",
+    "email": "saidavi@iridia.cat",
+    "web": "https://www.iridia.cat"
+   },
+   "horario": "",
+   "fuente": "https://medicosdelmundo.org/app/uploads/2024/12/DIRECTORIO-DELITOS-DE-ODIO-CATALUNYA-CAT-OK.pdf",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion"
+  },
+  {
+   "id": "b-fiscalia",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "servicio",
+   "urgente": false,
+   "nombre": "Fiscalía de delitos de odio y discriminación (Barcelona)",
+   "desc": {
+    "es": "Sección de la Fiscalía Provincial que investiga delitos de odio, también los cometidos en redes.",
+    "ca": "Secció de la Fiscalia Provincial que investiga delictes d'odi, també els comesos a les xarxes.",
+    "en": "Public prosecutor's section for hate crimes, including those committed online."
+   },
+   "temas": [
+    "odio",
+    "vd"
+   ],
+   "ambito": "barcelona",
+   "lugar": "Barcelona",
+   "gratuito": "sí",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "935 549 110"
+   },
+   "horario": "",
+   "fuente": "https://medicosdelmundo.org/app/uploads/2024/12/DIRECTORIO-DELITOS-DE-ODIO-CATALUNYA-CAT-OK.pdf",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion"
+  },
+  {
+   "id": "b-metges",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "entidad",
+   "urgente": false,
+   "nombre": "Metges del Món Catalunya",
+   "desc": {
+    "es": "ONG sanitaria que atiende a personas en exclusión y edita un directorio sobre delitos de odio en Cataluña.",
+    "ca": "ONG sanitària que atén persones en exclusió i edita un directori sobre delictes d'odi a Catalunya.",
+    "en": "Health NGO supporting people facing exclusion; publishes a hate-crime resource directory for Catalonia."
+   },
+   "temas": [
+    "sal",
+    "odio"
+   ],
+   "ambito": "barcelona",
+   "lugar": "Barcelona · Poble-sec",
+   "coords": [
+    41.3747,
+    2.17
+   ],
+   "gratuito": "no consta",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "932 892 715",
+    "email": "catalunya@medicosdelmundo.org"
+   },
+   "horario": "",
+   "fuente": "https://medicosdelmundo.org/app/uploads/2024/12/DIRECTORIO-DELITOS-DE-ODIO-CATALUNYA-CAT-OK.pdf",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion"
+  },
+  {
+   "id": "b-ibnbattuta",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "entidad",
+   "urgente": false,
+   "nombre": "Espai Dona · Fundació Ibn Battuta",
+   "desc": {
+    "es": "Espacio para mujeres de la Fundació Ibn Battuta, en el Raval.",
+    "ca": "Espai per a dones de la Fundació Ibn Battuta, al Raval.",
+    "en": "Women's space run by Fundació Ibn Battuta in the Raval."
+   },
+   "temas": [
+    "fem",
+    "anti"
+   ],
+   "ambito": "barcelona",
+   "lugar": "Barcelona · Raval",
+   "coords": [
+    41.3787,
+    2.1696
+   ],
+   "gratuito": "no consta",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "933 293 054",
+    "otros": "C. Sant Pau, 82"
+   },
+   "horario": "",
+   "fuente": "https://agenda500.barcelona.cat/en/detall/espai-dona_99400070575.html",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion"
+  },
+  {
+   "id": "b-cjb",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "entidad",
+   "urgente": false,
+   "nombre": "Consell de la Joventut de Barcelona",
+   "desc": {
+    "es": "Plataforma de más de 80 asociaciones juveniles. Recursos para colectivas jóvenes, como un kit contra el antifeminismo.",
+    "ca": "Plataforma de més de 80 associacions juvenils. Recursos per a col·lectives joves, com un kit contra l'antifeminisme.",
+    "en": "Platform of 80+ youth associations. Resources for youth groups, such as a toolkit against anti-feminism."
+   },
+   "temas": [
+    "jov",
+    "fem"
+   ],
+   "ambito": "barcelona",
+   "lugar": "Barcelona · Gràcia",
+   "coords": [
+    41.4038,
+    2.1513
+   ],
+   "gratuito": "no consta",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "932 37 22 85",
+    "whatsapp": "652 34 09 97",
+    "email": "cjb@cjb.cat",
+    "web": "https://www.cjb.cat/"
+   },
+   "horario": "Teléfono L–J 10–14 h · WhatsApp L–V 10–14 h",
+   "fuente": "https://www.cjb.cat/",
+   "comprobado": "2026-12-19",
+   "origen": "transcripcion"
+  },
+  {
+   "id": "t-siad",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "servicio",
+   "urgente": false,
+   "nombre": "SIAD Tarragona · Información y atención a las mujeres",
+   "desc": {
+    "es": "Servicio municipal: información, asesoría jurídica y psicológica para mujeres y apoyo a asociaciones de mujeres.",
+    "ca": "Servei municipal: informació, assessorament jurídic i psicològic per a dones i suport a associacions de dones.",
+    "en": "City service: information, legal and psychological advice for women, and support for women's associations."
+   },
+   "temas": [
+    "vm",
+    "fem"
+   ],
+   "ambito": "tarragona",
+   "lugar": "Tarragona · Ajuntament",
+   "coords": [
+    41.1168,
+    1.2563
+   ],
+   "gratuito": "no consta",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "977 296 279",
+    "whatsapp": "677 930 221",
+    "email": "siad@tarragona.cat",
+    "instagram": "siadtarragona"
+   },
+   "horario": "",
+   "fuente": "https://www.tarragona.cat/serveis-a-la-persona/fitxers/fitxers-dones/altres/xarxa-que-abraca",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion"
+  },
+  {
+   "id": "t-sie",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "servicio",
+   "urgente": false,
+   "nombre": "SIE Tarragona · Intervención especializada en violencia machista",
+   "desc": {
+    "es": "Servicio público para la recuperación de mujeres, y de sus hijas e hijos, que han vivido violencia machista.",
+    "ca": "Servei públic per a la recuperació de dones, i dels seus fills i filles, que han viscut violència masclista.",
+    "en": "Public service helping women, and their children, recover from gender-based violence."
+   },
+   "temas": [
+    "vm"
+   ],
+   "ambito": "tarragona",
+   "lugar": "Tarragona",
+   "gratuito": "no consta",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "977 920 406",
+    "email": "sietarragona@fsyc.org",
+    "web": "https://www.fsyc.org"
+   },
+   "horario": "",
+   "fuente": "https://www.tarragona.cat/serveis-a-la-persona/fitxers/fitxers-dones/altres/xarxa-que-abraca",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion"
+  },
+  {
+   "id": "t-sai",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "servicio",
+   "urgente": false,
+   "nombre": "SAI Tarragona · Diversidades sexuales y de género",
+   "desc": {
+    "es": "Atención gratuita y confidencial para personas LGTBIQ+: información y apoyo psicológico y jurídico.",
+    "ca": "Atenció gratuïta i confidencial per a persones LGTBIQ+: informació i suport psicològic i jurídic.",
+    "en": "Free, confidential support for LGBTIQ+ people: information, psychological and legal help."
+   },
+   "temas": [
+    "lgtb",
+    "odio"
+   ],
+   "ambito": "tarragona",
+   "lugar": "Tarragona · Pl. Imperial Tàrraco",
+   "coords": [
+    41.1183,
+    1.2447
+   ],
+   "gratuito": "sí",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "617 445 948",
+    "email": "sai@tarragona.cat",
+    "instagram": "sai.tarragona"
+   },
+   "horario": "L y X 9–14 h · lunes por la tarde con cita",
+   "fuente": "https://www.tarragona.cat/serveis-a-la-persona/fitxers/fitxers-dones/altres/xarxa-que-abraca",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion",
+   "ayuda": "odio",
+   "ayudaOrden": 5
+  },
+  {
+   "id": "t-puntlila",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "servicio",
+   "urgente": false,
+   "nombre": "Punt Lila i Arc Iris (Tarragona)",
+   "desc": {
+    "es": "Servicio municipal ante actitudes machistas y acoso o violencia LGTBIfóbica, con puntos móviles en fiestas y eventos.",
+    "ca": "Servei municipal davant actituds masclistes i assetjament o violència LGTBI-fòbica, amb punts mòbils en festes i actes.",
+    "en": "City service against sexist behaviour and LGBTI-phobic harassment or violence, with mobile points at festivals and events."
+   },
+   "temas": [
+    "vm",
+    "lgtb"
+   ],
+   "ambito": "tarragona",
+   "lugar": "Tarragona · Pl. de la Font",
+   "coords": [
+    41.1166,
+    1.2556
+   ],
+   "gratuito": "sí",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "664 223 259",
+    "email": "puntlilaiarciris@tarragona.cat"
+   },
+   "horario": "",
+   "fuente": "https://www.tarragona.cat/serveis-a-la-persona/fitxers/fitxers-dones/altres/xarxa-que-abraca",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion"
+  },
+  {
+   "id": "t-q0",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "entidad",
+   "urgente": false,
+   "nombre": "Quilòmetre Zero",
+   "desc": {
+    "es": "Mentorías para jóvenes que salen del sistema de protección y apoyo a la regularización de personas migradas. Voluntariado.",
+    "ca": "Mentories per a joves extutelats i suport a la regularització de persones migrades. Voluntariat.",
+    "en": "Mentoring for young people leaving care and support with migrants' legal status. Volunteering."
+   },
+   "temas": [
+    "ext",
+    "jov",
+    "anti"
+   ],
+   "ambito": "tarragona",
+   "lugar": "Tarragona",
+   "coords": [
+    41.1196,
+    1.2531
+   ],
+   "gratuito": "no consta",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "601 496 129",
+    "email": "associacio@quilometrezero.cat",
+    "web": "https://www.quilometrezero.cat"
+   },
+   "horario": "",
+   "fuente": "https://www.tarragona.cat/serveis-a-la-persona/fitxers/fitxers-dones/altres/xarxa-que-abraca",
+   "comprobado": "2026-12-19",
+   "origen": "transcripcion",
+   "nota": {
+    "es": "En la sesión se nombró como «Kilómetro 0».",
+    "ca": "A la sessió es va anomenar «Kilómetro 0».",
+    "en": "Named “Kilómetro 0” in the session."
+   }
+  },
+  {
+   "id": "t-adat",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "entidad",
+   "urgente": false,
+   "nombre": "Associació de Dones Africanes de Tarragona",
+   "desc": {
+    "es": "Mujeres africanas: integración, trabajo contra la violencia de género, la mutilación y el matrimonio forzado, y ayuda con trámites.",
+    "ca": "Dones africanes: integració, treball contra la violència de gènere, la mutilació i el matrimoni forçat, i ajuda amb tràmits.",
+    "en": "African women: integration, work against gender violence, FGM and forced marriage, and help with paperwork."
+   },
+   "temas": [
+    "anti",
+    "vm",
+    "ext",
+    "fem"
+   ],
+   "ambito": "tarragona",
+   "lugar": "Tarragona",
+   "gratuito": "no consta",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "674 485 598",
+    "email": "associaciondemujerestarragona@gmail.com",
+    "instagram": "asociaciodedonesafricanes"
+   },
+   "horario": "M 16–18 h · X 17–19 h · J 9–12 h",
+   "fuente": "https://www.tarragona.cat/serveis-a-la-persona/fitxers/fitxers-dones/altres/xarxa-que-abraca",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion"
+  },
+  {
+   "id": "t-nouscamins",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "entidad",
+   "urgente": false,
+   "nombre": "Nous Camins · Dones Gitanes i Feministes",
+   "desc": {
+    "es": "Asociación de mujeres gitanas y feministas: asesoría jurídica gratuita, refuerzo escolar, música y charlas feministas.",
+    "ca": "Associació de dones gitanes i feministes: assessorament jurídic gratuït, reforç escolar, música i xerrades feministes.",
+    "en": "Roma feminist women's association: free legal advice, tutoring, music and feminist talks."
+   },
+   "temas": [
+    "anti",
+    "fem"
+   ],
+   "ambito": "tarragona",
+   "lugar": "Tarragona · Torreforta",
+   "coords": [
+    41.1282,
+    1.2075
+   ],
+   "gratuito": "Asesoría jurídica gratuita",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "650 564 164",
+    "email": "asoc.nouscamins@gmail.com",
+    "instagram": "associacio_nous_camins"
+   },
+   "horario": "",
+   "fuente": "https://www.tarragona.cat/serveis-a-la-persona/fitxers/fitxers-dones/altres/xarxa-que-abraca",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion"
+  },
+  {
+   "id": "t-heroines",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "entidad",
+   "urgente": false,
+   "nombre": "Heroïnes Anònimes",
+   "desc": {
+    "es": "Apoyo y empoderamiento para supervivientes de violencia machista: talleres y espacio seguro.",
+    "ca": "Suport i apoderament per a supervivents de violència masclista: tallers i espai segur.",
+    "en": "Support and empowerment for survivors of gender-based violence: workshops and a safe space."
+   },
+   "temas": [
+    "vm",
+    "fem"
+   ],
+   "ambito": "tarragona",
+   "lugar": "Reus",
+   "coords": [
+    41.1512,
+    1.1069
+   ],
+   "gratuito": "no consta",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "626 039 832",
+    "email": "info@heroinesanonimes.com",
+    "web": "https://www.heroinesanonimes.org",
+    "instagram": "heroinesanonimes"
+   },
+   "horario": "",
+   "fuente": "https://www.tarragona.cat/serveis-a-la-persona/fitxers/fitxers-dones/altres/xarxa-que-abraca",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion"
+  },
+  {
+   "id": "t-ariadna",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "entidad",
+   "urgente": false,
+   "nombre": "Associació Ariadna · La Plaça Verda",
+   "desc": {
+    "es": "Empoderamiento económico, emocional y comunitario de mujeres migradas: alfabetización y apoyo legal y emocional.",
+    "ca": "Apoderament econòmic, emocional i comunitari de dones migrades: alfabetització i suport legal i emocional.",
+    "en": "Economic, emotional and community empowerment for migrant women: literacy, legal and emotional support."
+   },
+   "temas": [
+    "anti",
+    "ext",
+    "fem",
+    "lab"
+   ],
+   "ambito": "tarragona",
+   "lugar": "Tarragona · Sant Salvador",
+   "coords": [
+    41.1546,
+    1.2343
+   ],
+   "gratuito": "no consta",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "613 245 059",
+    "web": "https://www.associacioariadna.cat",
+    "instagram": "associacioariadna"
+   },
+   "horario": "",
+   "fuente": "https://www.tarragona.cat/serveis-a-la-persona/fitxers/fitxers-dones/altres/xarxa-que-abraca",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion"
+  },
+  {
+   "id": "t-logos",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "entidad",
+   "urgente": false,
+   "nombre": "Associació Logos Projectes Socials",
+   "desc": {
+    "es": "Ayuda gratuita con competencias digitales y trámites online, con un plan de trabajo individual.",
+    "ca": "Ajuda gratuïta amb competències digitals i tràmits en línia, amb un pla de treball individual.",
+    "en": "Free help with digital skills and online paperwork, with an individual plan."
+   },
+   "temas": [
+    "ext",
+    "vd"
+   ],
+   "ambito": "tarragona",
+   "lugar": "Tarragona · Part Alta",
+   "coords": [
+    41.1188,
+    1.259
+   ],
+   "gratuito": "sí",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "630 461 560",
+    "email": "info@logostgn.cat",
+    "web": "https://www.logostgn.cat"
+   },
+   "horario": "M y J 17:30–20 h",
+   "fuente": "https://www.tarragona.cat/serveis-a-la-persona/fitxers/fitxers-dones/altres/xarxa-que-abraca",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion"
+  },
+  {
+   "id": "t-vincle",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "entidad",
+   "urgente": false,
+   "nombre": "Vincle",
+   "desc": {
+    "es": "Apoyo a mujeres en formación, salud emocional y física, competencias digitales y cuidados.",
+    "ca": "Suport a dones en formació, salut emocional i física, competències digitals i cures.",
+    "en": "Support for women in training, emotional and physical health, digital skills and care work."
+   },
+   "temas": [
+    "fem",
+    "sal",
+    "lab"
+   ],
+   "ambito": "tarragona",
+   "lugar": "Tarragona · Bonavista",
+   "coords": [
+    41.1313,
+    1.2003
+   ],
+   "gratuito": "no consta",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "608 603 561",
+    "web": "https://www.vincle.org",
+    "instagram": "assocvincle"
+   },
+   "horario": "",
+   "fuente": "https://www.tarragona.cat/serveis-a-la-persona/fitxers/fitxers-dones/altres/xarxa-que-abraca",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion"
+  },
+  {
+   "id": "t-ccoo",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "entidad",
+   "urgente": false,
+   "nombre": "CCOO Tarragona",
+   "desc": {
+    "es": "Asesoría laboral, Portes Violetes y apoyo a víctimas de violencia machista en el trabajo.",
+    "ca": "Assessorament laboral, Portes Violetes i suport a víctimes de violència masclista a la feina.",
+    "en": "Labour advice, Portes Violetes and support for victims of gender-based violence at work."
+   },
+   "temas": [
+    "lab",
+    "vm"
+   ],
+   "ambito": "tarragona",
+   "lugar": "Tarragona",
+   "coords": [
+    41.1158,
+    1.2512
+   ],
+   "gratuito": "no consta",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "977 228 396",
+    "email": "TARRAGONA1@CCOO.cat",
+    "web": "https://www.ccoo.cat/tarragona/contacta"
+   },
+   "horario": "L–V 8:30–14:30 h y 15:30–19 h",
+   "fuente": "https://www.tarragona.cat/serveis-a-la-persona/fitxers/fitxers-dones/altres/xarxa-que-abraca",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion"
+  },
+  {
+   "id": "t-ugt",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "entidad",
+   "urgente": false,
+   "nombre": "UGT Tarragona",
+   "desc": {
+    "es": "Asesoría para personas inmigrantes, asesoría laboral, formación e idiomas.",
+    "ca": "Assessorament per a persones immigrants, assessorament laboral, formació i idiomes.",
+    "en": "Advice for immigrants, labour advice, training and languages."
+   },
+   "temas": [
+    "lab",
+    "ext"
+   ],
+   "ambito": "tarragona",
+   "lugar": "Tarragona",
+   "coords": [
+    41.1151,
+    1.2478
+   ],
+   "gratuito": "no consta",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "977 213 131",
+    "web": "https://www.ugtcatalunya.cat/tarragona",
+    "instagram": "ugttarragona"
+   },
+   "horario": "",
+   "fuente": "https://www.tarragona.cat/serveis-a-la-persona/fitxers/fitxers-dones/altres/xarxa-que-abraca",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion"
+  },
+  {
+   "id": "t-gentis",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "entidad",
+   "urgente": false,
+   "nombre": "Fundació Gentis",
+   "desc": {
+    "es": "Inserción laboral, formación y apoyo a la empleabilidad de colectivos vulnerables.",
+    "ca": "Inserció laboral, formació i suport a l'ocupabilitat de col·lectius vulnerables.",
+    "en": "Job placement, training and employability support for vulnerable groups."
+   },
+   "temas": [
+    "lab"
+   ],
+   "ambito": "tarragona",
+   "lugar": "Tarragona",
+   "coords": [
+    41.1205,
+    1.247
+   ],
+   "gratuito": "no consta",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "977 096 930",
+    "web": "https://www.gentis.org",
+    "instagram": "fundacio_gentis"
+   },
+   "horario": "",
+   "fuente": "https://www.tarragona.cat/serveis-a-la-persona/fitxers/fitxers-dones/altres/xarxa-que-abraca",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion"
+  },
+  {
+   "id": "t-h2o",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "entidad",
+   "urgente": false,
+   "nombre": "H2o · Col·lectiu LGBTIQ+ del Camp de Tarragona",
+   "desc": {
+    "es": "Colectivo LGTBIQ+: apoyo, salud, familias, sensibilización y talleres en el Camp de Tarragona.",
+    "ca": "Col·lectiu LGTBIQ+: suport, salut, famílies, sensibilització i tallers al Camp de Tarragona.",
+    "en": "LGBTIQ+ collective: support, health, families, awareness and workshops in Camp de Tarragona."
+   },
+   "temas": [
+    "lgtb",
+    "jov",
+    "sal"
+   ],
+   "ambito": "tarragona",
+   "lugar": "Reus",
+   "coords": [
+    41.1547,
+    1.1063
+   ],
+   "gratuito": "no consta",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "623 066 112",
+    "email": "atencio.h2o@gmail.com",
+    "web": "https://www.h2o.cat",
+    "instagram": "h2o_lgbti"
+   },
+   "horario": "",
+   "fuente": "https://www.tarragona.cat/serveis-a-la-persona/fitxers/fitxers-dones/altres/xarxa-que-abraca",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion"
+  },
+  {
+   "id": "t-terma",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "entidad",
+   "urgente": false,
+   "nombre": "TERMA · Dones separades i divorciades",
+   "desc": {
+    "es": "Apoyo jurídico, laboral y emocional a mujeres que se separan o divorcian, también ante violencia machista y vicaria.",
+    "ca": "Suport jurídic, laboral i emocional a dones que se separen o divorcien, també davant violència masclista i vicària.",
+    "en": "Legal, employment and emotional support for women separating or divorcing, including gender-based and vicarious violence."
+   },
+   "temas": [
+    "vm",
+    "fam"
+   ],
+   "ambito": "tarragona",
+   "lugar": "Tarragona",
+   "gratuito": "no consta",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "611 038 374",
+    "email": "terma.tgn@gmail.com",
+    "web": "https://www.terma.cat",
+    "instagram": "terma.tgn"
+   },
+   "horario": "",
+   "fuente": "https://www.tarragona.cat/serveis-a-la-persona/fitxers/fitxers-dones/altres/xarxa-que-abraca",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion"
+  },
+  {
+   "id": "t-aratescolto",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "servicio",
+   "urgente": false,
+   "nombre": "Ara t'escolto · Tarragona Jove",
+   "desc": {
+    "es": "Escucha para personas jóvenes de 16 a 30 años con malestar emocional.",
+    "ca": "Escolta per a persones joves de 16 a 30 anys amb malestar emocional.",
+    "en": "Listening service for young people aged 16–30 going through emotional distress."
+   },
+   "temas": [
+    "sal",
+    "jov"
+   ],
+   "ambito": "tarragona",
+   "lugar": "Tarragona",
+   "gratuito": "no consta",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "671 350 671",
+    "web": "https://www.tarragonajove.org/aratescolto"
+   },
+   "horario": "",
+   "fuente": "https://www.tarragona.cat/serveis-a-la-persona/fitxers/fitxers-dones/altres/xarxa-que-abraca",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion"
+  },
+  {
+   "id": "t-ocell",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "entidad",
+   "urgente": false,
+   "nombre": "Ocell de Foc",
+   "desc": {
+    "es": "Apoyo emocional para jóvenes de 16 a 30 años, orientación laboral y de estudios y charlas sobre salud mental.",
+    "ca": "Suport emocional per a joves de 16 a 30 anys, orientació laboral i d'estudis i xerrades sobre salut mental.",
+    "en": "Emotional support for 16–30 year olds, job and study guidance, and mental-health talks."
+   },
+   "temas": [
+    "sal",
+    "jov",
+    "lab"
+   ],
+   "ambito": "tarragona",
+   "lugar": "Tarragona · Oficina Jove",
+   "coords": [
+    41.118,
+    1.2441
+   ],
+   "gratuito": "no consta",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "636 256 394",
+    "email": "tarragones@ocelldefoctac.org",
+    "instagram": "ocelldefoctac"
+   },
+   "horario": "M y J 16:30–19 h",
+   "fuente": "https://www.tarragona.cat/serveis-a-la-persona/fitxers/fitxers-dones/altres/xarxa-que-abraca",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion"
+  },
+  {
+   "id": "t-assexora",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "entidad",
+   "urgente": false,
+   "nombre": "Assexora'tGN · Assexoratest",
+   "desc": {
+    "es": "Pruebas rápidas de VIH y sífilis, apoyo a trabajadoras sexuales y grupo de apoyo emocional.",
+    "ca": "Proves ràpides de VIH i sífilis, suport a treballadores sexuals i grup de suport emocional.",
+    "en": "Rapid HIV and syphilis tests, support for sex workers and an emotional support group."
+   },
+   "temas": [
+    "sal",
+    "lgtb"
+   ],
+   "ambito": "tarragona",
+   "lugar": "Tarragona",
+   "gratuito": "no consta",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "665 640 435",
+    "otros": "Citas: 622 020 297",
+    "email": "sstarragona@gmail.com",
+    "web": "https://www.assexoratgn.org"
+   },
+   "horario": "",
+   "fuente": "https://www.tarragona.cat/serveis-a-la-persona/fitxers/fitxers-dones/altres/xarxa-que-abraca",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion",
+   "ayuda": "ssr",
+   "ayudaOrden": 1
+  },
+  {
+   "id": "t-muralla",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "entidad",
+   "urgente": false,
+   "nombre": "Ment i Salut La Muralla",
+   "desc": {
+    "es": "Inclusión social de personas con problemas de salud mental, con grupos de mujeres.",
+    "ca": "Inclusió social de persones amb problemes de salut mental, amb grups de dones.",
+    "en": "Social inclusion for people with mental-health problems, including women's groups."
+   },
+   "temas": [
+    "sal"
+   ],
+   "ambito": "tarragona",
+   "lugar": "Tarragona",
+   "coords": [
+    41.116,
+    1.2548
+   ],
+   "gratuito": "no consta",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "977 227 656",
+    "email": "info@clubsociallamuralla.com",
+    "web": "https://www.clubsociallamuralla.com"
+   },
+   "horario": "",
+   "fuente": "https://www.tarragona.cat/serveis-a-la-persona/fitxers/fitxers-dones/altres/xarxa-que-abraca",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion"
+  },
+  {
+   "id": "t-dodepit",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "entidad",
+   "urgente": false,
+   "nombre": "Do de Pit",
+   "desc": {
+    "es": "Apoyo a la lactancia de madre a madre, maternidad y conciliación. Encuentros semanales.",
+    "ca": "Suport a la lactància de mare a mare, maternitat i conciliació. Trobades setmanals.",
+    "en": "Mother-to-mother breastfeeding support, motherhood and work-life balance. Weekly meetings."
+   },
+   "temas": [
+    "fam",
+    "sal"
+   ],
+   "ambito": "tarragona",
+   "lugar": "Tarragona · CAP Rambla Nova",
+   "coords": [
+    41.1176,
+    1.2452
+   ],
+   "gratuito": "no consta",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "606 226 983",
+    "email": "dodepittarragona@gmail.com",
+    "instagram": "dodepit"
+   },
+   "horario": "Viernes por la tarde durante el curso escolar",
+   "fuente": "https://www.tarragona.cat/serveis-a-la-persona/fitxers/fitxers-dones/altres/xarxa-que-abraca",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion"
+  },
+  {
+   "id": "t-gata",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "entidad",
+   "urgente": false,
+   "nombre": "La Gata Insubmisa",
+   "desc": {
+    "es": "Centro social transfeminista, interseccional y antiespecista autogestionado: cafetería vegana, biblioteca, asambleas y talleres.",
+    "ca": "Centre social transfeminista, interseccional i antiespecista autogestionat: cafeteria vegana, biblioteca, assemblees i tallers.",
+    "en": "Self-managed transfeminist, intersectional and anti-speciesist social centre: vegan café, library, assemblies and workshops."
+   },
+   "temas": [
+    "fem",
+    "lgtb",
+    "cul"
+   ],
+   "ambito": "tarragona",
+   "lugar": "Tarragona",
+   "gratuito": "no consta",
+   "papeles": "no consta",
+   "contacto": {
+    "instagram": "lagatainsubmisa"
+   },
+   "horario": "",
+   "fuente": "https://surtdecasa.cat/camp/agenda/2025/projeccio-del-documental-si-als-bous/240980",
+   "comprobado": "2026-12-19",
+   "origen": "transcripcion"
+  },
+  {
+   "id": "o-afrofeminas",
+   "estado": "publicado",
+   "bloque": "online",
+   "tipo": "online",
+   "urgente": false,
+   "nombre": "Afroféminas",
+   "desc": {
+    "es": "Revista digital y comunidad antirracista desde 2014, con voces de mujeres negras de habla hispana.",
+    "ca": "Revista digital i comunitat antiracista des del 2014, amb veus de dones negres de parla hispana.",
+    "en": "Anti-racist digital magazine and community since 2014, amplifying Spanish-speaking Black women."
+   },
+   "temas": [
+    "anti",
+    "fem"
+   ],
+   "ambito": "online",
+   "lugar": "",
+   "gratuito": "sí",
+   "papeles": "no consta",
+   "contacto": {
+    "web": "https://afrofeminas.com/"
+   },
+   "horario": "",
+   "fuente": "https://afrofeminas.com/",
+   "comprobado": "2026-12-19",
+   "origen": "pizarra"
+  },
+  {
+   "id": "o-mnqcm",
+   "estado": "publicado",
+   "bloque": "online",
+   "tipo": "online",
+   "urgente": false,
+   "nombre": "Mujeres Negras que Cambiaron el Mundo",
+   "desc": {
+    "es": "Proyecto literario y educativo: libros ilustrados sobre mujeres negras y afrodescendientes en la ciencia, la filosofía y más.",
+    "ca": "Projecte literari i educatiu: llibres il·lustrats sobre dones negres i afrodescendents a la ciència, la filosofia i més.",
+    "en": "Literary and educational project: illustrated books on Black and Afro-descendant women in science, philosophy and more."
+   },
+   "temas": [
+    "anti",
+    "fam",
+    "cul"
+   ],
+   "ambito": "online",
+   "lugar": "",
+   "gratuito": "Libros de pago; redes gratuitas",
+   "papeles": "no consta",
+   "contacto": {
+    "web": "https://mujeresnegrasquecambiaronelmundo.es",
+    "instagram": "negrasquecambiaronelmundo"
+   },
+   "horario": "",
+   "fuente": "https://mujeresnegrasquecambiaronelmundo.es",
+   "comprobado": "2026-12-19",
+   "origen": "pizarra"
+  },
+  {
+   "id": "o-radioambulante",
+   "estado": "publicado",
+   "bloque": "online",
+   "tipo": "online",
+   "urgente": false,
+   "nombre": "Radio Ambulante",
+   "desc": {
+    "es": "Pódcast narrativo en español con historias de América Latina y de comunidades latinas. Episodio nuevo cada martes.",
+    "ca": "Pòdcast narratiu en castellà amb històries d'Amèrica Llatina i de comunitats llatines. Episodi nou cada dimarts.",
+    "en": "Spanish-language narrative podcast with stories from Latin America and Latino communities. New episode every Tuesday."
+   },
+   "temas": [
+    "cul"
+   ],
+   "ambito": "online",
+   "lugar": "",
+   "gratuito": "sí",
+   "papeles": "no consta",
+   "contacto": {
+    "web": "https://radioambulante.org/"
+   },
+   "horario": "",
+   "fuente": "https://radioambulante.org/",
+   "comprobado": "2026-12-19",
+   "origen": "pizarra"
+  },
+  {
+   "id": "o-volcanicas",
+   "estado": "publicado",
+   "bloque": "online",
+   "tipo": "online",
+   "urgente": false,
+   "nombre": "Volcánicas",
+   "desc": {
+    "es": "Periodismo feminista latinoamericano hecho por mujeres y voces disidentes.",
+    "ca": "Periodisme feminista llatinoamericà fet per dones i veus dissidents.",
+    "en": "Latin American feminist journalism by women and dissident voices."
+   },
+   "temas": [
+    "fem"
+   ],
+   "ambito": "online",
+   "lugar": "",
+   "gratuito": "sí",
+   "papeles": "no consta",
+   "contacto": {
+    "web": "https://volcanicas.com/",
+    "instagram": "volcanicasrevista"
+   },
+   "horario": "",
+   "fuente": "https://volcanicas.com/",
+   "comprobado": "2026-12-19",
+   "origen": "transcripcion"
+  },
+  {
+   "id": "o-morras",
+   "estado": "publicado",
+   "bloque": "online",
+   "tipo": "online",
+   "urgente": false,
+   "nombre": "Morras Help Morras",
+   "desc": {
+    "es": "Colectiva feminista mexicana (desde 2014) que informa y acompaña a mujeres que quieren abortar.",
+    "ca": "Col·lectiva feminista mexicana (des del 2014) que informa i acompanya dones que volen avortar.",
+    "en": "Mexican feminist collective (since 2014) that informs and accompanies women seeking abortion."
+   },
+   "temas": [
+    "sal",
+    "fem"
+   ],
+   "ambito": "online",
+   "lugar": "México",
+   "gratuito": "no consta",
+   "papeles": "no consta",
+   "contacto": {
+    "web": "https://www.morrashelpmorras.org.mx/"
+   },
+   "horario": "",
+   "fuente": "https://gire.org.mx/wp-content/uploads/2020/11/mitos_y_preguntas_sobre_el_aborto.pdf",
+   "comprobado": "2026-12-19",
+   "origen": "pizarra",
+   "nota": {
+    "es": "Pensada para México. En España, pregunta en tu centro de salud o en el SIAD.",
+    "ca": "Pensada per a Mèxic. A Catalunya, pregunta al teu CAP o al SIAD.",
+    "en": "Designed for Mexico. In Spain, ask at your health centre or a SIAD."
+   }
+  },
+  {
+   "id": "o-calala",
+   "estado": "publicado",
+   "bloque": "online",
+   "tipo": "online",
+   "urgente": false,
+   "nombre": "Calala Fondo de Mujeres",
+   "desc": {
+    "es": "Fondo que financia organizaciones de mujeres, feministas y colectivos LGTBIQ+ en España y Centroamérica.",
+    "ca": "Fons que finança organitzacions de dones, feministes i col·lectius LGTBIQ+ a l'Estat i a Centreamèrica.",
+    "en": "Women's fund supporting women's, feminist and LGBTIQ+ groups in Spain and Central America."
+   },
+   "temas": [
+    "fin",
+    "fem"
+   ],
+   "ambito": "online",
+   "lugar": "Barcelona, Madrid y Bilbao",
+   "gratuito": "no consta",
+   "papeles": "no consta",
+   "contacto": {
+    "web": "https://calala.org",
+    "email": "calala@calala.org"
+   },
+   "horario": "",
+   "fuente": "https://calala.org/en/?p=20916",
+   "comprobado": "2026-12-19",
+   "origen": "transcripcion"
+  },
+  {
+   "id": "b-caritas",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "entidad",
+   "nombre": "Càritas Diocesana de Barcelona",
+   "desc": {
+    "es": "Acoge, escucha, orienta y acompaña a quien pide ayuda. Tiene un programa de movilidad humana para personas migrantes.",
+    "ca": "Acull, escolta, orienta i acompanya qui demana ajuda. Té un programa de mobilitat humana per a persones migrades.",
+    "en": "Welcomes, listens to, guides and accompanies people who ask for help. Has a human-mobility programme for migrants."
+   },
+   "temas": [
+    "viv",
+    "ext",
+    "sal"
+   ],
+   "ambito": "barcelona",
+   "lugar": "Barcelona · Plaça Nova",
+   "contacto": {
+    "tel": "93 344 69 00",
+    "web": "https://caritas.barcelona/necessites-ajuda/",
+    "otros": "Punto de acogida Barcelona 1 (Plaça Nova, 1): 933 44 16 50"
+   },
+   "origen": "pizarra",
+   "coords": [
+    41.3841,
+    2.1756
+   ],
+   "gratuito": "no consta",
+   "papeles": "no consta",
+   "horario": "",
+   "fuente": "https://caritas.barcelona/",
+   "comprobado": "2026-12-19"
+  },
+  {
+   "id": "b-surt",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "entidad",
+   "nombre": "Fundació Surt",
+   "desc": {
+    "es": "Ayuda a mujeres, sobre todo en situación de vulnerabilidad, a encontrar trabajo.",
+    "ca": "Ajuda dones, sobretot en situació de vulnerabilitat, a trobar feina.",
+    "en": "Helps women, especially those in vulnerable situations, find work."
+   },
+   "temas": [
+    "lab",
+    "fem"
+   ],
+   "ambito": "barcelona",
+   "lugar": "Barcelona · Raval",
+   "contacto": {
+    "tel": "93 342 83 80",
+    "email": "comunicacio@surt.org",
+    "web": "https://surt.org/",
+    "otros": "C. de la Guàrdia, 14"
+   },
+   "origen": "ampliacion",
+   "fuente": "https://surt.org/en/privacy-policy/",
+   "coords": [
+    41.3776,
+    2.1738
+   ],
+   "gratuito": "no consta",
+   "papeles": "no consta",
+   "horario": "",
+   "comprobado": "2026-12-19"
+  },
+  {
+   "id": "o-lanuestra",
+   "estado": "publicado",
+   "bloque": "online",
+   "tipo": "online",
+   "nombre": "La Nuestra · Acción Comadres",
+   "desc": {
+    "es": "Plataforma digital de memoria colectiva de las violencias machistas, impulsada por Cristina Fallarás y la asociación Acción Comadres. Se financia con miles de cofundadoras.",
+    "ca": "Plataforma digital de memòria col·lectiva de les violències masclistes, impulsada per Cristina Fallarás i l'associació Acción Comadres. Es finança amb milers de cofundadores.",
+    "en": "Digital platform for the collective memory of gender-based violence, led by Cristina Fallarás and the Acción Comadres association. Funded by thousands of co-founders."
+   },
+   "temas": [
+    "vm",
+    "vd"
+   ],
+   "ambito": "online",
+   "lugar": "",
+   "contacto": {
+    "web": "https://www.goteo.org/project/la-nuestra-despega"
+   },
+   "origen": "transcripcion",
+   "fuente": "https://www.articulo14.es/opinion/cristina-fallaras-desobedecer-el-silencio-20260710.html",
+   "nota": {
+    "es": "Aviso: los testimonios son muy duros. Entra cuando te sientas con fuerzas.",
+    "ca": "Avís: els testimonis són molt durs. Entra-hi quan et sentis amb forces.",
+    "en": "Warning: the testimonies are very hard to read. Go in when you feel up to it."
+   },
+   "comprobado": "2026-12-19",
+   "urgente": false,
+   "gratuito": "no consta",
+   "papeles": "no consta",
+   "horario": ""
+  },
+  {
+   "id": "o-afrocolectiva",
+   "estado": "publicado",
+   "bloque": "online",
+   "tipo": "online",
+   "nombre": "Afrocolectiva",
+   "desc": {
+    "es": "Comunidad online y medio digital antirracista y afrofeminista: artículos, reels, memes, talleres y campañas.",
+    "ca": "Comunitat en línia i mitjà digital antiracista i afrofeminista: articles, reels, mems, tallers i campanyes.",
+    "en": "Anti-racist, Afrofeminist online community and digital outlet: articles, reels, memes, workshops and campaigns."
+   },
+   "temas": [
+    "anti",
+    "fem",
+    "cul"
+   ],
+   "ambito": "online",
+   "lugar": "",
+   "contacto": {
+    "instagram": "afrocolectiva"
+   },
+   "origen": "pizarra",
+   "gratuito": "sí",
+   "fuente": "https://www.elsaltodiario.com/feminismos/ana-bueriberi-activismo-antirracista-afrocolectiva",
+   "comprobado": "2026-12-19",
+   "urgente": false,
+   "papeles": "no consta",
+   "horario": ""
+  },
+  {
+   "id": "o-viejasverdes",
+   "estado": "publicado",
+   "bloque": "online",
+   "tipo": "online",
+   "nombre": "Viejas Verdes",
+   "desc": {
+    "es": "Colectiva feminista colombiana nacida en Instagram, por los derechos sexuales y reproductivos. Cofundada por mujeres que también crearon Volcánicas.",
+    "ca": "Col·lectiva feminista colombiana nascuda a Instagram, pels drets sexuals i reproductius. Cofundada per dones que també van crear Volcánicas.",
+    "en": "Colombian feminist collective born on Instagram, for sexual and reproductive rights. Co-founded by women who also started Volcánicas."
+   },
+   "temas": [
+    "fem",
+    "sal"
+   ],
+   "ambito": "online",
+   "lugar": "",
+   "contacto": {
+    "instagram": "lasviejasverdes"
+   },
+   "origen": "transcripcion",
+   "gratuito": "sí",
+   "fuente": "https://www.vice.com/es/article/ese-panuelo-que-llevas-ahi-panuelazo-aborto-telas/",
+   "comprobado": "2026-12-19",
+   "urgente": false,
+   "papeles": "no consta",
+   "horario": ""
+  },
+  {
+   "id": "l-021",
+   "estado": "publicado",
+   "bloque": "ayuda",
+   "tipo": "linea",
+   "urgente": false,
+   "nombre": "021 · Asistencia a víctimas de discriminación racial o étnica",
+   "desc": {
+    "es": "Servicio público, estatal y gratuito si sufres racismo o discriminación por tu origen: te orientan y te asesoran.",
+    "ca": "Servei públic, estatal i gratuït si pateixes racisme o discriminació pel teu origen: t'orienten i t'assessoren.",
+    "en": "Free public service if you face racism or discrimination because of your origin: guidance and advice."
+   },
+   "temas": [
+    "anti",
+    "odio"
+   ],
+   "ambito": "estatal",
+   "lugar": "",
+   "gratuito": "sí",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "021",
+    "whatsapp": "628 86 05 07",
+    "email": "asistenciavictimasracismo@igualdad.gob.es",
+    "web": "https://igualdadynodiscriminacion.igualdad.gob.es"
+   },
+   "horario": "",
+   "fuente": "https://www.inclusion.gob.es/web/oberaxe/informacion-antidiscriminacion",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion",
+   "ayuda": "odio",
+   "ayudaOrden": 0
+  },
+  {
+   "id": "l-028",
+   "estado": "publicado",
+   "bloque": "ayuda",
+   "tipo": "linea",
+   "urgente": false,
+   "nombre": "028 · Atención a personas LGTBI",
+   "desc": {
+    "es": "Información y asesoramiento para personas LGTBI que viven discriminación o violencia. También por correo.",
+    "ca": "Informació i assessorament per a persones LGTBI que viuen discriminació o violència. També per correu.",
+    "en": "Information and advice for LGBTI people facing discrimination or violence. Also by email."
+   },
+   "temas": [
+    "lgtb",
+    "odio"
+   ],
+   "ambito": "estatal",
+   "lugar": "",
+   "gratuito": "no consta",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "028",
+    "email": "028-online@igualdad.gob.es"
+   },
+   "horario": "",
+   "fuente": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/igualdad/Paginas/2025/160525-redondo-028-dia-contra-lgtbifobia.aspx",
+   "comprobado": "2026-12-16",
+   "origen": "ampliacion",
+   "ayuda": "odio",
+   "ayudaOrden": 1
+  },
+  {
+   "id": "o-aepd",
+   "estado": "publicado",
+   "bloque": "online",
+   "tipo": "online",
+   "urgente": false,
+   "nombre": "Canal prioritario de la AEPD",
+   "desc": {
+    "es": "Para pedir que se retiren con urgencia fotos o vídeos sexuales o violentos que se han difundido sin tu permiso.",
+    "ca": "Per demanar que es retirin amb urgència fotos o vídeos sexuals o violents que s'han difós sense el teu permís.",
+    "en": "To urgently request the removal of sexual or violent images or videos shared without your consent."
+   },
+   "temas": [
+    "vd"
+   ],
+   "ambito": "online",
+   "lugar": "",
+   "gratuito": "sí",
+   "papeles": "no consta",
+   "contacto": {
+    "web": "https://www.aepd.es/canalprioritario"
+   },
+   "horario": "",
+   "fuente": "https://www.aepd.es/canalprioritario",
+   "comprobado": "2026-12-16",
+   "origen": "ampliacion",
+   "ayuda": "vd",
+   "ayudaOrden": 3
+  },
+  {
+   "id": "v-cm24",
+   "estado": "publicado",
+   "bloque": "ayuda",
+   "tipo": "servicio",
+   "urgente": true,
+   "nombre": "Centre Dona 24 Hores · Generalitat Valenciana",
+   "desc": {
+    "es": "Atención gratuita las 24 horas, social, psicológica y jurídica, para mujeres que han vivido violencia.",
+    "ca": "Atenció gratuïta les 24 hores, social, psicològica i jurídica, per a dones que han viscut violència.",
+    "en": "Free 24-hour social, psychological and legal support for women who have experienced violence."
+   },
+   "temas": [
+    "vm"
+   ],
+   "ambito": "valencia",
+   "lugar": "",
+   "gratuito": "sí",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "900 58 08 88"
+   },
+   "horario": "24 h, 365 días",
+   "fuente": "https://www.valencia.es/cas/igualdad/mujeres-e-igualdad/contacto",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion",
+   "ayuda": "vm",
+   "ayudaOrden": 5
+  },
+  {
+   "id": "a-iam",
+   "estado": "publicado",
+   "bloque": "ayuda",
+   "tipo": "linea",
+   "urgente": true,
+   "nombre": "900 200 999 · Teléfono andaluz de atención a las mujeres",
+   "desc": {
+    "es": "Instituto Andaluz de la Mujer: gratuito, confidencial, 24 horas y en más de 50 idiomas. Asesoramiento jurídico ante la violencia de género.",
+    "ca": "Institut Andalús de la Dona: gratuït, confidencial, 24 hores i en més de 50 idiomes. Assessorament jurídic davant la violència de gènere.",
+    "en": "Andalusian Women's Institute: free, confidential, 24/7, in 50+ languages. Legal advice on gender-based violence."
+   },
+   "temas": [
+    "vm"
+   ],
+   "ambito": "andalucia",
+   "lugar": "",
+   "gratuito": "sí",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "900 200 999"
+   },
+   "horario": "24 h, 365 días",
+   "fuente": "https://www.juntadeandalucia.es/institutodelamujer/index.php/2013-08-08-10-31-21/servicios-especializados-en-violencia-de-genero/telefono-900-atencion",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion",
+   "ayuda": "vm",
+   "ayudaOrden": 6
+  },
+  {
+   "id": "t-siadsalou",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "servicio",
+   "urgente": false,
+   "nombre": "SIAD Salou",
+   "desc": {
+    "es": "Servicio municipal para mujeres: información sobre tus derechos, asesoría jurídica y apoyo psicológico.",
+    "ca": "Servei municipal per a dones: informació sobre els teus drets, assessorament jurídic i suport psicològic.",
+    "en": "City service for women: information on your rights, legal advice and psychological support."
+   },
+   "temas": [
+    "vm",
+    "fem"
+   ],
+   "ambito": "tarragona",
+   "lugar": "Salou",
+   "gratuito": "no consta",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "977 30 92 06",
+    "email": "siadones@salou.cat"
+   },
+   "horario": "",
+   "fuente": "https://www.salou.cat/ca/la-ciutat-per-temes/benestar-i-serveis-socials/espai-municipal-atencio-social/siad/presentacio-siad.pdf/@@download/file/PRESENTACIÓ SIAD.pdf",
+   "comprobado": "2026-12-16",
+   "origen": "ampliacion"
+  },
+  {
+   "id": "t-siadreus",
+   "estado": "publicado",
+   "bloque": "presencial",
+   "tipo": "servicio",
+   "urgente": false,
+   "nombre": "SIAD Reus",
+   "desc": {
+    "es": "Servicio municipal de información y atención a las mujeres de Reus.",
+    "ca": "Servei municipal d'informació i atenció a les dones de Reus.",
+    "en": "Reus city information and support service for women."
+   },
+   "temas": [
+    "vm",
+    "fem"
+   ],
+   "ambito": "tarragona",
+   "lugar": "Reus",
+   "gratuito": "no consta",
+   "papeles": "no consta",
+   "contacto": {
+    "tel": "977 01 06 72",
+    "email": "siad@reus.cat"
+   },
+   "horario": "",
+   "fuente": "https://reus.cat/sites/reus/files/cartell_25n_reus_2024_1.pdf",
+   "comprobado": "2026-12-16",
+   "origen": "ampliacion"
+  },
+  {
+   "id": "o-accessnow",
+   "estado": "publicado",
+   "bloque": "online",
+   "tipo": "online",
+   "urgente": false,
+   "nombre": "Línea de ayuda en seguridad digital · Access Now",
+   "desc": {
+    "es": "Ayuda gratuita, de día y de noche, si te atacan o te vigilan en internet por tu activismo o tu trabajo. Atiende también en castellano.",
+    "ca": "Ajuda gratuïta, de dia i de nit, si t'ataquen o et vigilen a internet pel teu activisme o la teva feina. També atén en castellà.",
+    "en": "Free help, day and night, if you're attacked or watched online because of your activism or work. Also in Spanish."
+   },
+   "temas": [
+    "vd",
+    "odio"
+   ],
+   "ambito": "online",
+   "lugar": "",
+   "gratuito": "sí",
+   "papeles": "no consta",
+   "contacto": {
+    "web": "https://www.accessnow.org/help/"
+   },
+   "horario": "24 h, 365 días",
+   "fuente": "https://www.accessnow.org/help/helpline-faq/",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion",
+   "nota": {
+    "es": "Es para activistas, periodistas y defensoras de derechos. Antes de ayudarte comprueban quién eres.",
+    "ca": "És per a activistes, periodistes i defensores de drets. Abans d'ajudar-te comproven qui ets.",
+    "en": "For activists, journalists and rights defenders. They verify who you are before helping."
+   },
+   "ayuda": "vd",
+   "ayudaOrden": 4
+  },
+  {
+   "id": "o-vitaactiva",
+   "estado": "publicado",
+   "bloque": "online",
+   "tipo": "online",
+   "urgente": false,
+   "nombre": "Vita Activa",
+   "desc": {
+    "es": "Apoyo emocional y de seguridad digital, gratuito, confidencial y anónimo, para activistas, periodistas, mujeres y personas LGTBIQ+ que viven violencia digital o desgaste.",
+    "ca": "Suport emocional i de seguretat digital, gratuït, confidencial i anònim, per a activistes, periodistes, dones i persones LGTBIQ+ que viuen violència digital o desgast.",
+    "en": "Free, confidential, anonymous emotional and digital-safety support for activists, journalists, women and LGBTIQ+ people facing digital violence or burnout."
+   },
+   "temas": [
+    "vd",
+    "sal",
+    "lgtb",
+    "fem"
+   ],
+   "ambito": "online",
+   "lugar": "",
+   "gratuito": "sí",
+   "papeles": "no consta",
+   "contacto": {
+    "whatsapp": "+56 9 3291 9018",
+    "web": "https://vita-activa.org/",
+    "otros": "Signal: +56 9 3291 9018"
+   },
+   "horario": "",
+   "fuente": "https://vita-activa.org/",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion",
+   "ayuda": "salud",
+   "ayudaOrden": 2
+  },
+  {
+   "id": "o-acosoonline",
+   "estado": "publicado",
+   "bloque": "online",
+   "tipo": "online",
+   "urgente": false,
+   "nombre": "Acoso.Online",
+   "desc": {
+    "es": "Guía en cinco pasos si difunden imágenes íntimas tuyas sin permiso: denunciar en las plataformas, leyes, justicia, tecnología y comunidad. Tiene una página para España.",
+    "ca": "Guia en cinc passos si difonen imatges íntimes teves sense permís: denunciar a les plataformes, lleis, justícia, tecnologia i comunitat. Té una pàgina per a Espanya.",
+    "en": "Five-step guide if intimate images of you are shared without consent: platform reports, laws, justice, technology and community. Has a page for Spain."
+   },
+   "temas": [
+    "vd",
+    "vm"
+   ],
+   "ambito": "online",
+   "lugar": "",
+   "gratuito": "sí",
+   "papeles": "no consta",
+   "contacto": {
+    "web": "https://acoso.online/espana/"
+   },
+   "horario": "",
+   "fuente": "https://acoso.online/",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion"
+  },
+  {
+   "estado": "publicado",
+   "urgente": true,
+   "lugar": "",
+   "gratuito": "sí",
+   "papeles": "no consta",
+   "horario": "24 h, 365 días",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion",
+   "id": "l-024",
+   "bloque": "ayuda",
+   "tipo": "linea",
+   "nombre": "024 · Línea de atención a la conducta suicida",
+   "desc": {
+    "es": "Si piensas en quitarte la vida o te preocupa alguien cercano. Gratis y confidencial. Tiene intérpretes de otros idiomas y de lengua de signos.",
+    "ca": "Si penses a treure't la vida o et preocupa algú proper. Gratuït i confidencial. Té intèrprets d'altres idiomes i de llengua de signes.",
+    "en": "If you're thinking of ending your life or are worried about someone close. Free and confidential, with interpreters for other languages and sign language."
+   },
+   "temas": [
+    "sal"
+   ],
+   "ambito": "estatal",
+   "contacto": {
+    "tel": "024",
+    "web": "https://www.sanidad.gob.es/linea024/home.htm"
+   },
+   "fuente": "https://www.sanidad.gob.es/linea024/home.htm",
+   "ayuda": "salud",
+   "ayudaOrden": 0
+  },
+  {
+   "estado": "publicado",
+   "urgente": true,
+   "lugar": "",
+   "gratuito": "no consta",
+   "papeles": "no consta",
+   "horario": "24 h, 365 días",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion",
+   "id": "l-061",
+   "bloque": "ayuda",
+   "tipo": "linea",
+   "nombre": "061 · Salut Respon",
+   "desc": {
+    "es": "El teléfono de la salud de Cataluña: dudas de salud, también de salud mental y malestar emocional. Te orienta y, si hace falta, activa la ayuda.",
+    "ca": "El telèfon de la salut de Catalunya: dubtes de salut, també de salut mental i malestar emocional. T'orienta i, si cal, activa l'ajuda.",
+    "en": "Catalonia's health line: health questions, including mental health and emotional distress. It guides you and sends help if needed."
+   },
+   "temas": [
+    "sal"
+   ],
+   "ambito": "catalunya",
+   "contacto": {
+    "tel": "061"
+   },
+   "fuente": "https://barcelona.cat/internationalwelcome/en/need/healthcare/health-emergencies",
+   "ayuda": "salud",
+   "ayudaOrden": 1
+  },
+  {
+   "estado": "publicado",
+   "urgente": false,
+   "lugar": "",
+   "gratuito": "no consta",
+   "papeles": "no consta",
+   "horario": "",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion",
+   "id": "s-assir",
+   "bloque": "ayuda",
+   "tipo": "servicio",
+   "nombre": "ASSIR · Salud sexual y reproductiva en tu CAP",
+   "desc": {
+    "es": "Anticoncepción, pastilla del día después e interrupción voluntaria del embarazo, que en la sanidad pública es gratuita. Pregunta por el ASSIR de tu CAP o llama al 061.",
+    "ca": "Anticoncepció, píndola de l'endemà i interrupció voluntària de l'embaràs, que a la sanitat pública és gratuïta. Pregunta per l'ASSIR del teu CAP o truca al 061.",
+    "en": "Contraception, the morning-after pill and abortion, which is free in the public health system. Ask for the ASSIR at your health centre (CAP) or call 061."
+   },
+   "temas": [
+    "sal",
+    "fem"
+   ],
+   "ambito": "catalunya",
+   "contacto": {
+    "web": "https://canalsalut.gencat.cat/"
+   },
+   "fuente": "https://canalsalut.gencat.cat/.content/_A-Z/S/sida/professionals/sidahigsex.pdf",
+   "ayuda": "ssr",
+   "ayudaOrden": 0
+  },
+  {
+   "estado": "publicado",
+   "urgente": true,
+   "lugar": "",
+   "gratuito": "no consta",
+   "papeles": "no consta",
+   "horario": "",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion",
+   "id": "l-trata",
+   "bloque": "ayuda",
+   "tipo": "linea",
+   "nombre": "900 10 50 90 · Contra la trata de personas",
+   "desc": {
+    "es": "Policía Nacional. Para pedir ayuda o avisar de un caso de trata o explotación, también de forma anónima. La llamada no sale en la factura. Correo: trata@policia.es.",
+    "ca": "Policia Nacional. Per demanar ajuda o avisar d'un cas de tràfic de persones o explotació, també de manera anònima. La trucada no surt a la factura. Correu: trata@policia.es.",
+    "en": "Spanish National Police. To ask for help or report trafficking or exploitation, anonymously if you want. The call doesn't show on your bill. Email: trata@policia.es."
+   },
+   "temas": [
+    "vm",
+    "ext"
+   ],
+   "ambito": "estatal",
+   "contacto": {
+    "tel": "900 10 50 90",
+    "email": "trata@policia.es"
+   },
+   "fuente": "https://www.interior.gob.es/opencms/es/detalle/articulo/La-Policia-Nacional-libera-a-32-victimas-de-trata-y-desarticula-una-organizacion-criminal-dedicada-a-la-explotacion-sexual-de-mujeres/",
+   "ayuda": "vm",
+   "ayudaOrden": 3
+  },
+  {
+   "estado": "publicado",
+   "urgente": false,
+   "lugar": "Barcelona · Paral·lel",
+   "gratuito": "sí",
+   "papeles": "no consta",
+   "horario": "",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion",
+   "id": "b-saier",
+   "bloque": "presencial",
+   "tipo": "servicio",
+   "nombre": "SAIER · Atención a personas inmigrantes, emigrantes y refugiadas",
+   "desc": {
+    "es": "Servicio municipal: acogida, asesoría jurídica y trámites de extranjería, y asistencia jurídica para pedir asilo. Atiende con cita previa y con intérpretes.",
+    "ca": "Servei municipal: acollida, assessorament jurídic i tràmits d'estrangeria, i assistència jurídica per demanar asil. Atén amb cita prèvia i amb intèrprets.",
+    "en": "City service: reception, legal advice and immigration paperwork, plus legal help to apply for asylum. By appointment, with interpreters."
+   },
+   "temas": [
+    "ext",
+    "anti"
+   ],
+   "ambito": "barcelona",
+   "coords": [
+    41.3747,
+    2.1546
+   ],
+   "contacto": {
+    "tel": "932 562 700",
+    "email": "saierinfo@bcn.cat",
+    "web": "https://ajuntament.barcelona.cat/novaciutadania/ca/servei-datencio-immigrants-emigrants-i-refugiats-saier",
+    "otros": "Av. del Paral·lel, 202"
+   },
+   "fuente": "https://ajuntament.barcelona.cat/novaciutadania/sites/default/files/documents/16._saier.fullet.ca-ur.pdf",
+   "ayuda": "mig",
+   "ayudaOrden": 0
+  },
+  {
+   "estado": "publicado",
+   "urgente": false,
+   "lugar": "Barcelona · Raval",
+   "gratuito": "no consta",
+   "papeles": "no consta",
+   "horario": "",
+   "comprobado": "2026-12-19",
+   "origen": "ampliacion",
+   "id": "b-cear",
+   "bloque": "presencial",
+   "tipo": "entidad",
+   "nombre": "CEAR Catalunya",
+   "desc": {
+    "es": "Atención a personas refugiadas y migrantes: acogida, apoyo psicológico y jurídico, e inserción social y laboral.",
+    "ca": "Atenció a persones refugiades i migrades: acollida, suport psicològic i jurídic, i inserció social i laboral.",
+    "en": "Support for refugees and migrants: reception, psychological and legal help, and social and job inclusion."
+   },
+   "temas": [
+    "ext",
+    "viv",
+    "lab"
+   ],
+   "ambito": "barcelona",
+   "coords": [
+    41.3791,
+    2.1712
+   ],
+   "contacto": {
+    "tel": "93 301 25 39",
+    "web": "https://www.cear.es/donde-estamos/",
+    "otros": "C. de la Junta de Comerç, 26"
+   },
+   "fuente": "https://www.cear.es/donde-estamos/",
+   "ayuda": "mig",
+   "ayudaOrden": 1
+  }
+ ],
+ "referentes": [
+  {
+   "nombre": "Audre Lorde",
+   "desc": {
+    "es": "Poeta y ensayista feminista negra.",
+    "ca": "Poeta i assagista feminista negra.",
+    "en": "Black feminist poet and essayist."
+   }
+  },
+  {
+   "nombre": "Sylvia Wynter",
+   "desc": {
+    "es": "Escritora y pensadora jamaicana.",
+    "ca": "Escriptora i pensadora jamaicana.",
+    "en": "Jamaican writer and thinker."
+   }
+  },
+  {
+   "nombre": "Ochy Curiel",
+   "desc": {
+    "es": "Activista y antropóloga afrodominicana del feminismo decolonial.",
+    "ca": "Activista i antropòloga afrodominicana del feminisme decolonial.",
+    "en": "Afro-Dominican activist and anthropologist of decolonial feminism."
+   }
+  },
+  {
+   "nombre": "Yuderkys Espinosa",
+   "desc": {
+    "es": "Filósofa dominicana del feminismo decolonial.",
+    "ca": "Filòsofa dominicana del feminisme decolonial.",
+    "en": "Dominican philosopher of decolonial feminism."
+   }
+  },
+  {
+   "nombre": "Desirée Bela-Lobedde",
+   "desc": {
+    "es": "Escritora y activista afrodescendiente.",
+    "ca": "Escriptora i activista afrodescendent.",
+    "en": "Afro-descendant writer and activist."
+   }
+  },
+  {
+   "nombre": "Safia El Aaddam",
+   "desc": {
+    "es": "Escritora y activista antirracista.",
+    "ca": "Escriptora i activista antiracista.",
+    "en": "Writer and anti-racist activist."
+   }
+  },
+  {
+   "nombre": "Laura Arroyo",
+   "desc": {
+    "es": "Periodista y activista.",
+    "ca": "Periodista i activista.",
+    "en": "Journalist and activist."
+   }
+  },
+  {
+   "nombre": "Mastaquba",
+   "desc": {
+    "es": "Artista nombrada en la sesión.",
+    "ca": "Artista anomenada a la sessió.",
+    "en": "Artist named in the session."
+   }
+  },
+  {
+   "nombre": "Comunicación Radical y Decolonial",
+   "desc": {
+    "es": "Nombrada en la sesión entre las voces de referencia.",
+    "ca": "Anomenada a la sessió entre les veus de referència.",
+    "en": "Named in the session as a reference voice."
+   }
+  }
+ ],
+ "imaginamos": [
+  {
+   "id": "i-senderismo",
+   "titulo": {
+    "es": "Mujeres senderistas migrantes",
+    "ca": "Dones senderistes migrades",
+    "en": "Migrant women hikers"
+   },
+   "desc": {
+    "es": "Los grupos de montaña que existen son de mujeres locales. Queremos uno nuestro.",
+    "ca": "Els grups de muntanya que hi ha són de dones locals. En volem un de nostre.",
+    "en": "Existing hiking groups are mostly local women. We want our own."
+   },
+   "relacionados": [],
+   "de": "pizarra"
+  },
+  {
+   "id": "i-lgtbfem",
+   "titulo": {
+    "es": "Grupos de apoyo a colectivo LGTBI desde una mirada feminista",
+    "ca": "Grups de suport al col·lectiu LGTBI des d'una mirada feminista",
+    "en": "LGBTI support groups with a feminist outlook"
+   },
+   "desc": {
+    "es": "Espacios para mujeres, sobre todo negras y afrodescendientes, con mujeres mayores como referentes. Los que hay se dirigen sobre todo a hombres cis.",
+    "ca": "Espais per a dones, sobretot negres i afrodescendents, amb dones grans com a referents. Els que hi ha s'adrecen sobretot a homes cis.",
+    "en": "Spaces for women, especially Black and Afro-descendant women, with older women as role models. Existing ones mostly serve cis men."
+   },
+   "relacionados": [
+    "b-caladona",
+    "t-h2o",
+    "t-sai",
+    "t-gata"
+   ],
+   "de": "pizarra"
+  },
+  {
+   "id": "i-familias",
+   "titulo": {
+    "es": "Infancias: arte, terapia y grupos afterschool",
+    "ca": "Infàncies: art, teràpia i grups afterschool",
+    "en": "Childhoods: art, therapy and afterschool groups"
+   },
+   "desc": {
+    "es": "Grupos de arte, terapia y afterschool pensados para madres y familias migrantes.",
+    "ca": "Grups d'art, teràpia i afterschool pensats per a mares i famílies migrades.",
+    "en": "Art, therapy and afterschool groups designed for migrant mothers and families."
+   },
+   "relacionados": [
+    "t-dodepit",
+    "o-mnqcm"
+   ],
+   "de": "pizarra"
+  },
+  {
+   "id": "i-trabajo",
+   "titulo": {
+    "es": "Comunidad online: dónde encontrar trabajos sin contrato pero no abusivos",
+    "ca": "Comunitat en línia: on trobar feines sense contracte però no abusives",
+    "en": "Online community: where to find work without a contract that isn't abusive"
+   },
+   "desc": {
+    "es": "Mientras llega, aquí tienes sindicatos y asesorías que defienden tus derechos laborales, también si no tienes papeles.",
+    "ca": "Mentre arriba, aquí tens sindicats i assessories que defensen els teus drets laborals, també si no tens papers.",
+    "en": "Until then, here are unions and advice services that defend your labour rights, including if you don't have papers."
+   },
+   "relacionados": [
+    "b-sindillar",
+    "t-ccoo",
+    "t-ugt",
+    "b-palante",
+    "b-surt"
+   ],
+   "de": "pizarra"
+  },
+  {
+   "id": "i-trueque",
+   "titulo": {
+    "es": "Espacio de trueques de muebles",
+    "ca": "Espai d'intercanvi de mobles",
+    "en": "Furniture swap space"
+   },
+   "desc": {
+    "es": "Un lugar para intercambiar muebles y objetos al empezar a montar tu vida.",
+    "ca": "Un lloc per intercanviar mobles i objectes quan comences a muntar la teva vida.",
+    "en": "A place to swap furniture and household items when you're starting out."
+   },
+   "relacionados": [],
+   "de": "pizarra"
+  },
+  {
+   "id": "i-veg",
+   "titulo": {
+    "es": "Veganismo y vegetarianismo",
+    "ca": "Veganisme i vegetarianisme",
+    "en": "Veganism and vegetarianism"
+   },
+   "desc": {
+    "es": "Grupos, tiendas y recetas para comer sin productos animales al llegar a un país nuevo.",
+    "ca": "Grups, botigues i receptes per menjar sense productes animals quan arribes a un país nou.",
+    "en": "Groups, shops and recipes for plant-based eating in a new country."
+   },
+   "relacionados": [
+    "t-gata"
+   ],
+   "de": "pizarra"
+  },
+  {
+   "id": "i-guias",
+   "titulo": {
+    "es": "Guías y herramientas",
+    "ca": "Guies i eines",
+    "en": "Guides and tools"
+   },
+   "desc": {
+    "es": "Guías prácticas para cuidarnos en redes y responder al odio. Mareas prepara el kit Autodefensa Digital y el laboratorio Contradiscurso.",
+    "ca": "Guies pràctiques per cuidar-nos a les xarxes i respondre a l'odi. Mareas prepara el kit Autodefensa Digital i el laboratori Contradiscurs.",
+    "en": "Practical guides to stay safe online and respond to hate. Mareas is building the Digital Self-Defence kit and the Counter-speech lab."
+   },
+   "relacionados": [
+    "l-fembloc",
+    "l-siedigital"
+   ],
+   "de": "pizarra"
+  },
+  {
+   "id": "i-joven",
+   "titulo": {
+    "es": "Espacios con mirada joven",
+    "ca": "Espais amb mirada jove",
+    "en": "Spaces with a young perspective"
+   },
+   "desc": {
+    "es": "Muchos recursos son de personas adultas, catalanas o de hombres.",
+    "ca": "Molts recursos són de persones adultes, catalanes o d'homes.",
+    "en": "Many resources are run by older, Catalan or male people."
+   },
+   "relacionados": [
+    "b-cjb",
+    "t-ocell",
+    "t-aratescolto",
+    "t-q0"
+   ],
+   "de": "sesion"
+  },
+  {
+   "id": "i-fuera",
+   "titulo": {
+    "es": "Recursos fuera de Barcelona",
+    "ca": "Recursos fora de Barcelona",
+    "en": "Resources outside Barcelona"
+   },
+   "desc": {
+    "es": "En Tarragona, en Mataró y en las afueras de Barcelona existen, pero no se conocen. Vamos sumando.",
+    "ca": "A Tarragona, a Mataró i als afores de Barcelona existeixen, però no es coneixen. Anem sumant.",
+    "en": "They exist in Tarragona, Mataró and around Barcelona, but people don't know them. We keep adding."
+   },
+   "relacionados": [
+    "t-gata",
+    "t-q0",
+    "t-siadsalou",
+    "t-sai"
+   ],
+   "de": "sesion"
+  },
+  {
+   "id": "i-paris",
+   "titulo": {
+    "es": "Una red en París",
+    "ca": "Una xarxa a París",
+    "en": "A network in Paris"
+   },
+   "desc": {
+    "es": "Allí hay muy poco y cuesta acceder.",
+    "ca": "Allà n'hi ha molt poc i costa accedir-hi.",
+    "en": "There is very little there, and it's hard to access."
+   },
+   "relacionados": [],
+   "de": "sesion"
+  }
+ ],
+ "necesidades": [
+  {
+   "id": "papeles",
+   "nombre": {
+    "es": "Papeles y trámites",
+    "ca": "Papers i tràmits",
+    "en": "Papers and paperwork"
+   },
+   "recursos": [
+    "b-saier",
+    "b-cear",
+    "b-palante",
+    "b-acathi",
+    "t-q0",
+    "t-adat",
+    "t-ugt",
+    "t-ariadna",
+    "t-logos",
+    "b-caritas"
+   ]
+  },
+  {
+   "id": "trabajo",
+   "nombre": {
+    "es": "Trabajo",
+    "ca": "Feina",
+    "en": "Work"
+   },
+   "recursos": [
+    "b-sindillar",
+    "b-surt",
+    "b-palante",
+    "t-ccoo",
+    "t-ugt",
+    "t-gentis",
+    "t-vincle",
+    "t-ariadna",
+    "t-ocell",
+    "b-singa",
+    "b-cear"
+   ]
+  },
+  {
+   "id": "casa",
+   "nombre": {
+    "es": "Casa",
+    "ca": "Casa",
+    "en": "Housing"
+   },
+   "recursos": [
+    "l-cuesb",
+    "b-caritas",
+    "b-cear"
+   ]
+  },
+  {
+   "id": "animo",
+   "nombre": {
+    "es": "Apoyo emocional",
+    "ca": "Suport emocional",
+    "en": "Emotional support"
+   },
+   "recursos": [
+    "l-061",
+    "l-024",
+    "t-aratescolto",
+    "t-ocell",
+    "t-muralla",
+    "b-palante",
+    "b-acathi",
+    "b-och",
+    "t-sai",
+    "t-siad",
+    "t-siadsalou",
+    "t-heroines",
+    "t-vincle",
+    "o-vitaactiva"
+   ]
+  },
+  {
+   "id": "sexual",
+   "nombre": {
+    "es": "Salud sexual",
+    "ca": "Salut sexual",
+    "en": "Sexual health"
+   },
+   "recursos": [
+    "s-assir",
+    "l-061",
+    "t-assexora",
+    "b-acathi",
+    "t-h2o",
+    "o-morras"
+   ]
+  },
+  {
+   "id": "violencia",
+   "nombre": {
+    "es": "Vivo violencia",
+    "ca": "Visc violència",
+    "en": "I'm facing violence"
+   },
+   "recursos": [
+    "l-112",
+    "l-016",
+    "l-900900120",
+    "l-mossos-wa",
+    "l-sara",
+    "l-cuesb",
+    "t-siad",
+    "t-sie",
+    "t-siadsalou",
+    "t-siadreus",
+    "t-heroines",
+    "t-terma",
+    "t-puntlila",
+    "t-adat",
+    "l-trata",
+    "v-cm24",
+    "a-iam"
+   ]
+  },
+  {
+   "id": "redes",
+   "nombre": {
+    "es": "Me acosan en internet",
+    "ca": "M'assetgen a internet",
+    "en": "I'm being harassed online"
+   },
+   "recursos": [
+    "l-siedigital",
+    "l-fembloc",
+    "o-aepd",
+    "o-stopncii",
+    "o-acosoonline",
+    "l-017",
+    "b-fiscalia",
+    "o-vitaactiva",
+    "o-accessnow"
+   ]
+  },
+  {
+   "id": "racismo",
+   "nombre": {
+    "es": "Racismo o discriminación",
+    "ca": "Racisme o discriminació",
+    "en": "Racism or discrimination"
+   },
+   "recursos": [
+    "l-021",
+    "b-sosracisme",
+    "s-oitnd",
+    "b-ond",
+    "b-iridia",
+    "b-fiscalia",
+    "l-028",
+    "b-och",
+    "t-sai",
+    "b-metges"
+   ]
+  },
+  {
+   "id": "lgtb",
+   "nombre": {
+    "es": "LGTBIQ+",
+    "ca": "LGTBIQ+",
+    "en": "LGBTIQ+"
+   },
+   "recursos": [
+    "l-028",
+    "t-sai",
+    "t-h2o",
+    "b-acathi",
+    "b-centrelgtbi",
+    "b-och",
+    "b-caladona",
+    "t-gata",
+    "t-puntlila",
+    "l-fembloc",
+    "o-vitaactiva"
+   ]
+  },
+  {
+   "id": "gente",
+   "nombre": {
+    "es": "Conocer gente",
+    "ca": "Conèixer gent",
+    "en": "Meet people"
+   },
+   "recursos": [
+    "t-gata",
+    "b-caladona",
+    "b-singa",
+    "b-palante",
+    "b-cronopios",
+    "b-cjb",
+    "b-ibnbattuta",
+    "t-h2o",
+    "t-ariadna",
+    "t-adat",
+    "t-nouscamins",
+    "o-afrocolectiva",
+    "o-afrofeminas"
+   ]
+  },
+  {
+   "id": "familia",
+   "nombre": {
+    "es": "Familia y crianza",
+    "ca": "Família i criança",
+    "en": "Family and parenting"
+   },
+   "recursos": [
+    "t-dodepit",
+    "t-terma",
+    "t-sie",
+    "t-nouscamins",
+    "o-mnqcm"
+   ]
+  }
+ ],
+ "busqueda": [
+  {
+   "palabras": [
+    "papel",
+    "papers",
+    "nie",
+    "tie",
+    "residencia",
+    "arraigo",
+    "arrelament",
+    "regulariz",
+    "visado",
+    "visa",
+    "pasaporte",
+    "passaport",
+    "passport",
+    "nacionalidad",
+    "nacionalitat",
+    "extranjer",
+    "estranger",
+    "irregular",
+    "permiso",
+    "permis",
+    "permit",
+    "asilo",
+    "asil",
+    "asylum",
+    "refugi",
+    "refugee",
+    "immigra",
+    "migra"
+   ],
+   "recursos": [
+    "b-saier",
+    "b-cear",
+    "b-palante",
+    "b-acathi",
+    "t-q0",
+    "t-adat",
+    "t-ugt",
+    "t-ariadna",
+    "t-logos",
+    "b-caritas"
+   ]
+  },
+  {
+   "palabras": [
+    "empadron",
+    "padron",
+    "padro",
+    "tramite",
+    "tramit",
+    "cita",
+    "burocra",
+    "paperwork",
+    "registro",
+    "certificado"
+   ],
+   "recursos": [
+    "b-saier",
+    "b-palante",
+    "t-adat",
+    "t-q0",
+    "t-logos",
+    "t-ugt"
+   ],
+   "indirecto": true
+  },
+  {
+   "palabras": [
+    "abogad",
+    "advocad",
+    "lawyer",
+    "legal",
+    "jurid",
+    "juici",
+    "juridic",
+    "asesoria",
+    "assessoria"
+   ],
+   "recursos": [
+    "b-saier",
+    "b-palante",
+    "b-sosracisme",
+    "b-iridia",
+    "b-och",
+    "b-acathi",
+    "b-cear",
+    "t-siad",
+    "t-siadsalou",
+    "t-sai",
+    "t-nouscamins",
+    "t-terma",
+    "t-ariadna",
+    "v-cm24",
+    "a-iam"
+   ]
+  },
+  {
+   "palabras": [
+    "denunci",
+    "report",
+    "queja",
+    "queixa",
+    "complain"
+   ],
+   "recursos": [
+    "s-oitnd",
+    "b-ond",
+    "b-sosracisme",
+    "b-fiscalia",
+    "b-iridia",
+    "l-021",
+    "l-028",
+    "l-mossos-wa"
+   ]
+  },
+  {
+   "palabras": [
+    "polici",
+    "police",
+    "mossos"
+   ],
+   "recursos": [
+    "l-112",
+    "l-mossos-wa",
+    "b-iridia",
+    "l-trata"
+   ]
+  },
+  {
+   "palabras": [
+    "psicolog",
+    "terapia",
+    "terapeut",
+    "therap",
+    "psycholog",
+    "ansied",
+    "ansiet",
+    "anxi",
+    "depres",
+    "triste",
+    "trist",
+    "sad",
+    "soledad",
+    "soledat",
+    "lonel",
+    "animo",
+    "emocion",
+    "emotion",
+    "mental",
+    "angust",
+    "angoix",
+    "estres",
+    "stress",
+    "duelo",
+    "agobi",
+    "panico",
+    "panic"
+   ],
+   "recursos": [
+    "l-061",
+    "l-024",
+    "t-aratescolto",
+    "t-ocell",
+    "t-muralla",
+    "b-palante",
+    "b-acathi",
+    "b-och",
+    "t-sai",
+    "t-siad",
+    "t-siadsalou",
+    "t-heroines",
+    "t-vincle",
+    "o-vitaactiva"
+   ]
+  },
+  {
+   "palabras": [
+    "suicid",
+    "suicidi",
+    "matarme",
+    "morir"
+   ],
+   "recursos": [
+    "l-024",
+    "l-112",
+    "l-061",
+    "t-aratescolto"
+   ]
+  },
+  {
+   "palabras": [
+    "abort",
+    "interrup",
+    "embaraz",
+    "embaras",
+    "pregnan",
+    "anticoncep",
+    "contracep",
+    "pastilla",
+    "pildora",
+    "pindola",
+    "ginecolog",
+    "gynec",
+    "preservativ",
+    "condom",
+    "regla",
+    "menstru"
+   ],
+   "recursos": [
+    "s-assir",
+    "l-061",
+    "o-morras"
+   ]
+  },
+  {
+   "palabras": [
+    "vih",
+    "hiv",
+    "sida",
+    "sifilis",
+    "its",
+    "sti",
+    "venere"
+   ],
+   "recursos": [
+    "t-assexora",
+    "b-acathi",
+    "s-assir"
+   ]
+  },
+  {
+   "palabras": [
+    "medic",
+    "doctor",
+    "enferm",
+    "salud",
+    "salut",
+    "health",
+    "hospital",
+    "cap",
+    "dolor"
+   ],
+   "recursos": [
+    "l-061",
+    "l-112",
+    "s-assir",
+    "b-metges"
+   ]
+  },
+  {
+   "palabras": [
+    "casa",
+    "piso",
+    "pis",
+    "vivienda",
+    "habitat",
+    "habitacion",
+    "habitacio",
+    "alquiler",
+    "alquilar",
+    "lloguer",
+    "llogar",
+    "rent",
+    "desahuci",
+    "desnonament",
+    "evict",
+    "calle",
+    "techo",
+    "sostre",
+    "dormir",
+    "albergue",
+    "alberg",
+    "hous",
+    "homeless",
+    "hogar",
+    "llar"
+   ],
+   "recursos": [
+    "l-cuesb",
+    "b-caritas",
+    "b-cear"
+   ]
+  },
+  {
+   "palabras": [
+    "comida",
+    "comer",
+    "aliment",
+    "menjar",
+    "food",
+    "hambre",
+    "hungry",
+    "ropa",
+    "roba",
+    "clothes",
+    "dinero",
+    "diners",
+    "money",
+    "ayuda",
+    "ajuda"
+   ],
+   "recursos": [
+    "b-caritas",
+    "l-cuesb"
+   ],
+   "indirecto": true
+  },
+  {
+   "palabras": [
+    "trabaj",
+    "emple",
+    "feina",
+    "treball",
+    "job",
+    "work",
+    "curro",
+    "contrato",
+    "contract",
+    "despid",
+    "acomiad",
+    "sueldo",
+    "salari",
+    "salary",
+    "paro",
+    "atur",
+    "curricul",
+    "cv",
+    "laboral"
+   ],
+   "recursos": [
+    "b-sindillar",
+    "b-surt",
+    "b-palante",
+    "t-ccoo",
+    "t-ugt",
+    "t-gentis",
+    "t-vincle",
+    "t-ariadna",
+    "t-ocell",
+    "b-singa",
+    "b-cear"
+   ]
+  },
+  {
+   "palabras": [
+    "limpieza",
+    "limpiar",
+    "neteja",
+    "clean",
+    "cuidador",
+    "cuidados",
+    "cures",
+    "interna",
+    "domestic"
+   ],
+   "recursos": [
+    "b-sindillar",
+    "b-palante",
+    "t-ccoo",
+    "t-ugt"
+   ]
+  },
+  {
+   "palabras": [
+    "emprend",
+    "negocio",
+    "negoci",
+    "business",
+    "autonom",
+    "empresa"
+   ],
+   "recursos": [
+    "b-singa"
+   ]
+  },
+  {
+   "palabras": [
+    "maltrat",
+    "malos",
+    "violen",
+    "agres",
+    "abus",
+    "golpe",
+    "pega",
+    "violacion",
+    "violacio",
+    "rape",
+    "pareja",
+    "parella",
+    "marido",
+    "marit",
+    "miedo",
+    "pes",
+    "por",
+    "control"
+   ],
+   "recursos": [
+    "l-112",
+    "l-016",
+    "l-900900120",
+    "l-mossos-wa",
+    "l-sara",
+    "l-cuesb",
+    "t-siad",
+    "t-sie",
+    "t-siadsalou",
+    "t-siadreus",
+    "t-heroines",
+    "t-terma",
+    "t-puntlila",
+    "t-adat",
+    "l-trata",
+    "v-cm24",
+    "a-iam"
+   ]
+  },
+  {
+   "palabras": [
+    "separa",
+    "divorci",
+    "divorce",
+    "custodia"
+   ],
+   "recursos": [
+    "t-terma",
+    "t-siad",
+    "t-siadsalou",
+    "t-siadreus"
+   ]
+  },
+  {
+   "palabras": [
+    "acoso",
+    "acosa",
+    "assetj",
+    "harass",
+    "stalk",
+    "foto",
+    "photo",
+    "nude",
+    "intim",
+    "sextor",
+    "sexting",
+    "perfil",
+    "doxx",
+    "deepfake",
+    "difund",
+    "amenaz",
+    "amenac",
+    "threat"
+   ],
+   "recursos": [
+    "l-siedigital",
+    "l-fembloc",
+    "o-aepd",
+    "o-stopncii",
+    "o-acosoonline",
+    "l-017",
+    "b-fiscalia",
+    "o-vitaactiva",
+    "o-accessnow"
+   ]
+  },
+  {
+   "palabras": [
+    "racis",
+    "odio",
+    "odi",
+    "hate",
+    "discrimin",
+    "insult",
+    "xenof",
+    "xenophob",
+    "negra",
+    "gitan",
+    "gitana"
+   ],
+   "recursos": [
+    "l-021",
+    "b-sosracisme",
+    "s-oitnd",
+    "b-ond",
+    "b-iridia",
+    "b-fiscalia",
+    "l-028",
+    "b-och",
+    "t-sai",
+    "b-metges"
+   ]
+  },
+  {
+   "palabras": [
+    "gay",
+    "lesbian",
+    "trans",
+    "transexual",
+    "transgenero",
+    "bisex",
+    "queer",
+    "lgbt",
+    "lgtb",
+    "homosex",
+    "homofob",
+    "transfob",
+    "binari"
+   ],
+   "recursos": [
+    "l-028",
+    "t-sai",
+    "t-h2o",
+    "b-acathi",
+    "b-centrelgtbi",
+    "b-och",
+    "b-caladona",
+    "t-gata",
+    "t-puntlila",
+    "l-fembloc",
+    "o-vitaactiva"
+   ]
+  },
+  {
+   "palabras": [
+    "amig",
+    "amic",
+    "friend",
+    "gente",
+    "gent",
+    "people",
+    "grupo",
+    "grup",
+    "comunidad",
+    "comunitat",
+    "community",
+    "quedar",
+    "ocio",
+    "oci",
+    "voluntar",
+    "conocer",
+    "coneixer",
+    "taller",
+    "workshop"
+   ],
+   "recursos": [
+    "t-gata",
+    "b-caladona",
+    "b-singa",
+    "b-palante",
+    "b-cronopios",
+    "b-cjb",
+    "b-ibnbattuta",
+    "t-h2o",
+    "t-ariadna",
+    "t-adat",
+    "t-nouscamins",
+    "o-afrocolectiva",
+    "o-afrofeminas"
+   ]
+  },
+  {
+   "palabras": [
+    "madre",
+    "mare",
+    "mother",
+    "bebe",
+    "baby",
+    "lactan",
+    "breastfeed",
+    "crianza",
+    "crianca",
+    "hijo",
+    "hija",
+    "fill",
+    "child",
+    "familia",
+    "family",
+    "maternid",
+    "maternit",
+    "parenting"
+   ],
+   "recursos": [
+    "t-dodepit",
+    "t-terma",
+    "t-sie",
+    "t-nouscamins",
+    "o-mnqcm"
+   ]
+  },
+  {
+   "palabras": [
+    "catalan",
+    "catala",
+    "castellano",
+    "castella",
+    "espanol",
+    "spanish",
+    "idioma",
+    "language",
+    "clase",
+    "classe",
+    "curso",
+    "curs",
+    "aprender",
+    "aprendre",
+    "learn",
+    "alfabet"
+   ],
+   "recursos": [
+    "t-ugt",
+    "t-ariadna",
+    "b-acathi",
+    "b-palante"
+   ]
+  },
+  {
+   "palabras": [
+    "ordenador",
+    "ordinador",
+    "computer",
+    "informatic",
+    "movil",
+    "mobil",
+    "internet",
+    "correo"
+   ],
+   "recursos": [
+    "t-logos",
+    "t-vincle",
+    "b-palante",
+    "l-017"
+   ]
+  },
+  {
+   "palabras": [
+    "joven",
+    "jove",
+    "young",
+    "juvent",
+    "youth"
+   ],
+   "recursos": [
+    "t-aratescolto",
+    "t-ocell",
+    "b-cjb",
+    "t-h2o",
+    "t-q0"
+   ]
+  },
+  {
+   "palabras": [
+    "trata",
+    "tracta",
+    "explota",
+    "explotacio",
+    "traffick",
+    "prostitu"
+   ],
+   "recursos": [
+    "l-trata",
+    "l-016",
+    "t-assexora"
+   ]
+  },
+  {
+   "palabras": [
+    "hacke",
+    "hack",
+    "robado",
+    "robaron",
+    "estafa",
+    "scam",
+    "cuenta",
+    "compte",
+    "robad",
+    "robat",
+    "stolen",
+    "phishing",
+    "contrasena",
+    "contrasenya",
+    "password"
+   ],
+   "recursos": [
+    "l-017",
+    "l-siedigital",
+    "l-fembloc",
+    "t-logos"
+   ]
+  }
+ ]
+}
