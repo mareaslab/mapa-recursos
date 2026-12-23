@@ -343,7 +343,7 @@ function applyLang(){
   document.querySelectorAll("[data-tp]").forEach(e=>e.placeholder=t(e.dataset.tp));
   document.querySelectorAll("[data-ta]").forEach(e=>e.setAttribute("aria-label",t(e.dataset.ta)));
   document.querySelectorAll(".langs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===lang));
-  document.title=t("title")+" · Mareas";
+  document.title=t("title").replace(/<[^>]+>/g,"")+" · Mareas";
   if(D){fillControls();renderAll()}
 }
 
