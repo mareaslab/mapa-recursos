@@ -24,7 +24,7 @@ Después, abrir <http://localhost:8000>.
 | `data/recursos.json` | Los recursos. Es lo único que hay que tocar para añadir o corregir uno |
 | `data/base-cat.json` | Mapa base, para cuando no carga OpenStreetMap |
 | `img/` | Logos de las entidades colaboradoras |
-| `fonts/`, `vendor/leaflet/` | Tipografías y Leaflet 1.9.4, sin servicios externos |
+| `fonts/`, `vendor/` | Tipografías, Leaflet 1.9.4 y Leaflet.markercluster 1.5.3 (agrupa los puntos cercanos) |
 
 ## Añadir o corregir un recurso
 
@@ -43,5 +43,5 @@ Después, abrir <http://localhost:8000>.
 
 - Mapa creado colectivamente por las participantes de la Escuela Voces en Contracorriente y la comunidad de Mareas.
 - Mapa base: © colaboradores de [OpenStreetMap](https://www.openstreetmap.org/copyright).
-- [Leaflet](https://leafletjs.com) (BSD-2-Clause). Tipografías Unbounded, Source Serif 4 y Space Mono (SIL OFL; las licencias están en `fonts/`).
+- [Leaflet](https://leafletjs.com) (BSD-2-Clause) y [Leaflet.markercluster](https://github.com/Leaflet/Leaflet.markercluster) (MIT). Tipografías Unbounded, Source Serif 4 y Space Mono (SIL OFL; las licencias están en `fonts/`).
 - Los logos pertenecen a sus entidades.

@@ -7,6 +7,7 @@
 <meta name="description" content="Mapa de recursos comunitarios de Mareas: colectivas, servicios públicos, líneas de ayuda y espacios online en Camp de Tarragona, Barcelona y todo el Estado.">
 <meta name="theme-color" content="#F3EEFF">
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="vendor/markercluster/MarkerCluster.css">
 <style>
 /* Marca Mareas: violeta #5527E8 · aguamarina #35E8D0 · rosa #FF4DA6 (solo detalles) · tinta #1A0B3D · lavanda #F3EEFF. Unbounded + Space Mono. */
 :root{color-scheme:light dark;--violet:#5527E8;--aqua:#35E8D0;--pink:#FF4DA6;--inkfix:#1A0B3D;--lav:#F3EEFF;--bg:light-dark(#F3EEFF,#120830);--surface:light-dark(#fff,#1d1048);--ink:light-dark(#1A0B3D,#F3EEFF);--mute:light-dark(#5a4d7a,#b9acdf);--vt:light-dark(#5527E8,#a68cff);--line:light-dark(#ddd2fb,#34216f);--chip:light-dark(#F3EEFF,#2a1862);--land:light-dark(#e6dcff,#26155c);--sea:light-dark(#d6f8f3,#0e2340);--focus:light-dark(#1A0B3D,#35E8D0)}
@@ -312,6 +313,7 @@ footer .chk input{accent-color:var(--aqua)}
 </footer>
 
 <script src="vendor/leaflet/leaflet.js"></script>
+<script src="vendor/markercluster/leaflet.markercluster.js"></script>
 <script>
 {
 const T={
@@ -324,7 +326,7 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const safeUrl=u=>/^https?:\/\//i.test(u||"")?u:"";
 let lang="es",D=null,map=null,markers={},tema="",need="",limit=12,sel=null,fitted=false,refit=false;
 const BOUNDS=[[41.05,1.02],[41.47,2.27]];
-const fitAll=()=>{const ms=Object.values(markers);if(ms.length){map.fitBounds(L.featureGroup(ms).getBounds(),{paddingTopLeft:[36,36],paddingBottomRight:[116,36],maxZoom:12})}else map.fitBounds(BOUNDS)};
+const fitAll=()=>{const ms=Object.values(markers);if(ms.length){map.fitBounds(L.featureGroup(ms).getBounds(),{paddingTopLeft:[34,104],paddingBottomRight:[34,40],maxZoom:14})}else map.fitBounds(BOUNDS)};
 try{const s=localStorage.getItem("mareas-mapa-lang");if(s&&T[s])lang=s;else{const n=(navigator.language||"").slice(0,2);if(T[n])lang=n}}catch(e){}
 const t=k=>T[lang][k]??T.es[k]??k;
 const L3=o=>o?(o[lang]||o.es||""):"";
@@ -380,9 +382,9 @@ function card(r,pre="r-"){
 
 const team=()=>$("#team").checked;
 function visible(r){return r.estado==="publicado"||team()}
-const T2={es:{gSes:"Salieron en la sesión",gMore:"Y también te pueden servir",gPend:"Pendientes de confirmar",gOpt:"Opcionales: por decidir si entran",opt:"Opcional, por decidir",legend:"Punto lleno: salió en la sesión. Punto hueco: recurso relacionado."},
-ca:{gSes:"Van sortir a la sessió",gMore:"I també et poden servir",gPend:"Pendents de confirmar",gOpt:"Opcionals: per decidir si hi entren",opt:"Opcional, per decidir",legend:"Punt ple: va sortir a la sessió. Punt buit: recurs relacionat."},
-en:{gSes:"Shared in the session",gMore:"Also useful",gPend:"Waiting for confirmation",gOpt:"Optional: still deciding",opt:"Optional, to be decided",legend:"Filled dot: shared in the session. Hollow dot: related resource."}};
+const T2={es:{gSes:"Salieron en la sesión",gMore:"Y también te pueden servir",gPend:"Pendientes de confirmar",gOpt:"Opcionales: por decidir si entran",opt:"Opcional, por decidir",legend:"Lleno: salió en la sesión. Hueco: recurso relacionado. Con número: varios juntos; tócalo para ampliar."},
+ca:{gSes:"Van sortir a la sessió",gMore:"I també et poden servir",gPend:"Pendents de confirmar",gOpt:"Opcionals: per decidir si hi entren",opt:"Opcional, per decidir",legend:"Ple: va sortir a la sessió. Buit: recurs relacionat. Amb número: n'hi ha més d'un; toca'l per ampliar."},
+en:{gSes:"Shared in the session",gMore:"Also useful",gPend:"Waiting for confirmation",gOpt:"Optional: still deciding",opt:"Optional, to be decided",legend:"Filled: shared in the session. Hollow: related resource. With a number: several together; tap to zoom in."}};
 const t2=k=>(T2[lang]||T2.es)[k];
 const ses=r=>!!r.origen&&r.origen!=="ampliacion";
 const grp=r=>r.estado==="opcional"?3:r.estado!=="publicado"?2:ses(r)?0:1;
@@ -392,9 +394,9 @@ function grouped(items,full){
   return items.map(r=>{const g=grp(r);let h="";if(used.size>1&&g!==last){h=`<h3 class="grp">${esc(t2(GK[g]))}</h3>`;last=g}return h+card(r)}).join("");
 }
 const T3={
-es:{ask:"¿Qué necesitas?",tema:"Tema",list:"Lista",map:"Mapa",view:"Ver como",more:"Ver {n} más",found:"<b>{n}</b> recursos para «{q}»",found1:"<b>1</b> recurso para «{q}»",near:"No aparece con esas palabras, pero aquí te pueden orientar. Llama o escribe antes para confirmarlo.",some:"No hay nada que lo reúna todo. Esto es lo más parecido.",zero:"No encontramos nada para «{q}».",zeroF:"Con estos filtros no hay nada.",zeroT:"Prueba con otra palabra o elige arriba lo que necesitas.",clear:"Quitar filtros",tell:"Cuéntanos qué falta",danger:"Si hay peligro ahora mismo, llama al 112."},
-ca:{ask:"Què necessites?",tema:"Tema",list:"Llista",map:"Mapa",view:"Veure com",more:"Veure'n {n} més",found:"<b>{n}</b> recursos per a «{q}»",found1:"<b>1</b> recurs per a «{q}»",near:"No hi surt amb aquestes paraules, però aquí et poden orientar. Truca o escriu abans per confirmar-ho.",some:"No hi ha res que ho reuneixi tot. Això és el que més s'hi assembla.",zero:"No trobem res per a «{q}».",zeroF:"Amb aquests filtres no hi ha res.",zeroT:"Prova una altra paraula o tria a dalt el que necessites.",clear:"Treure filtres",tell:"Explica'ns què hi falta",danger:"Si hi ha perill ara mateix, truca al 112."},
-en:{ask:"What do you need?",tema:"Topic",list:"List",map:"Map",view:"View as",more:"Show {n} more",found:"<b>{n}</b> resources for “{q}”",found1:"<b>1</b> resource for “{q}”",near:"Nobody lists it in those words, but they may be able to guide you. Call or write first to check.",some:"Nothing covers all of that. These are the closest.",zero:"We found nothing for “{q}”.",zeroF:"Nothing matches these filters.",zeroT:"Try another word, or choose what you need above.",clear:"Clear filters",tell:"Tell us what's missing",danger:"If there is danger right now, call 112."}};
+es:{zAll:"Todo",zGo:"Ir a una zona del mapa",clu:"{n} recursos en esta zona. Ampliar",ask:"¿Qué necesitas?",tema:"Tema",list:"Lista",map:"Mapa",view:"Ver como",more:"Ver {n} más",found:"<b>{n}</b> recursos para «{q}»",found1:"<b>1</b> recurso para «{q}»",near:"No aparece con esas palabras, pero aquí te pueden orientar. Llama o escribe antes para confirmarlo.",some:"No hay nada que lo reúna todo. Esto es lo más parecido.",zero:"No encontramos nada para «{q}».",zeroF:"Con estos filtros no hay nada.",zeroT:"Prueba con otra palabra o elige arriba lo que necesitas.",clear:"Quitar filtros",tell:"Cuéntanos qué falta",danger:"Si hay peligro ahora mismo, llama al 112."},
+ca:{zAll:"Tot",zGo:"Ves a una zona del mapa",clu:"{n} recursos en aquesta zona. Amplia",ask:"Què necessites?",tema:"Tema",list:"Llista",map:"Mapa",view:"Veure com",more:"Veure'n {n} més",found:"<b>{n}</b> recursos per a «{q}»",found1:"<b>1</b> recurs per a «{q}»",near:"No hi surt amb aquestes paraules, però aquí et poden orientar. Truca o escriu abans per confirmar-ho.",some:"No hi ha res que ho reuneixi tot. Això és el que més s'hi assembla.",zero:"No trobem res per a «{q}».",zeroF:"Amb aquests filtres no hi ha res.",zeroT:"Prova una altra paraula o tria a dalt el que necessites.",clear:"Treure filtres",tell:"Explica'ns què hi falta",danger:"Si hi ha perill ara mateix, truca al 112."},
+en:{zAll:"All",zGo:"Go to an area of the map",clu:"{n} resources in this area. Zoom in",ask:"What do you need?",tema:"Topic",list:"List",map:"Map",view:"View as",more:"Show {n} more",found:"<b>{n}</b> resources for “{q}”",found1:"<b>1</b> resource for “{q}”",near:"Nobody lists it in those words, but they may be able to guide you. Call or write first to check.",some:"Nothing covers all of that. These are the closest.",zero:"We found nothing for “{q}”.",zeroF:"Nothing matches these filters.",zeroT:"Try another word, or choose what you need above.",clear:"Clear filters",tell:"Tell us what's missing",danger:"If there is danger right now, call 112."}};
 const t3=k=>(T3[lang]||T3.es)[k];
 const norm=x=>String(x||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g," ").trim();
 const STOP=new Set("a al amb and any como con de del des el els em en es for han hay how i in is it la las les lo los me mi mis my necesito necessito need no o of on para per por que quiero se sin sense sobre su the to tu un una vull want with y yo donde help soy estoy tengo busco puedo am soc estic tinc puc cerca near ayudar".split(" "));
@@ -469,7 +471,7 @@ function renderMapList(){
   $("#list").innerHTML=items.length?head+(active?shown.map(one).join(""):grouped(shown,items))+(rest>0?`<button type="button" class="btn morebtn" data-more="1">${t3("more").replace("{n}",rest)}</button>`:"")
     :`<div class="zero"><h3>${esc(raw?t3("zero").replace("{q}",raw):t3("zeroF"))}</h3><p>${esc(t3("zeroT"))}</p><div class="btns"><button type="button" class="btn fill" data-clear="1">${esc(t3("clear"))}</button><button type="button" class="btn" data-tell="1">${esc(t3("tell"))}</button></div></div>`;
   const onmap=items.filter(r=>r.coords&&r.bloque!=="online");
-  $("#count").innerHTML=!items.length?"":(q?t3(items.length===1?"found1":"found").replace("{n}",items.length).replace("{q}",esc(q)):t("count").replace("{n}",items.length))+". "+t("onmap").replace("{m}",onmap.length)+". <span class=\"lgd\"><i class=\"d f\"></i><i class=\"d o\"></i>"+esc(t2("legend"))+"</span>";
+  $("#count").innerHTML=!items.length?"":(q?t3(items.length===1?"found1":"found").replace("{n}",items.length).replace("{q}",esc(q)):t("count").replace("{n}",items.length))+". "+t("onmap").replace("{m}",onmap.length)+". <span class=\"lgd\"><i class=\"d f\"></i><i class=\"d o\"></i><i class=\"d n\" aria-hidden=\"true\">3</i>"+esc(t2("legend"))+"</span>";
   rowsForExport=items.map(r=>({Nombre:r.nombre,Lugar:r.lugar||"",Descripción:L3(r.desc),Teléfono:r.contacto?.tel||"",Web:r.contacto?.web||"",Correo:r.contacto?.email||"",Estado:r.estado}));
   if(map){drawMarkers(onmap);if(refit&&$("#map").clientWidth){fitAll();refit=false}}
 }
@@ -512,7 +514,7 @@ function renderHelp(){
 function renderAll(){renderMapList();renderOnline();renderRefs();renderIma();renderHelp();$("#upd").textContent=fmtDate(D.actualizado)}
 
 function initMap(base){
-  map=L.map("map",{zoomControl:true,attributionControl:true,scrollWheelZoom:false,zoomSnap:.25}).setView([41.26,1.65],9);
+  map=L.map("map",{zoomControl:false,maxZoom:18,attributionControl:true,scrollWheelZoom:false,zoomSnap:.25}).setView([41.26,1.65],9);
   map.createPane("base").style.zIndex=150;map.createPane("labels").style.zIndex=160;
   if(base){
     L.geoJSON(base,{pane:"base",interactive:false,style:f=>({className:"b-"+f.properties.k,weight:f.properties.k==="prov"?1.6:f.properties.k==="muni"?.5:0})}).addTo(map);
@@ -521,15 +523,45 @@ function initMap(base){
   }
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).on("tileload",()=>$("#map").classList.add("tiles")).addTo(map);
   map.on("click",()=>map.scrollWheelZoom.enable());
+  map.attributionControl.setPrefix('<a href="https://leafletjs.com">Leaflet</a>');
+  L.control.zoom({position:"bottomleft"}).addTo(map);
+  const zc=L.control({position:"topleft"});
+  zc.onAdd=()=>{zones=L.DomUtil.create("div","zones");zones.setAttribute("role","group");L.DomEvent.disableClickPropagation(zones);
+    zones.addEventListener("click",e=>{const b=e.target.closest("[data-zone]");if(b)goZone(b.dataset.zone)});return zones};
+  zc.addTo(map);
+  cluster=L.markerClusterGroup({maxClusterRadius:46,disableClusteringAtZoom:16,spiderfyOnMaxZoom:false,showCoverageOnHover:false,animate:!calm(),
+    iconCreateFunction:c=>{const n=c.getChildCount();return L.divIcon({className:"clu",iconSize:[46,46],html:`<b aria-hidden="true">${n}</b><span class="vh">${esc(t3("clu").replace("{n}",n))}</span>`})}}).addTo(map);
 }
+let cluster=null,zones=null,drawn="",onId="";
+const calm=()=>matchMedia("(prefers-reduced-motion: reduce)").matches;
+const ZONES=[["tarragona","Tarragona"],["barcelona","Barcelona"]];
+function goZone(z){
+  const ms=D.recursos.filter(r=>markers[r.id]&&r.ambito===z).map(r=>markers[r.id]);
+  if(z==="todo"||!ms.length)fitAll();
+  else map.fitBounds(L.latLngBounds(ms.map(m=>m.getLatLng())),{paddingTopLeft:[34,104],paddingBottomRight:[34,40],maxZoom:14});
+}
+function drawZones(){
+  if(!zones)return;
+  const on=ZONES.filter(([z])=>D.recursos.some(r=>r.ambito===z&&markers[r.id]));
+  zones.hidden=on.length<2;zones.setAttribute("aria-label",t3("zGo"));
+  zones.innerHTML=`<button type="button" data-zone="todo">${esc(t3("zAll"))}</button>`+on.map(([z,n])=>`<button type="button" data-zone="${z}">${n}</button>`).join("");
+}
+const PIN='<svg viewBox="0 0 34 44" width="34" height="44" aria-hidden="true"><path d="M17 42C17 42 31.5 26.6 31.5 16.5A14.5 14.5 0 1 0 2.5 16.5C2.5 26.6 17 42 17 42Z"/><circle cx="17" cy="16.5" r="5.5"/></svg>';
+function mark(id,c,on){const m=markers[id];if(!m)return;const e=(cluster.getVisibleParent(m)||m).getElement?.();if(e)e.classList.toggle(c,on)}
+function setOn(id){onId=id;Object.entries(markers).forEach(([k,m])=>m.getElement()?.classList.toggle("on",k===id))}
 function drawMarkers(items){
-  Object.values(markers).forEach(m=>m.remove());markers={};
+  const key=lang+items.map(r=>r.id).sort().join();
+  if(key===drawn)return;drawn=key;
+  cluster.clearLayers();markers={};
   items.forEach(r=>{
-    const m=L.circleMarker(r.coords,{radius:9,weight:3,className:"mk"+(r.estado!=="publicado"?" mk-p":ses(r)?"":" mk-o")}).addTo(map);
-    m.bindPopup(`<b>${esc(r.nombre)}</b>${esc(r.lugar||"")}<br><a href="#r-${esc(r.id)}" data-card="${esc(r.id)}">${t("seeCard")}</a>`);
+    const m=L.marker(r.coords,{riseOnHover:true,icon:L.divIcon({className:"mpin"+(r.estado!=="publicado"?" mpin-p":ses(r)?"":" mpin-o"),iconSize:[34,44],iconAnchor:[17,42],popupAnchor:[0,-38],html:PIN+`<span class="vh">${esc(r.nombre)}</span>`})});
+    const tel=r.contacto?.tel;
+    m.bindPopup(`<b>${esc(r.nombre)}</b><span class="pl">${esc(r.lugar||"")}</span>${tel?`<a class="pill main" href="${telHref(tel)}"><span>${esc(t("call"))}</span> <b>${esc(tel)}</b></a>`:""}<a class="see" href="#r-${esc(r.id)}" data-card="${esc(r.id)}">${t("seeCard")}</a>`,{maxWidth:270,autoPanPaddingTopLeft:[16,76],autoPanPaddingBottomRight:[16,16]});
+    m.on("add",()=>m.getElement()?.classList.toggle("on",r.id===onId));
     m.on("click",()=>{if(!narrow())focusCard(r.id,false)});
     markers[r.id]=m;
   });
+  cluster.addLayers(Object.values(markers));drawZones();
 }
 const narrow=()=>matchMedia("(max-width:900px)").matches;
 function openCard(el,on){const b=el.querySelector(".tog"),m=el.querySelector(".more");b.setAttribute("aria-expanded",on);m.hidden=!on}
@@ -538,8 +570,8 @@ function focusCard(id,fromList){
   if(inMap&&!$("#r-"+id)){limit=Infinity;renderMapList();if(!$("#r-"+id))clearAllKeep()}
   const el=document.getElementById("r-"+id);if(!el)return;
   if(sel)sel.classList.remove("sel");sel=el;el.classList.add("sel");openCard(el,true);
-  Object.entries(markers).forEach(([k,m])=>m._path&&m._path.classList.toggle("on",k===id));
-  if(fromList&&markers[id]&&map){setShow("map");map.setView(markers[id].getLatLng(),15);markers[id].openPopup();$("#map").scrollIntoView({block:"nearest"})}
+  setOn(id);
+  if(fromList&&markers[id]&&map){setShow("map");const m=markers[id];map.setView(m.getLatLng(),16,{animate:false});cluster.zoomToShowLayer(m,()=>m.openPopup());$("#map").scrollIntoView({block:"nearest"})}
   else el.scrollIntoView({block:narrow()?"start":"nearest",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
 }
 function clearAllKeep(){clearAll();limit=Infinity;renderMapList()}
@@ -576,6 +608,7 @@ document.addEventListener("click",e=>{
   else if(b.id==="helpOpen"){try{$("#help").showModal()}catch(x){$("#help").setAttribute("open","")}}
   else if(b.id==="helpClose")$("#help").close();
 });
+["mouseover","mouseout"].forEach(ev=>$("#list").addEventListener(ev,e=>{const c=e.target.closest(".card");if(!c||!cluster||c.contains(e.relatedTarget))return;mark(c.id.slice(2),"hot",ev==="mouseover")}));
 $("#q").addEventListener("input",()=>{if(!D)return;if(need){need="";fillControls()}limit=12;refit=true;renderMapList()});
 $("#gratis").addEventListener("change",()=>{limit=12;refit=true;renderMapList()});
 $("#temaSel").addEventListener("change",e=>{tema=e.target.value;limit=12;refit=true;renderMapList()});
@@ -608,14 +641,8 @@ Promise.all([fetch("data/recursos.json").then(r=>r.json()),fetch("data/base-cat.
 .b-prov{fill:none;stroke:color-mix(in srgb,var(--vt) 45%,transparent)}
 .b-muni{fill:none;stroke:color-mix(in srgb,var(--vt) 16%,transparent)}
 .city{font:600 11.5px Unbounded,sans-serif;color:var(--ink);white-space:nowrap;text-shadow:0 0 4px var(--land),0 0 2px var(--land)}
-.mk{fill:var(--violet);fill-opacity:1;stroke:#fff;cursor:pointer}
-.mk:hover{fill:var(--pink)}
-.mk.on{fill:var(--pink)}
-.mk-p{fill:#a68cff;stroke-dasharray:3 2}
-.mk-o{fill:#fff;stroke:var(--violet)}
-.mk-o.on,.mk-o:hover{fill:var(--pink);stroke:#fff}
 .leaflet-container{font:inherit;background:var(--sea)}
-.leaflet-tile-pane{filter:grayscale(1) contrast(1.05);opacity:.78}
+.leaflet-tile-pane{filter:saturate(1.15)}
 #map.tiles{background:#F3EEFF}
 #map.tiles .leaflet-base-pane,#map.tiles .leaflet-labels-pane{display:none}
 .leaflet-bar a{color:var(--inkfix)}
@@ -689,9 +716,6 @@ main.wrap{padding-top:44px;padding-bottom:96px}
 .leaflet-popup-content{font:16px/1.4 var(--serif)}
 .leaflet-popup-content b{display:block;font:600 15px var(--display);margin-bottom:4px}
 .city{font:700 13px var(--mono)!important;color:var(--noche)!important;text-transform:uppercase;letter-spacing:.08em}
-.mk{fill:var(--violeta);stroke:#fff;stroke-width:3}
-.mk.on,.mk:hover{fill:var(--fucsia);stroke:var(--noche)}
-.mk-o{fill:#fff;stroke:var(--violeta)}
 /* grupos */
 .list{gap:18px}
 .list .grp,.grid .grp{font:700 clamp(1.15rem,1.8vw,1.5rem)/1.2 var(--display);color:var(--noche);border-bottom:2px solid var(--noche);padding-bottom:10px;margin-top:26px}
@@ -813,6 +837,30 @@ footer a{color:var(--turquesa)}
 .morebtn{justify-self:center;margin-top:6px}
 .zero{padding:26px 0}.zero h3{font-size:1.4rem;line-height:1.25;overflow-wrap:anywhere}.zero p{margin:10px 0 16px}
 footer .chk[hidden]{display:none!important}
+/* v1.6 · mapa en color, pines y grupos */
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.mpin svg{display:block;overflow:visible;transform-origin:50% 95%;transition:transform .15s}
+.mpin path{fill:var(--violeta);stroke:#fff;stroke-width:2.5}.mpin circle{fill:#fff}
+.mpin-o path{fill:#fff;stroke:var(--violeta);stroke-width:3.5}.mpin-o circle{fill:var(--violeta)}
+.mpin-p path{stroke:var(--noche);stroke-dasharray:4 3}
+.mpin:hover svg,.mpin.on svg,.mpin.hot svg{transform:scale(1.2)}
+.mpin:hover path,.mpin.on path,.mpin.hot path{fill:var(--fucsia);stroke:var(--noche);stroke-width:2.5}
+.mpin:hover circle,.mpin.on circle,.mpin.hot circle{fill:var(--noche)}
+.mpin.on,.mpin.hot{z-index:9999!important}
+.clu{display:grid;place-items:center;border-radius:50%;background:var(--noche);border:3px solid #fff;outline:3px solid var(--violeta);color:#fff;cursor:pointer}
+.clu b{font:700 18px/1 var(--mono)}
+.clu:hover,.clu.hot{background:var(--fucsia);color:var(--noche);outline-color:var(--noche)}
+#map .mpin:focus-visible,#map .clu:focus-visible{outline:4px solid var(--noche);outline-offset:3px}
+.zones{display:flex;flex-wrap:wrap;gap:8px}.zones[hidden]{display:none}
+.zones button{min-height:44px;padding:8px 16px;border:2px solid var(--noche);border-radius:999px;background:#fff;color:var(--noche);font:600 15px/1.2 var(--display);cursor:pointer}
+.zones button:hover{background:var(--turquesa)}
+.leaflet-popup-content .pl{display:block;color:var(--mute)}
+.leaflet-popup-content .pill{margin:12px 0 0;color:#fff;font-size:16px}.leaflet-popup-content .pill b{display:inline;margin:0;font:700 16px var(--mono)}
+.leaflet-popup-content .see{display:block;margin-top:10px;padding:6px 0;font:700 16px var(--mono)}
+.leaflet-control-attribution{font:14px/1.5 var(--serif)!important;background:#fff!important}
+.lgd .n{display:inline-grid;place-items:center;width:20px;height:20px;background:var(--noche);border-color:var(--noche);color:#fff;font:700 13px/1 var(--mono);font-style:normal}
+@media(max-width:420px){.zones{gap:5px}.zones button{padding:8px 11px;font-size:14px}}
+@media(prefers-reduced-motion:reduce){.mpin svg{transition:none}}
 /* v1.2 · agradecimiento a Calala */
 .collab{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin:18px 0 0;font:400 17px/1.4 var(--serif)}
 .collab a{display:block;padding:6px;margin:-6px}
