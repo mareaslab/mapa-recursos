@@ -2,6 +2,8 @@
 
 Mapa de entidades, colectivas y servicios de apoyo en Camp de Tarragona, Barcelona, el conjunto del Estado y online. Empezó en la Escuela Voces en Contracorriente (noviembre de 2026) y lo mantiene [Mareas, Lab de innovación social y digital](https://mareas.org).
 
+**Ver el mapa:** <https://mareaslab.github.io/mapa-recursos/>
+
 Con la colaboración de Calala Fondo de Mujeres y el Instituto de las Mujeres del Ministerio de Igualdad de España.
 
 ## Verlo en el ordenador

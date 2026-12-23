@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mapa vivo de recursos · Mareas</title>
-<meta name="claude:search" content="Mapa interactivo y directorio de recursos comunitarios de Mareas: colectivas, servicios públicos, líneas de ayuda y comunidades en línea para mujeres y personas jóvenes migradas, racializadas y LGTBIQA+. Cabecera violeta con las olas del logo, tarjetas blancas sobre fondo lavanda, mapa y lista con filtros por territorio y tema, y formulario para proponer recursos. Cartografía social colectiva en tres idiomas.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
+<meta name="description" content="Mapa de recursos comunitarios de Mareas: colectivas, servicios públicos, líneas de ayuda y espacios online en Camp de Tarragona, Barcelona y todo el Estado.">
+<meta name="theme-color" content="#F3EEFF">
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
 <style>
 /* Marca Mareas: violeta #5527E8 · aguamarina #35E8D0 · rosa #FF4DA6 (solo detalles) · tinta #1A0B3D · lavanda #F3EEFF. Unbounded + Space Mono. */
@@ -102,8 +102,6 @@ main{padding:28px 0 64px}
 .chips button{flex:none;border:1.5px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 14px;min-height:42px;cursor:pointer;font-size:14px}
 .chips button:hover{border-color:var(--vt)}
 .chips button[aria-pressed=true]{background:var(--inkfix);color:#fff;border-color:var(--inkfix)}
-:root[data-theme=dark] .chips button[aria-pressed=true]{background:var(--aqua);color:var(--inkfix);border-color:var(--aqua)}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .chips button[aria-pressed=true]{background:var(--aqua);color:var(--inkfix);border-color:var(--aqua)}}
 .count{font-size:14px;color:var(--mute);margin:0 0 12px}
 .count b{color:var(--vt)}
 .split{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:22px;align-items:start}
@@ -521,7 +519,7 @@ function initMap(base){
     [["Barcelona",41.3874,2.1686],["Tarragona",41.1189,1.2445],["Reus",41.1561,1.1069],["Salou",41.0763,1.1416],["Mataró",41.5381,2.4445],["Girona",41.9794,2.8214],["Lleida",41.6176,.62]]
       .forEach(([n,a,b])=>L.marker([a,b],{pane:"labels",interactive:false,icon:L.divIcon({className:"city",html:esc(n),iconSize:null,iconAnchor:[-18,20]})}).addTo(map));
   }
-  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).on("tileload",()=>$("#map").classList.add("tiles")).addTo(map);
   map.on("click",()=>map.scrollWheelZoom.enable());
 }
 function drawMarkers(items){
@@ -584,7 +582,6 @@ $("#temaSel").addEventListener("change",e=>{tema=e.target.value;limit=12;refit=t
 $("#amb").addEventListener("change",()=>{limit=12;refit=true;renderMapList()});
 $("#team").addEventListener("change",()=>{fillControls();renderAll()});
 addEventListener("hashchange",route);
-addEventListener("claude:export",e=>e.detail.setRows("#list",rowsForExport));
 
 $("#prop").addEventListener("submit",e=>{
   e.preventDefault();
@@ -618,9 +615,9 @@ Promise.all([fetch("data/recursos.json").then(r=>r.json()),fetch("data/base-cat.
 .mk-o{fill:#fff;stroke:var(--violet)}
 .mk-o.on,.mk-o:hover{fill:var(--pink);stroke:#fff}
 .leaflet-container{font:inherit;background:var(--sea)}
-.leaflet-tile-pane{filter:grayscale(1) brightness(1.06) contrast(.9);mix-blend-mode:multiply;opacity:.9}
-:root[data-theme=dark] .leaflet-tile-pane{filter:grayscale(1) invert(1) brightness(.75) contrast(1.1);mix-blend-mode:screen;opacity:.55}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .leaflet-tile-pane{filter:grayscale(1) invert(1) brightness(.75) contrast(1.1);mix-blend-mode:screen;opacity:.55}}
+.leaflet-tile-pane{filter:grayscale(1) contrast(1.05);opacity:.78}
+#map.tiles{background:#F3EEFF}
+#map.tiles .leaflet-base-pane,#map.tiles .leaflet-labels-pane{display:none}
 .leaflet-bar a{color:var(--inkfix)}
 .leaflet-popup-content-wrapper{border-radius:18px;background:var(--surface);color:var(--ink)}
 .leaflet-popup-tip{background:var(--surface)}
@@ -628,7 +625,6 @@ Promise.all([fetch("data/recursos.json").then(r=>r.json()),fetch("data/base-cat.
 .leaflet-popup-content b{font:600 15px Unbounded,sans-serif;display:block;margin-bottom:4px}
 .leaflet-popup-content a{color:var(--vt);font-weight:700}
 </style>
-<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 <style id="marca">
 /* Capa de marca · DESIGN.md de mareas.org: paleta cerrada, esquinas rectas en tarjetas, filetes de 2 px en violeta noche, sin sombras.
    Unbounded = titulares cortos · Source Serif 4 = textos largos · Space Mono = etiquetas y datos (mín. 16 px). */
