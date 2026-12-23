@@ -117,7 +117,7 @@ main{padding:28px 0 64px}
 @media(max-width:900px){.split{grid-template-columns:1fr}#map{position:relative;top:0;height:52vh;min-height:320px}}
 </style>
 <main class="wrap">
-  <section class="view" id="v-mapa" data-show="list" aria-labelledby="h-mapa">
+  <section class="view" id="v-mapa" aria-labelledby="h-mapa">
     <h2 class="sr" id="h-mapa" data-t="tMapa">Presencial</h2>
     <h3 class="ask" id="ask"></h3>
     <div class="needs" id="needs" role="group" aria-labelledby="ask"></div>
@@ -127,7 +127,6 @@ main{padding:28px 0 64px}
       <label class="f-t"><span id="temaLbl"></span><select id="temaSel"></select></label>
       <label class="chk"><input type="checkbox" id="gratis"><span data-t="gratis">Solo gratuitos</span></label>
     </div>
-    <div class="seg" id="seg" role="group"><button type="button" data-show="list"></button><button type="button" data-show="map"></button></div>
     <p class="count" id="count" aria-live="polite"></p>
     <div class="split">
       <div id="map" role="region" data-ta="mapAria" aria-label="Mapa"></div>
@@ -394,9 +393,9 @@ function grouped(items,full){
   return items.map(r=>{const g=grp(r);let h="";if(used.size>1&&g!==last){h=`<h3 class="grp">${esc(t2(GK[g]))}</h3>`;last=g}return h+card(r)}).join("");
 }
 const T3={
-es:{zAll:"Todo",zGo:"Ir a una zona del mapa",clu:"{n} recursos en esta zona. Ampliar",ask:"¿Qué necesitas?",tema:"Tema",list:"Lista",map:"Mapa",view:"Ver como",more:"Ver {n} más",found:"<b>{n}</b> recursos para «{q}»",found1:"<b>1</b> recurso para «{q}»",near:"No aparece con esas palabras, pero aquí te pueden orientar. Llama o escribe antes para confirmarlo.",some:"No hay nada que lo reúna todo. Esto es lo más parecido.",zero:"No encontramos nada para «{q}».",zeroF:"Con estos filtros no hay nada.",zeroT:"Prueba con otra palabra o elige arriba lo que necesitas.",clear:"Quitar filtros",tell:"Cuéntanos qué falta",danger:"Si hay peligro ahora mismo, llama al 112."},
-ca:{zAll:"Tot",zGo:"Ves a una zona del mapa",clu:"{n} recursos en aquesta zona. Amplia",ask:"Què necessites?",tema:"Tema",list:"Llista",map:"Mapa",view:"Veure com",more:"Veure'n {n} més",found:"<b>{n}</b> recursos per a «{q}»",found1:"<b>1</b> recurs per a «{q}»",near:"No hi surt amb aquestes paraules, però aquí et poden orientar. Truca o escriu abans per confirmar-ho.",some:"No hi ha res que ho reuneixi tot. Això és el que més s'hi assembla.",zero:"No trobem res per a «{q}».",zeroF:"Amb aquests filtres no hi ha res.",zeroT:"Prova una altra paraula o tria a dalt el que necessites.",clear:"Treure filtres",tell:"Explica'ns què hi falta",danger:"Si hi ha perill ara mateix, truca al 112."},
-en:{zAll:"All",zGo:"Go to an area of the map",clu:"{n} resources in this area. Zoom in",ask:"What do you need?",tema:"Topic",list:"List",map:"Map",view:"View as",more:"Show {n} more",found:"<b>{n}</b> resources for “{q}”",found1:"<b>1</b> resource for “{q}”",near:"Nobody lists it in those words, but they may be able to guide you. Call or write first to check.",some:"Nothing covers all of that. These are the closest.",zero:"We found nothing for “{q}”.",zeroF:"Nothing matches these filters.",zeroT:"Try another word, or choose what you need above.",clear:"Clear filters",tell:"Tell us what's missing",danger:"If there is danger right now, call 112."}};
+es:{toMap:"Ver estos en el mapa",tapMap:"Toca el mapa para moverlo",zAll:"Todo",zGo:"Ir a una zona del mapa",clu:"{n} recursos en esta zona. Ampliar",ask:"¿Qué necesitas?",tema:"Tema",list:"Lista",map:"Mapa",view:"Ver como",more:"Ver {n} más",found:"<b>{n}</b> recursos para «{q}»",found1:"<b>1</b> recurso para «{q}»",near:"No aparece con esas palabras, pero aquí te pueden orientar. Llama o escribe antes para confirmarlo.",some:"No hay nada que lo reúna todo. Esto es lo más parecido.",zero:"No encontramos nada para «{q}».",zeroF:"Con estos filtros no hay nada.",zeroT:"Prueba con otra palabra o elige arriba lo que necesitas.",clear:"Quitar filtros",tell:"Cuéntanos qué falta",danger:"Si hay peligro ahora mismo, llama al 112."},
+ca:{toMap:"Veure aquests al mapa",tapMap:"Toca el mapa per moure'l",zAll:"Tot",zGo:"Ves a una zona del mapa",clu:"{n} recursos en aquesta zona. Amplia",ask:"Què necessites?",tema:"Tema",list:"Llista",map:"Mapa",view:"Veure com",more:"Veure'n {n} més",found:"<b>{n}</b> recursos per a «{q}»",found1:"<b>1</b> recurs per a «{q}»",near:"No hi surt amb aquestes paraules, però aquí et poden orientar. Truca o escriu abans per confirmar-ho.",some:"No hi ha res que ho reuneixi tot. Això és el que més s'hi assembla.",zero:"No trobem res per a «{q}».",zeroF:"Amb aquests filtres no hi ha res.",zeroT:"Prova una altra paraula o tria a dalt el que necessites.",clear:"Treure filtres",tell:"Explica'ns què hi falta",danger:"Si hi ha perill ara mateix, truca al 112."},
+en:{toMap:"See these on the map",tapMap:"Tap the map to move it",zAll:"All",zGo:"Go to an area of the map",clu:"{n} resources in this area. Zoom in",ask:"What do you need?",tema:"Topic",list:"List",map:"Map",view:"View as",more:"Show {n} more",found:"<b>{n}</b> resources for “{q}”",found1:"<b>1</b> resource for “{q}”",near:"Nobody lists it in those words, but they may be able to guide you. Call or write first to check.",some:"Nothing covers all of that. These are the closest.",zero:"We found nothing for “{q}”.",zeroF:"Nothing matches these filters.",zeroT:"Try another word, or choose what you need above.",clear:"Clear filters",tell:"Tell us what's missing",danger:"If there is danger right now, call 112."}};
 const t3=k=>(T3[lang]||T3.es)[k];
 const norm=x=>String(x||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g," ").trim();
 const STOP=new Set("a al amb and any como con de del des el els em en es for han hay how i in is it la las les lo los me mi mis my necesito necessito need no o of on para per por que quiero se sin sense sobre su the to tu un una vull want with y yo donde help soy estoy tengo busco puedo am soc estic tinc puc cerca near ayudar".split(" "));
@@ -442,12 +441,7 @@ function results(){
   if(active&&a&&need!=="violencia")items=[...items.filter(r=>r.ambito===a),...items.filter(r=>r.ambito!==a)];
   return {items,active,raw,hint,nd};
 }
-function setShow(v){
-  $("#v-mapa").dataset.show=v;
-  document.querySelectorAll("#seg button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.show===v));
-  if(v==="map"&&map){map.invalidateSize();if(!fitted||refit){fitAll();fitted=true;refit=false}}
-}
-function setNeed(id){need=need===id?"":id;$("#q").value="";limit=12;refit=true;fillControls();renderMapList();if(need&&narrow())$("#seg").scrollIntoView({block:"start",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});else document.querySelector(`#needs [data-need="${id}"]`)?.focus({preventScroll:true})}
+function setNeed(id){need=need===id?"":id;$("#q").value="";limit=12;refit=true;fillControls();renderMapList();if(need&&narrow())$("#count").scrollIntoView({block:"start",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});else document.querySelector(`#needs [data-need="${id}"]`)?.focus({preventScroll:true})}
 function clearAll(){need="";tema="";limit=12;$("#q").value="";$("#amb").value="";$("#gratis").checked=false;refit=true;fillControls();renderMapList()}
 
 function fillControls(){
@@ -458,7 +452,7 @@ function fillControls(){
   $("#needs").innerHTML=D.necesidades.map(n=>`<button type="button" data-need="${n.id}" aria-pressed="${need===n.id}">${esc(L3(n.nombre))}</button>`).join("");
   $("#temaSel").innerHTML=`<option value="">${t("allTemas")}</option>`+Object.keys(D.temas).filter(k=>D.recursos.some(r=>visible(r)&&r.bloque!=="online"&&r.temas.includes(k))).map(k=>`<option value="${k}">${esc(L3(D.temas[k]))}</option>`).join("");
   $("#temaSel").value=tema;if($("#temaSel").value!==tema){tema="";$("#temaSel").value=""}
-  $("#seg").setAttribute("aria-label",t3("view"));document.querySelectorAll("#seg button").forEach(b=>b.textContent=t3(b.dataset.show));setShow($("#v-mapa").dataset.show);
+  
   $("#team").closest("label").hidden=!D.recursos.some(r=>r.estado!=="publicado");
 }
 
@@ -471,7 +465,7 @@ function renderMapList(){
   $("#list").innerHTML=items.length?head+(active?shown.map(one).join(""):grouped(shown,items))+(rest>0?`<button type="button" class="btn morebtn" data-more="1">${t3("more").replace("{n}",rest)}</button>`:"")
     :`<div class="zero"><h3>${esc(raw?t3("zero").replace("{q}",raw):t3("zeroF"))}</h3><p>${esc(t3("zeroT"))}</p><div class="btns"><button type="button" class="btn fill" data-clear="1">${esc(t3("clear"))}</button><button type="button" class="btn" data-tell="1">${esc(t3("tell"))}</button></div></div>`;
   const onmap=items.filter(r=>r.coords&&r.bloque!=="online");
-  $("#count").innerHTML=!items.length?"":(q?t3(items.length===1?"found1":"found").replace("{n}",items.length).replace("{q}",esc(q)):t("count").replace("{n}",items.length))+". "+t("onmap").replace("{m}",onmap.length)+". <span class=\"lgd\"><i class=\"d f\"></i><i class=\"d o\"></i><i class=\"d n\" aria-hidden=\"true\">3</i>"+esc(t2("legend"))+"</span>";
+  $("#count").innerHTML=!items.length?"":(q?t3(items.length===1?"found1":"found").replace("{n}",items.length).replace("{q}",esc(q)):t("count").replace("{n}",items.length))+". "+t("onmap").replace("{m}",onmap.length)+". <span class=\"lgd\"><i class=\"d f\"></i><i class=\"d o\"></i><i class=\"d n\" aria-hidden=\"true\">3</i>"+esc(t2("legend"))+"</span>"+((active||need||refit)&&onmap.length&&items.length?` <button type="button" class="btn tomap" data-tomap="1">${esc(t3("toMap"))}</button>`:"");
   rowsForExport=items.map(r=>({Nombre:r.nombre,Lugar:r.lugar||"",Descripción:L3(r.desc),Teléfono:r.contacto?.tel||"",Web:r.contacto?.web||"",Correo:r.contacto?.email||"",Estado:r.estado}));
   if(map){drawMarkers(onmap);if(refit&&$("#map").clientWidth){fitAll();refit=false}}
 }
@@ -525,6 +519,10 @@ function initMap(base){
   map.on("click",()=>map.scrollWheelZoom.enable());
   map.attributionControl.setPrefix('<a href="https://leafletjs.com">Leaflet</a>');
   L.control.zoom({position:"bottomleft"}).addTo(map);
+  const tip=L.DomUtil.create("p","tap",$("#map"));tip.dataset.t3="tapMap";tip.textContent=t3("tapMap");
+  $("#map").addEventListener("click",()=>{if($("#map").classList.contains("lock"))lockMap(false)});
+  new IntersectionObserver(([e])=>{if(!e.isIntersecting&&narrow()&&matchMedia("(pointer:coarse)").matches)lockMap(true)}).observe($("#map"));
+  matchMedia("(max-width:900px)").addEventListener("change",placeMap);
   const zc=L.control({position:"topleft"});
   zc.onAdd=()=>{zones=L.DomUtil.create("div","zones");zones.setAttribute("role","group");L.DomEvent.disableClickPropagation(zones);
     zones.addEventListener("click",e=>{const b=e.target.closest("[data-zone]");if(b)goZone(b.dataset.zone)});return zones};
@@ -532,6 +530,14 @@ function initMap(base){
   cluster=L.markerClusterGroup({maxClusterRadius:46,disableClusteringAtZoom:16,spiderfyOnMaxZoom:false,showCoverageOnHover:false,animate:!calm(),
     iconCreateFunction:c=>{const n=c.getChildCount();return L.divIcon({className:"clu",iconSize:[46,46],html:`<b aria-hidden="true">${n}</b><span class="vh">${esc(t3("clu").replace("{n}",n))}</span>`})}}).addTo(map);
 }
+function placeMap(){
+  const m=$("#map"),n=narrow();
+  if(n)$("#v-mapa").insertBefore(m,$("#ask"));else $(".split").prepend(m);
+  if(!map)return;
+  lockMap(n&&matchMedia("(pointer:coarse)").matches);
+  map.invalidateSize();if(m.clientWidth)fitAll();
+}
+function lockMap(on){map.dragging[on?"disable":"enable"]();$("#map").classList.toggle("lock",on)}
 let cluster=null,zones=null,drawn="",onId="";
 const calm=()=>matchMedia("(prefers-reduced-motion: reduce)").matches;
 const ZONES=[["tarragona","Tarragona"],["barcelona","Barcelona"]];
@@ -541,6 +547,7 @@ function goZone(z){
   else map.fitBounds(L.latLngBounds(ms.map(m=>m.getLatLng())),{paddingTopLeft:[34,104],paddingBottomRight:[34,40],maxZoom:14});
 }
 function drawZones(){
+  const tip=$("#map .tap");if(tip)tip.textContent=t3("tapMap");
   if(!zones)return;
   const on=ZONES.filter(([z])=>D.recursos.some(r=>r.ambito===z&&markers[r.id]));
   zones.hidden=on.length<2;zones.setAttribute("aria-label",t3("zGo"));
@@ -571,7 +578,7 @@ function focusCard(id,fromList){
   const el=document.getElementById("r-"+id);if(!el)return;
   if(sel)sel.classList.remove("sel");sel=el;el.classList.add("sel");openCard(el,true);
   setOn(id);
-  if(fromList&&markers[id]&&map){setShow("map");const m=markers[id];map.setView(m.getLatLng(),16,{animate:false});cluster.zoomToShowLayer(m,()=>m.openPopup());$("#map").scrollIntoView({block:"nearest"})}
+  if(fromList&&markers[id]&&map){const m=markers[id];map.setView(m.getLatLng(),16,{animate:false});cluster.zoomToShowLayer(m,()=>m.openPopup());$("#map").scrollIntoView({block:narrow()?"start":"nearest"})}
   else el.scrollIntoView({block:narrow()?"start":"nearest",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
 }
 function clearAllKeep(){clearAll();limit=Infinity;renderMapList()}
@@ -584,7 +591,7 @@ function route(){
   VIEWS.forEach(v=>{$("#v-"+v).hidden=v!==h});
   document.querySelectorAll("nav.tabs a").forEach(a=>{if(a.dataset.v===h)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
   if(h==="mapa"&&map)setTimeout(()=>{map.invalidateSize();if(!fitted&&$("#map").clientWidth){fitAll();fitted=true}},0);
-  if(target){setShow("list");setTimeout(()=>focusCard(target,false),50)}
+  if(target){setTimeout(()=>focusCard(target,false),50)}
 }
 
 function openForm(kind,name){
@@ -600,8 +607,8 @@ document.addEventListener("click",e=>{
   else if(b.dataset.more){const n=limit;limit=Infinity;renderMapList();document.querySelectorAll("#list .tog")[n]?.focus()}
   else if(b.dataset.clear)clearAll();
   else if(b.dataset.tell)openForm("new","");
-  else if(b.closest("#seg"))setShow(b.dataset.show);
-  else if(b.dataset.card){e.preventDefault();setShow("list");focusCard(b.dataset.card,false)}
+  else if(b.dataset.card){e.preventDefault();focusCard(b.dataset.card,false)}
+  else if(b.dataset.tomap)$("#map").scrollIntoView({block:"start",behavior:calm()?"auto":"smooth"});
   else if(b.dataset.pin)focusCard(b.dataset.pin,true);
   else if(b.dataset.fix){const r=D.recursos.find(x=>x.id===b.dataset.fix);openForm("fix",r?r.nombre:"")}
   else if(b.dataset.ima){const i=D.imaginamos.find(x=>x.id===b.dataset.ima);openForm("ima",i?L3(i.titulo):"");if(b.dataset.create)$("#f-note").value=t("create")+".";}
@@ -632,7 +639,7 @@ $("#copy").addEventListener("click",async()=>{try{await navigator.clipboard.writ
 
 applyLang();route();
 Promise.all([fetch("data/recursos.json").then(r=>r.json()),fetch("data/base-cat.json").then(r=>r.json()).catch(()=>null)])
-  .then(([d,base])=>{D=d;fillControls();if(window.L)initMap(base);renderAll();if(map&&$("#map").clientWidth){fitAll();fitted=true}route()})
+  .then(([d,base])=>{D=d;fillControls();if(window.L){initMap(base);placeMap()}renderAll();if(map&&$("#map").clientWidth){fitAll();fitted=true}route()})
   .catch(x=>{console.error(x);$("#list").innerHTML="<p>No se han podido cargar los datos.</p>"});
 }
 </script>
@@ -816,7 +823,8 @@ footer a{color:var(--turquesa)}
 .filters{align-items:end}.filters .f-q{flex:1 1 300px}
 .filters .f-q input{width:100%;min-width:0!important}
 .filters select{max-width:100%}
-.seg{display:none;scroll-margin-top:92px}
+.tomap{display:none}
+#count{scroll-margin-top:92px}
 .card{scroll-margin-top:96px;padding:20px 24px}
 .card.sel{padding:20px 24px 20px 32px}
 .where{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;margin-bottom:8px}
@@ -857,9 +865,12 @@ footer .chk[hidden]{display:none!important}
 .leaflet-popup-content .pl{display:block;color:var(--mute)}
 .leaflet-popup-content .pill{margin:12px 0 0;color:#fff;font-size:16px}.leaflet-popup-content .pill b{display:inline;margin:0;font:700 16px var(--mono)}
 .leaflet-popup-content .see{display:block;margin-top:10px;padding:6px 0;font:700 16px var(--mono)}
+#map .tap{display:none;position:absolute;z-index:900;right:10px;bottom:38px;margin:0;padding:6px 14px;background:var(--noche);color:#fff;font:400 16px/1.3 var(--serif);pointer-events:none}
+#map.lock .tap{display:block}
 .leaflet-control-attribution{font:14px/1.5 var(--serif)!important;background:#fff!important}
 .lgd .n{display:inline-grid;place-items:center;width:20px;height:20px;background:var(--noche);border-color:var(--noche);color:#fff;font:700 13px/1 var(--mono);font-style:normal}
 @media(max-width:420px){.zones{gap:5px}.zones button{padding:8px 11px;font-size:14px}}
+@media(max-width:375px){.zones{gap:4px}.zones button{padding:8px 7px;font-size:13.5px}}
 @media(prefers-reduced-motion:reduce){.mpin svg{transition:none}}
 /* v1.2 · agradecimiento a Calala */
 .collab{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin:18px 0 0;font:400 17px/1.4 var(--serif)}
@@ -877,11 +888,8 @@ footer .support img{display:block;width:170px;height:auto}
 footer .support .imu{width:260px}
 footer .support a:focus-visible{outline:3px solid var(--turquesa);outline-offset:2px}
 @media(max-width:900px){
- .seg{display:grid;grid-template-columns:1fr 1fr;border:2px solid var(--noche);border-radius:999px;padding:3px;margin:0 0 16px;background:#fff}
- .seg button{min-height:46px;border:0;border-radius:999px;background:none;color:var(--noche);font:600 15px var(--display);cursor:pointer}
- .seg button[aria-pressed=true]{background:var(--noche);color:var(--lila)}
- #v-mapa[data-show=list] #map,#v-mapa[data-show=map] #list,#v-mapa[data-show=list] .lgd{display:none}
- #map{height:66vh}
+ #v-mapa>#map{height:58vh;height:58svh;min-height:340px;margin:0 0 30px;scroll-margin-top:92px}
+ .tomap{display:inline-flex!important}
 }
 @media(max-width:760px){
  .top .wrap{grid-template-columns:auto auto;justify-content:space-between;grid-template-areas:"brand langs" "help help" "title title" "copy copy";gap:16px 8px;padding-top:16px}
