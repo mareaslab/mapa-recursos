@@ -1,6 +1,6 @@
 # Mapa vivo de recursos
 
-Mapa de entidades, colectivas y servicios de apoyo en Camp de Tarragona, Barcelona, el conjunto del Estado y online. Empezó en la Escuela Voces en Contracorriente (noviembre de 2026) y lo mantiene [Mareas, Lab de innovación social y digital](https://mareas.org).
+Mapa de entidades, grupos y servicios de apoyo en Camp de Tarragona, Barcelona, el conjunto del Estado y online. Empezó en la Escuela Voces en contracorriente (noviembre de 2026) y lo mantiene [Mareas, Lab de innovación social y digital](https://mareas.org).
 
 **Ver el mapa:** <https://mareaslab.github.io/mapa-recursos/>
 
@@ -33,6 +33,8 @@ Después, abrir <http://localhost:8000>.
 3. Si es nuevo, sumar su `id` en `necesidades` (los botones «¿Qué necesitas?») y en `busqueda` (las palabras del buscador).
 4. Actualizar la fecha de `actualizado`.
 
+No cambies el `id` de un recurso ya publicado: rompería los enlaces y las listas que la gente haya compartido.
+
 ## Antes de subir un cambio
 
 - **Solo datos públicos.** Nada de perfiles personales, frases de participantes ni fichas pendientes de confirmar sin permiso por escrito.
@@ -41,7 +43,7 @@ Después, abrir <http://localhost:8000>.
 
 ## Créditos
 
-- Mapa creado colectivamente por las participantes de la Escuela Voces en Contracorriente y la comunidad de Mareas.
+- Mapa creado en colectivo por participantes de la Escuela Voces en contracorriente y la comunidad de Mareas.
 - Mapa base: © colaboradores de [OpenStreetMap](https://www.openstreetmap.org/copyright).
 - [Leaflet](https://leafletjs.com) (BSD-2-Clause) y [Leaflet.markercluster](https://github.com/Leaflet/Leaflet.markercluster) (MIT). Tipografías Unbounded, Source Serif 4 y Space Mono (SIL OFL; las licencias están en `fonts/`).
 - Los logos pertenecen a sus entidades.

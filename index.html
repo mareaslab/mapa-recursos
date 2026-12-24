@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mapa vivo de recursos · Mareas</title>
-<meta name="description" content="Mapa de recursos comunitarios de Mareas: colectivas, servicios públicos, líneas de ayuda y espacios online en Camp de Tarragona, Barcelona y todo el Estado.">
+<meta name="description" content="Mapa de recursos comunitarios de Mareas: entidades, servicios públicos, líneas de ayuda y espacios online en Camp de Tarragona, Barcelona y todo el Estado.">
 <meta name="theme-color" content="#F3EEFF">
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
 <link rel="stylesheet" href="vendor/markercluster/MarkerCluster.css">
@@ -56,7 +56,7 @@ button,select,input,textarea{font:inherit;font-size:16px;color:inherit}
     <a class="brand" href="https://mareas.org" aria-label="Mareas"><svg viewBox="0 0 890 140"><use href="#mlogo"/></svg></a>
     <h1 data-th="title">Mapa <span>vivo</span> de recursos</h1>
     <div class="copy">
-      <p class="lead" data-t="lead">Lugares, colectivas y personas que nos sostienen. Lo empezamos entre todas en la Escuela Voces en Contracorriente, en noviembre de 2026, pensando en lo que nos habría ayudado al llegar.</p>
+      <p class="lead" data-t="lead">Lugares, colectivas y personas que nos sostienen. Lo empezamos entre todas en la Escuela Voces en contracorriente, en noviembre de 2026, pensando en lo que nos habría ayudado al llegar.</p>
       <div class="collab"><p data-t="collab">Con la colaboración de Calala Fondo de Mujeres y el Instituto de las Mujeres del Ministerio de Igualdad de España.</p><a href="https://calala.org/" target="_blank" rel="noopener"><img src="img/calala-fondo-de-mujeres-morado.png" width="264" height="101" alt="Calala Fondo de Mujeres"></a><a href="https://www.inmujeres.gob.es/" target="_blank" rel="noopener"><img class="imu" src="img/instituto-de-las-mujeres-ministerio-de-igualdad.png" width="392" height="91" alt="Ministerio de Igualdad, Instituto de las Mujeres"></a></div>
     </div>
     <div class="acts">
@@ -64,6 +64,7 @@ button,select,input,textarea{font:inherit;font-size:16px;color:inherit}
         <button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="ca" aria-pressed="false">CA</button><button type="button" data-lang="en" aria-pressed="false">EN</button>
       </div>
       <button type="button" class="helpbtn" id="helpOpen"><i aria-hidden="true"></i><span data-t="help">Necesito ayuda ahora</span></button>
+      <button type="button" class="exitbtn" data-exit="1" data-t4="exit" hidden>Salida rápida</button>
     </div>
   </div>
   <svg class="waves" viewBox="0 0 1440 100" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
@@ -86,6 +87,7 @@ nav.tabs a[aria-current=page]{background:var(--violet);color:#fff}
     <a href="#referentes" data-v="referentes" data-t="tRef">Ancestras y referentes</a>
     <a href="#imaginamos" data-v="imaginamos" data-t="tIma">Lo que imaginamos</a>
     <a href="#propon" data-v="propon" data-t="tProp">Propón un recurso</a>
+    <a href="#equipo" data-v="equipo" id="tabEq" hidden>Equipo: qué falta</a>
   </div>
 </nav>
 
@@ -122,7 +124,7 @@ main{padding:28px 0 64px}
     <h3 class="ask" id="ask"></h3>
     <div class="needs" id="needs" role="group" aria-labelledby="ask"></div>
     <div class="filters">
-      <label class="f-q"><span data-t="search">Buscar</span><input type="search" id="q" data-tp="searchPh" autocomplete="off" enterkeyhint="search"></label>
+      <label class="f-q"><span data-t="search">Buscar</span><input type="search" id="q" data-tp="searchPh" autocomplete="off" enterkeyhint="search" aria-describedby="qHint"><small id="qHint" data-t4="qHint">Lo que escribes no sale de tu pantalla.</small></label>
       <label><span data-t="ambito">Territorio</span><select id="amb"></select></label>
       <label class="f-t"><span id="temaLbl"></span><select id="temaSel"></select></label>
       <label class="chk"><input type="checkbox" id="gratis"><span data-t="gratis">Solo gratuitos</span></label>
@@ -252,7 +254,10 @@ form.prop .opt{display:flex;gap:10px;align-items:center;font-weight:400;min-heig
       <aside class="side"><svg viewBox="0 0 156 140" aria-hidden="true"><use href="#msym"/></svg><h3 data-t="sideTitle">Así crece el mapa</h3><p data-t="side1">1. Nos cuentas un recurso que conoces.</p><p data-t="side2">2. El equipo lo comprueba en su fuente oficial.</p><p data-t="side3">3. Lo publicamos con la fecha de comprobación, para todas.</p></aside>
     </div>
   </section>
+
+  <section class="view" id="v-equipo" hidden aria-labelledby="h-eq"></section>
 </main>
+<button type="button" class="minebtn" id="mineOpen" hidden></button>
 
 <style>
 dialog{border:0;border-radius:26px;padding:0;max-width:min(640px,94vw);width:100%;background:var(--surface);color:var(--ink);box-shadow:0 30px 80px #1a0b3d80}
@@ -278,14 +283,20 @@ dialog::backdrop{background:#1a0b3dcc}
 .tools{margin:16px 0 0;font-size:13.5px;color:var(--mute)}
 </style>
 <dialog id="help" aria-labelledby="helpTitle">
-  <div class="dh"><h2 id="helpTitle" data-t="helpTitle">Ayuda ahora</h2><button type="button" id="helpClose" data-t="close">Cerrar</button></div>
+  <div class="dh"><h2 id="helpTitle" data-t="helpTitle">Ayuda ahora</h2><span class="dhb"><button type="button" class="exitbtn" data-exit="1" data-t4="exit" hidden>Salida rápida</button><button type="button" id="helpClose" data-t="close">Cerrar</button></span></div>
   <div class="db">
     <p data-t="helpLead">Si estás en peligro ahora, llama al 112.</p>
     <div class="hnav" id="helpNav"></div>
     <div id="helpList"></div>
+    <p class="tools" data-t4="trace">Esta página se queda en el historial del navegador. Si alguien revisa tu móvil, bórrala después.</p>
     <p class="tools" data-t="toolsSoon">Pronto en mareas.org: el kit Autodefensa Digital Mareas y el laboratorio Contradiscurso Mareas.</p>
   </div>
 </dialog>
+<dialog id="mine" aria-labelledby="mineTitle">
+  <div class="dh"><h2 id="mineTitle" data-t4="mine" tabindex="-1">Mi lista</h2><button type="button" id="mineClose" data-t="close">Cerrar</button></div>
+  <div class="db" id="mineBody"></div>
+</dialog>
+<section id="sheet" hidden></section>
 
 <style>
 footer{background:var(--inkfix);color:#e9e2ff;padding:0 0 40px;font-size:14px;position:relative}
@@ -306,7 +317,7 @@ footer .chk input{accent-color:var(--aqua)}
     <div class="support"><p data-t="support">Este mapa ha sido posible gracias a la colaboración de Calala Fondo de Mujeres y el Instituto de las Mujeres del Ministerio de Igualdad de España.</p><a href="https://calala.org/" target="_blank" rel="noopener"><img src="img/calala-fondo-de-mujeres-blanco.png" width="440" height="170" alt="Calala Fondo de Mujeres"></a><a href="https://www.inmujeres.gob.es/" target="_blank" rel="noopener"><img class="imu" src="img/instituto-de-las-mujeres-ministerio-de-igualdad.png" width="392" height="91" alt="Ministerio de Igualdad, Instituto de las Mujeres"></a></div>
     <div><svg class="logo" viewBox="0 0 890 140" role="img" aria-label="Mareas"><use href="#mlogo"/></svg><p data-t="about">Lab de innovación social y digital. Feminismo interseccional con mirada joven e intercultural.</p><p><a href="https://mareas.org">mareas.org</a></p></div>
     <div><p data-t="disclaimer">Mareas no presta estos servicios. La información cambia: confirma antes de ir. Los puntos del mapa son aproximados.</p><p><span data-t="updated">Última revisión</span>: <span id="upd"></span></p></div>
-    <div><p data-t="creditsLong">Mapa creado colectivamente por las participantes de la Escuela Voces en Contracorriente (2026) y la comunidad de Mareas.</p><p data-t="osm">Mapa base: © colaboradores de OpenStreetMap.</p>
+    <div><p data-t="creditsLong">Mapa creado colectivamente por las participantes de la Escuela Voces en contracorriente (2026) y la comunidad de Mareas.</p><p data-t="osm">Mapa base: © colaboradores de OpenStreetMap.</p>
       <label class="chk"><input type="checkbox" id="team"><span data-t="team">Ver también lo pendiente de verificar (equipo)</span></label></div>
   </div>
 </footer>
@@ -316,16 +327,16 @@ footer .chk input{accent-color:var(--aqua)}
 <script>
 {
 const T={
-es:{title:"Mapa <span>vivo</span> de recursos",lead:"Lugares, colectivas y personas que nos sostienen. Lo empezamos entre todas en la Escuela Voces en Contracorriente, en noviembre de 2026, pensando en lo que nos habría ayudado al llegar.",recom:"De la Escuela",fromBoard:"Escrito en la pizarra",fromSession:"Dicho en la sesión",months:["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"],dateFmt:"{d} de {m} de {y}",by:"Hecho con amor y en colectivo en la <b>Escuela Voces en Contracorriente</b> (2026) y por la comunidad de Mareas.",love:"Lo hicimos entre muchas manos, con cariño, <span>para compartir</span>.",sideTitle:"Así crece el mapa",side1:"1. Nos cuentas un recurso que conoces.",side2:"2. El equipo lo comprueba en su fuente oficial.",side3:"3. Lo publicamos con la fecha de comprobación, para todas.",help:"Necesito ayuda ahora",tMapa:"Presencial",tOnline:"Online",tRef:"Ancestras y referentes",tIma:"Lo que imaginamos",tProp:"Propón un recurso",search:"¿Qué buscas?",searchPh:"Un nombre, un tema, un barrio",ambito:"¿Dónde?",all:"En todas partes",allTemas:"Todos los temas",gratis:"Que sea gratis",count:"Ahora mismo hay <b>{n}</b> sitios y servicios",onmap:"<b>{m}</b> están en el mapa",none:"Con estos filtros no encontramos nada. Prueba a quitar alguno, o cuéntanos qué te falta en «Propón un recurso».",loading:"Cargando recursos…",tel:"Teléfono",call:"Llamar",wa:"WhatsApp",email:"Correo",web:"Su web",ig:"Instagram",tg:"Telegram",other:"Más",hours:"Horario",free:"Gratis",papers:"Sobre los papeles",nc:"no consta",yesv:"sí",checked:"Lo comprobamos el",source:"dónde lo vimos",changed:"¿Algo no cuadra?",seeMap:"Ver en el mapa",seeCard:"Ver su ficha",pending:"Pendiente de verificar",team:"Ver también lo pendiente de verificar (equipo)",helpTitle:"Ayuda ahora",helpLead:"Si estás en peligro ahora mismo, llama al 112. No estás sola: aquí tienes a quién llamar o escribir, según lo que necesites.",close:"Cerrar",toolsSoon:"Pronto en mareas.org: el kit Autodefensa Digital Mareas y el laboratorio Contradiscurso Mareas.",imaLead:"Esto lo escribimos en la pizarra, debajo de «Lo que imaginamos». Todavía no existe, o no lo hemos encontrado. ¿Lo conoces? ¿Te animas a crearlo con nosotras?",know:"Yo conozco algo así",create:"Quiero crearlo",related:"Ya hay algo parecido:",refLead:"Mujeres y voces que nos inspiran, nombradas en la sesión. Las ancestras también son red.",onlineLead:"Cuentas, revistas, pódcast y herramientas que nos acompañan desde el móvil.",propLead:"Este mapa crece con lo que tú conoces. Cuéntanos un sitio, una colectiva o una cuenta que te haya ayudado, o avísanos si algo ha cambiado.",fType:"¿Qué quieres hacer?",fNew:"Proponer un recurso nuevo",fFix:"Avisar de un cambio",fIma:"Responder a «Lo que imaginamos»",fName:"Nombre del recurso",fLink:"Web, red social o contacto público",fPlace:"Ciudad o barrio (o «online»)",fWhat:"¿Qué ofrece y para quién?",fFree:"¿Es gratuito?",yes:"Sí",no:"No",dk:"No lo sé",fRel:"Tu relación con el recurso",rel1:"Lo conozco",rel2:"Formo parte de él",fNote:"Algo más (opcional)",fPriv:"No escribas datos personales tuyos ni de otras personas. El equipo revisa cada propuesta antes de publicarla.",send:"Preparar mensaje",outTitle:"Tu propuesta está lista",outLead:"Cópiala y envíala a",copy:"Copiar",copied:"Copiado",openMail:"Abrir en el correo",needName:"Escribe al menos el nombre del recurso.",about:"Lab de innovación social y digital. Feminismo interseccional con mirada joven e intercultural.",disclaimer:"Mareas no presta estos servicios. La información cambia: confirma antes de ir. Los puntos del mapa son aproximados.",updated:"Última revisión",support:"Este mapa ha sido posible gracias a la colaboración de Calala Fondo de Mujeres y el Instituto de las Mujeres del Ministerio de Igualdad de España.",collab:"Con la colaboración de Calala Fondo de Mujeres y el Instituto de las Mujeres del Ministerio de Igualdad de España.",creditsLong:"Mapa creado colectivamente por las participantes de la Escuela Voces en Contracorriente (2026) y la comunidad de Mareas.",osm:"Mapa base: © colaboradores de OpenStreetMap.",mapAria:"Mapa de recursos presenciales. La misma información está en la lista.",subj:"Propuesta para el Mapa vivo de recursos",kNew:"Recurso nuevo",kFix:"Cambio en un recurso",kIma:"Respuesta a «Lo que imaginamos»"},
-ca:{title:"Mapa <span>viu</span> de recursos",lead:"Llocs, col·lectives i persones que ens sostenen. El vam començar entre totes a l'Escola Voces en Contracorriente, el novembre de 2026, pensant en el que ens hauria ajudat en arribar.",recom:"De l'Escola",fromBoard:"Escrit a la pissarra",fromSession:"Dit a la sessió",months:["de gener","de febrer","de març","d'abril","de maig","de juny","de juliol","d'agost","de setembre","d'octubre","de novembre","de desembre"],dateFmt:"{d} {m} de {y}",by:"Fet amb amor i en col·lectiu a l'<b>Escola Voces en Contracorriente</b> (2026) i per la comunitat de Mareas.",love:"El vam fer entre moltes mans, amb estima, <span>per compartir</span>.",sideTitle:"Així creix el mapa",side1:"1. Ens expliques un recurs que coneixes.",side2:"2. L'equip el comprova a la seva font oficial.",side3:"3. El publiquem amb la data de comprovació, per a totes.",help:"Necessito ajuda ara",tMapa:"Presencial",tOnline:"En línia",tRef:"Ancestres i referents",tIma:"El que imaginem",tProp:"Proposa un recurs",search:"Què busques?",searchPh:"Un nom, un tema, un barri",ambito:"On?",all:"Arreu",allTemas:"Tots els temes",gratis:"Que sigui gratis",count:"Ara mateix hi ha <b>{n}</b> llocs i serveis",onmap:"<b>{m}</b> són al mapa",none:"Amb aquests filtres no trobem res. Prova de treure'n algun, o explica'ns què et falta a «Proposa un recurs».",loading:"Carregant recursos…",tel:"Telèfon",call:"Truca",wa:"WhatsApp",email:"Correu",web:"La seva web",ig:"Instagram",tg:"Telegram",other:"Més",hours:"Horari",free:"Gratis",papers:"Sobre els papers",nc:"no consta",yesv:"sí",checked:"Ho vam comprovar el",source:"on ho vam veure",changed:"Alguna cosa no quadra?",seeMap:"Veure al mapa",seeCard:"Veure'n la fitxa",pending:"Pendent de verificar",team:"Veure també el que està pendent de verificar (equip)",helpTitle:"Ajuda ara",helpLead:"Si ets en perill ara mateix, truca al 112. No estàs sola: aquí tens a qui trucar o escriure, segons el que necessitis.",close:"Tanca",toolsSoon:"Aviat a mareas.org: el kit Autodefensa Digital Mareas i el laboratori Contradiscurs Mareas.",imaLead:"Això ho vam escriure a la pissarra, sota «El que imaginem». Encara no existeix, o no ho hem trobat. Ho coneixes? T'animes a crear-ho amb nosaltres?",know:"En conec alguna cosa",create:"La vull crear",related:"Ja hi ha alguna cosa semblant:",refLead:"Dones i veus que ens inspiren, anomenades a la sessió. Les ancestres també són xarxa.",onlineLead:"Comptes, revistes, pòdcasts i eines que ens acompanyen des del mòbil.",propLead:"Aquest mapa creix amb el que tu coneixes. Explica'ns un lloc, una col·lectiva o un compte que t'hagi ajudat, o avisa'ns si alguna cosa ha canviat.",fType:"Què vols fer?",fNew:"Proposar un recurs nou",fFix:"Avisar d'un canvi",fIma:"Respondre a «El que imaginem»",fName:"Nom del recurs",fLink:"Web, xarxa social o contacte públic",fPlace:"Ciutat o barri (o «en línia»)",fWhat:"Què ofereix i per a qui?",fFree:"És gratuït?",yes:"Sí",no:"No",dk:"No ho sé",fRel:"La teva relació amb el recurs",rel1:"El conec",rel2:"En formo part",fNote:"Alguna cosa més (opcional)",fPriv:"No escriguis dades personals teves ni d'altres persones. L'equip revisa cada proposta abans de publicar-la.",send:"Preparar missatge",outTitle:"La teva proposta està llesta",outLead:"Copia-la i envia-la a",copy:"Copia",copied:"Copiat",openMail:"Obre al correu",needName:"Escriu almenys el nom del recurs.",about:"Lab d'innovació social i digital. Feminisme interseccional amb mirada jove i intercultural.",disclaimer:"Mareas no presta aquests serveis. La informació canvia: confirma-la abans d'anar-hi. Els punts del mapa són aproximats.",updated:"Darrera revisió",support:"Aquest mapa ha estat possible gràcies a la col·laboració de Calala Fondo de Mujeres i l'Instituto de las Mujeres del Ministeri d'Igualtat d'Espanya.",collab:"Amb la col·laboració de Calala Fondo de Mujeres i l'Instituto de las Mujeres del Ministeri d'Igualtat d'Espanya.",creditsLong:"Mapa creat col·lectivament per les participants de l'Escola Voces en Contracorriente (2026) i la comunitat de Mareas.",osm:"Mapa base: © col·laboradors d'OpenStreetMap.",mapAria:"Mapa de recursos presencials. La mateixa informació és a la llista.",subj:"Proposta per al Mapa viu de recursos",kNew:"Recurs nou",kFix:"Canvi en un recurs",kIma:"Resposta a «El que imaginem»"},
-en:{title:"<span>Living</span> resource map",lead:"Places, collectives and people who hold us up. We started it together at the Voces en Contracorriente School in November 2026, thinking about what would have helped us when we arrived.",recom:"From the School",fromBoard:"Written on the board",fromSession:"Said in the session",months:["January","February","March","April","May","June","July","August","September","October","November","December"],dateFmt:"{d} {m} {y}",by:"Made with love, together, at the <b>Voces en Contracorriente School</b> (2026) and by the Mareas community.",love:"Made by many hands, with care, <span>to be shared</span>.",sideTitle:"How the map grows",side1:"1. You tell us about a resource you know.",side2:"2. The team checks it against its official source.",side3:"3. We publish it, with the date it was checked, for everyone.",help:"I need help now",tMapa:"In person",tOnline:"Online",tRef:"Ancestors and role models",tIma:"What we imagine",tProp:"Suggest a resource",search:"What are you looking for?",searchPh:"A name, a topic, a neighbourhood",ambito:"Where?",all:"Everywhere",allTemas:"All topics",gratis:"Free only",count:"Right now there are <b>{n}</b> places and services",onmap:"<b>{m}</b> are on the map",none:"Nothing matches these filters. Try removing one, or tell us what's missing under “Suggest a resource”.",loading:"Loading resources…",tel:"Phone",call:"Call",wa:"WhatsApp",email:"Email",web:"Their website",ig:"Instagram",tg:"Telegram",other:"More",hours:"Hours",free:"Free",papers:"About papers",nc:"not stated",yesv:"yes",checked:"We checked it on",source:"where we saw it",changed:"Something not right?",seeMap:"Show on map",seeCard:"See their details",pending:"Pending verification",team:"Also show items pending verification (team)",helpTitle:"Help now",helpLead:"If you are in danger right now, call 112. You are not alone: here is who to call or write to, depending on what you need.",close:"Close",toolsSoon:"Coming soon to mareas.org: the Mareas Digital Self-Defence kit and the Mareas Counter-speech lab.",imaLead:"We wrote these on the board, under “What we imagine”. They don't exist yet, or we haven't found them. Do you know one? Would you like to create it with us?",know:"I know something like this",create:"I want to create it",related:"Something similar already exists:",refLead:"Women and voices who inspire us, named in the session. Our ancestors are part of the network too.",onlineLead:"Accounts, magazines, podcasts and tools that keep us company from our phones.",propLead:"This map grows with what you know. Tell us about a place, a collective or an account that helped you, or let us know if something has changed.",fType:"What would you like to do?",fNew:"Suggest a new resource",fFix:"Report a change",fIma:"Answer “What we imagine”",fName:"Resource name",fLink:"Website, social media or public contact",fPlace:"Town or neighbourhood (or “online”)",fWhat:"What does it offer, and for whom?",fFree:"Is it free?",yes:"Yes",no:"No",dk:"I don't know",fRel:"Your relationship to it",rel1:"I know it",rel2:"I'm part of it",fNote:"Anything else (optional)",fPriv:"Please don't include personal details about yourself or others. The team reviews every suggestion before publishing.",send:"Prepare message",outTitle:"Your suggestion is ready",outLead:"Copy it and send it to",copy:"Copy",copied:"Copied",openMail:"Open in email",needName:"Please write at least the resource's name.",about:"Social and digital innovation lab. Intersectional feminism with a young, intercultural outlook.",disclaimer:"Mareas does not run these services. Details change: check before you go. Map points are approximate.",updated:"Last reviewed",support:"This map was made possible in collaboration with Calala Fondo de Mujeres and the Instituto de las Mujeres (Women's Institute), Ministry of Equality of Spain.",collab:"In collaboration with Calala Fondo de Mujeres and the Instituto de las Mujeres (Women's Institute), Ministry of Equality of Spain.",creditsLong:"Map made collectively by participants of the Voces en Contracorriente School (2026) and the Mareas community.",osm:"Base map: © OpenStreetMap contributors.",mapAria:"Map of in-person resources. The same information is in the list.",subj:"Suggestion for the Living resource map",kNew:"New resource",kFix:"Change to a resource",kIma:"Answer to “What we imagine”"}
+es:{title:"Mapa <span>vivo</span> de recursos",lead:"Lugares, grupos y personas que sostienen. El mapa empezó en la Escuela Voces en contracorriente, en noviembre de 2026, pensando en lo que habría ayudado al llegar.",recom:"De la Escuela",fromBoard:"Escrito en la pizarra",fromSession:"Dicho en la sesión",months:["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"],dateFmt:"{d} de {m} de {y}",by:"Hecho con amor y en colectivo en la <b>Escuela Voces en contracorriente</b> (2026) y por la comunidad de Mareas.",love:"Lo hicimos entre muchas manos, con cariño, <span>para compartir</span>.",sideTitle:"Así crece el mapa",side1:"1. Nos cuentas un recurso que conoces.",side2:"2. El equipo lo comprueba en su fuente oficial.",side3:"3. Se publica con la fecha de comprobación.",help:"Necesito ayuda ahora",tMapa:"Presencial",tOnline:"Online",tRef:"Ancestras y referentes",tIma:"Lo que imaginamos",tProp:"Propón un recurso",search:"¿Qué buscas?",searchPh:"Un nombre, un tema, un barrio",ambito:"¿Dónde?",all:"En todas partes",allTemas:"Todos los temas",gratis:"Solo gratis",count:"Ahora mismo hay <b>{n}</b> sitios y servicios",onmap:"<b>{m}</b> están en el mapa",none:"Con estos filtros no encontramos nada. Prueba a quitar alguno, o cuéntanos qué te falta en «Propón un recurso».",loading:"Cargando recursos…",tel:"Teléfono",call:"Llamar",wa:"WhatsApp",email:"Correo",web:"Su web",ig:"Instagram",tg:"Telegram",other:"Más",hours:"Horario",free:"Gratis",papers:"Sobre los papeles",nc:"no consta",yesv:"sí",checked:"Lo comprobamos el",source:"dónde lo vimos",changed:"¿Algo no cuadra?",seeMap:"Ver en el mapa",seeCard:"Ver su ficha",pending:"Pendiente de verificar",team:"Ver también lo pendiente de verificar (equipo)",helpTitle:"Ayuda ahora",helpLead:"Si hay peligro ahora mismo, llama al 112. Aquí tienes a quién llamar o escribir, según lo que necesites.",close:"Cerrar",toolsSoon:"Pronto en mareas.org: el kit Autodefensa Digital Mareas y el laboratorio Contradiscurso Mareas.",imaLead:"Esto se escribió en la pizarra, debajo de «Lo que imaginamos». Todavía no existe, o no lo hemos encontrado. ¿Lo conoces? ¿Quieres crearlo con Mareas?",know:"Conozco algo así",create:"Quiero crearlo",related:"Ya hay algo parecido:",refLead:"Voces que inspiran, nombradas en la sesión.",onlineLead:"Cuentas, revistas, pódcast y herramientas que acompañan desde el móvil.",propLead:"El mapa crece con lo que conoces. Cuéntanos un sitio, un grupo o una cuenta que ayude, o avisa si algo ha cambiado.",fType:"¿Qué quieres hacer?",fNew:"Proponer un recurso nuevo",fFix:"Avisar de un cambio",fIma:"Responder a «Lo que imaginamos»",fName:"Nombre del recurso",fLink:"Web, red social o contacto público",fPlace:"Ciudad o barrio (o «online»)",fWhat:"¿Qué ofrece y para quién?",fFree:"¿Es gratuito?",yes:"Sí",no:"No",dk:"No lo sé",fRel:"Tu relación con el recurso",rel1:"Lo conozco",rel2:"Formo parte de él",fNote:"Algo más (opcional)",fPriv:"No escribas datos personales tuyos ni de otras personas. El equipo revisa cada propuesta antes de publicarla.",send:"Preparar mensaje",outTitle:"Tu propuesta está lista",outLead:"Cópiala y envíala a",copy:"Copiar",copied:"Copiado",openMail:"Abrir en el correo",needName:"Escribe al menos el nombre del recurso.",about:"Lab de innovación social y digital. Feminismo interseccional con mirada joven e intercultural.",disclaimer:"Mareas no presta estos servicios. La información cambia: confirma antes de ir. Los puntos del mapa son aproximados.",updated:"Última revisión",support:"Este mapa ha sido posible gracias a la colaboración de Calala Fondo de Mujeres y el Instituto de las Mujeres del Ministerio de Igualdad de España.",collab:"Con la colaboración de Calala Fondo de Mujeres y el Instituto de las Mujeres del Ministerio de Igualdad de España.",creditsLong:"Mapa creado en colectivo por participantes de la Escuela Voces en contracorriente y la comunidad de Mareas.",osm:"Mapa base: © colaboradores de OpenStreetMap.",mapAria:"Mapa de recursos presenciales. La misma información está en la lista.",subj:"Propuesta para el Mapa vivo de recursos",kNew:"Recurso nuevo",kFix:"Cambio en un recurso",kIma:"Respuesta a «Lo que imaginamos»"},
+ca:{title:"Mapa <span>viu</span> de recursos",lead:"Llocs, grups i persones que sostenen. El mapa va començar a l'Escola Voces en contracorriente, el novembre de 2026, pensant en el que hauria ajudat en arribar.",recom:"De l'Escola",fromBoard:"Escrit a la pissarra",fromSession:"Dit a la sessió",months:["de gener","de febrer","de març","d'abril","de maig","de juny","de juliol","d'agost","de setembre","d'octubre","de novembre","de desembre"],dateFmt:"{d} {m} de {y}",by:"Fet amb amor i en col·lectiu a l'<b>Escola Voces en contracorriente</b> (2026) i per la comunitat de Mareas.",love:"El vam fer entre moltes mans, amb estima, <span>per compartir</span>.",sideTitle:"Així creix el mapa",side1:"1. Ens expliques un recurs que coneixes.",side2:"2. L'equip el comprova a la seva font oficial.",side3:"3. Es publica amb la data de comprovació.",help:"Necessito ajuda ara",tMapa:"Presencial",tOnline:"En línia",tRef:"Ancestres i referents",tIma:"El que imaginem",tProp:"Proposa un recurs",search:"Què busques?",searchPh:"Un nom, un tema, un barri",ambito:"On?",all:"Arreu",allTemas:"Tots els temes",gratis:"Només gratis",count:"Ara mateix hi ha <b>{n}</b> llocs i serveis",onmap:"<b>{m}</b> són al mapa",none:"Amb aquests filtres no trobem res. Prova de treure'n algun, o explica'ns què et falta a «Proposa un recurs».",loading:"Carregant recursos…",tel:"Telèfon",call:"Truca",wa:"WhatsApp",email:"Correu",web:"La seva web",ig:"Instagram",tg:"Telegram",other:"Més",hours:"Horari",free:"Gratis",papers:"Sobre els papers",nc:"no consta",yesv:"sí",checked:"Ho vam comprovar el",source:"on ho vam veure",changed:"Alguna cosa no quadra?",seeMap:"Veure al mapa",seeCard:"Veure'n la fitxa",pending:"Pendent de verificar",team:"Veure també el que està pendent de verificar (equip)",helpTitle:"Ajuda ara",helpLead:"Si hi ha perill ara mateix, truca al 112. Aquí tens a qui trucar o escriure, segons el que necessitis.",close:"Tanca",toolsSoon:"Aviat a mareas.org: el kit Autodefensa Digital Mareas i el laboratori Contradiscurs Mareas.",imaLead:"Això es va escriure a la pissarra, sota «El que imaginem». Encara no existeix, o no ho hem trobat. Ho coneixes? Vols crear-ho amb Mareas?",know:"En conec alguna cosa",create:"Ho vull crear",related:"Ja hi ha alguna cosa semblant:",refLead:"Veus que inspiren, anomenades a la sessió.",onlineLead:"Comptes, revistes, pòdcasts i eines que acompanyen des del mòbil.",propLead:"El mapa creix amb el que coneixes. Explica'ns un lloc, un grup o un compte que ajudi, o avisa si alguna cosa ha canviat.",fType:"Què vols fer?",fNew:"Proposar un recurs nou",fFix:"Avisar d'un canvi",fIma:"Respondre a «El que imaginem»",fName:"Nom del recurs",fLink:"Web, xarxa social o contacte públic",fPlace:"Ciutat o barri (o «en línia»)",fWhat:"Què ofereix i per a qui?",fFree:"És gratuït?",yes:"Sí",no:"No",dk:"No ho sé",fRel:"La teva relació amb el recurs",rel1:"El conec",rel2:"En formo part",fNote:"Alguna cosa més (opcional)",fPriv:"No escriguis dades personals teves ni d'altres persones. L'equip revisa cada proposta abans de publicar-la.",send:"Preparar missatge",outTitle:"La teva proposta està llesta",outLead:"Copia-la i envia-la a",copy:"Copia",copied:"Copiat",openMail:"Obre al correu",needName:"Escriu almenys el nom del recurs.",about:"Lab d'innovació social i digital. Feminisme interseccional amb mirada jove i intercultural.",disclaimer:"Mareas no presta aquests serveis. La informació canvia: confirma-la abans d'anar-hi. Els punts del mapa són aproximats.",updated:"Darrera revisió",support:"Aquest mapa ha estat possible gràcies a la col·laboració de Calala Fondo de Mujeres i l'Instituto de las Mujeres del Ministeri d'Igualtat d'Espanya.",collab:"Amb la col·laboració de Calala Fondo de Mujeres i l'Instituto de las Mujeres del Ministeri d'Igualtat d'Espanya.",creditsLong:"Mapa creat en col·lectiu per participants de l'Escola Voces en contracorriente i la comunitat de Mareas.",osm:"Mapa base: © col·laboradors d'OpenStreetMap.",mapAria:"Mapa de recursos presencials. La mateixa informació és a la llista.",subj:"Proposta per al Mapa viu de recursos",kNew:"Recurs nou",kFix:"Canvi en un recurs",kIma:"Resposta a «El que imaginem»"},
+en:{title:"<span>Living</span> resource map",lead:"Places, groups and people who hold others up. The map began at the Voces en contracorriente School in November 2026, thinking about what would have helped on arrival.",recom:"From the School",fromBoard:"Written on the board",fromSession:"Said in the session",months:["January","February","March","April","May","June","July","August","September","October","November","December"],dateFmt:"{d} {m} {y}",by:"Made with love, together, at the <b>Voces en contracorriente School</b> (2026) and by the Mareas community.",love:"Made by many hands, with care, <span>to be shared</span>.",sideTitle:"How the map grows",side1:"1. You tell us about a resource you know.",side2:"2. The team checks it against its official source.",side3:"3. It is published with the date it was checked.",help:"I need help now",tMapa:"In person",tOnline:"Online",tRef:"Ancestors and role models",tIma:"What we imagine",tProp:"Suggest a resource",search:"What are you looking for?",searchPh:"A name, a topic, a neighbourhood",ambito:"Where?",all:"Everywhere",allTemas:"All topics",gratis:"Free only",count:"Right now there are <b>{n}</b> places and services",onmap:"<b>{m}</b> are on the map",none:"Nothing matches these filters. Try removing one, or tell us what's missing under “Suggest a resource”.",loading:"Loading resources…",tel:"Phone",call:"Call",wa:"WhatsApp",email:"Email",web:"Their website",ig:"Instagram",tg:"Telegram",other:"More",hours:"Hours",free:"Free",papers:"About papers",nc:"not stated",yesv:"yes",checked:"We checked it on",source:"where we saw it",changed:"Something not right?",seeMap:"Show on map",seeCard:"See their details",pending:"Pending verification",team:"Also show items pending verification (team)",helpTitle:"Help now",helpLead:"If there is danger right now, call 112. Here is who to call or write to, depending on what you need.",close:"Close",toolsSoon:"Coming soon to mareas.org: the Mareas Digital Self-Defence kit and the Mareas Counter-speech lab.",imaLead:"This was written on the board, under “What we imagine”. It does not exist yet, or we have not found it. Do you know one? Would you like to create it with Mareas?",know:"I know something like this",create:"I want to create it",related:"Something similar already exists:",refLead:"Voices that inspire, named in the session.",onlineLead:"Accounts, magazines, podcasts and tools that keep people company from their phones.",propLead:"The map grows with what you know. Tell us about a place, a group or an account that helps, or let us know if something has changed.",fType:"What would you like to do?",fNew:"Suggest a new resource",fFix:"Report a change",fIma:"Answer “What we imagine”",fName:"Resource name",fLink:"Website, social media or public contact",fPlace:"Town or neighbourhood (or “online”)",fWhat:"What does it offer, and for whom?",fFree:"Is it free?",yes:"Yes",no:"No",dk:"I don't know",fRel:"Your relationship to it",rel1:"I know it",rel2:"I'm part of it",fNote:"Anything else (optional)",fPriv:"Please don't include personal details about yourself or others. The team reviews every suggestion before publishing.",send:"Prepare message",outTitle:"Your suggestion is ready",outLead:"Copy it and send it to",copy:"Copy",copied:"Copied",openMail:"Open in email",needName:"Please write at least the resource's name.",about:"Social and digital innovation lab. Intersectional feminism with a young, intercultural outlook.",disclaimer:"Mareas does not run these services. Details change: check before you go. Map points are approximate.",updated:"Last reviewed",support:"This map was made possible in collaboration with Calala Fondo de Mujeres and the Instituto de las Mujeres (Women's Institute), Ministry of Equality of Spain.",collab:"In collaboration with Calala Fondo de Mujeres and the Instituto de las Mujeres (Women's Institute), Ministry of Equality of Spain.",creditsLong:"A map created together by participants of the Voces en contracorriente School and the Mareas community.",osm:"Base map: © OpenStreetMap contributors.",mapAria:"Map of in-person resources. The same information is in the list.",subj:"Suggestion for the Living resource map",kNew:"New resource",kFix:"Change to a resource",kIma:"Answer to “What we imagine”"}
 };
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safeUrl=u=>/^https?:\/\//i.test(u||"")?u:"";
 let lang="es",D=null,map=null,markers={},tema="",need="",limit=12,sel=null,fitted=false,refit=false;
 const BOUNDS=[[41.05,1.02],[41.47,2.27]];
-const fitAll=()=>{const ms=Object.values(markers);if(ms.length){map.fitBounds(L.featureGroup(ms).getBounds(),{paddingTopLeft:[34,104],paddingBottomRight:[34,40],maxZoom:14})}else map.fitBounds(BOUNDS)};
+const fitAll=()=>{const ms=Object.values(markers);if(ms.length){map.fitBounds(L.featureGroup(ms).getBounds(),{paddingTopLeft:[56,104],paddingBottomRight:[56,64],animate:!calm(),maxZoom:14})}else map.fitBounds(BOUNDS)};
 try{const s=localStorage.getItem("mareas-mapa-lang");if(s&&T[s])lang=s;else{const n=(navigator.language||"").slice(0,2);if(T[n])lang=n}}catch(e){}
 const t=k=>T[lang][k]??T.es[k]??k;
 const L3=o=>o?(o[lang]||o.es||""):"";
@@ -339,6 +350,8 @@ function applyLang(){
   document.documentElement.lang=lang;
   document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t(e.dataset.t));
   document.querySelectorAll("[data-th]").forEach(e=>e.innerHTML=t(e.dataset.th));
+  document.querySelectorAll("[data-t4]").forEach(e=>e.textContent=t4(e.dataset.t4));
+  document.querySelectorAll("[data-exit]").forEach(e=>{e.hidden=FRAMED;e.title=t4("exitHint")});
   document.querySelectorAll("[data-tp]").forEach(e=>e.placeholder=t(e.dataset.tp));
   document.querySelectorAll("[data-ta]").forEach(e=>e.setAttribute("aria-label",t(e.dataset.ta)));
   document.querySelectorAll(".langs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===lang));
@@ -360,30 +373,35 @@ function contactHtml(c,part){
 }
 const val=v=>!v||v==="no consta"?t("nc"):v==="sí"?t("yesv"):v;
 
+const BM='<svg viewBox="0 0 16 20" width="13" height="16" aria-hidden="true"><path d="M2 1.5h12v16.5l-6-4.6-6 4.6z"/></svg>';
+const saveBtn=r=>`<button type="button" class="pill save" data-save="${esc(r.id)}" aria-pressed="${mine.has(r.id)}">${BM}<span>${esc(t4(mine.has(r.id)?"saved":"save"))}</span><span class="vh"> · ${esc(r.nombre)}</span></button>`;
 function card(r,pre="r-"){
   const pend=r.estado!=="publicado";
   const cls=["card",r.bloque==="online"?"onl":"",r.urgente?"help":"",pend?"pend":""].join(" ").trim();
   const amb=D.ambitos[r.ambito]?L3(D.ambitos[r.ambito]):"";
   const where=r.lugar||(r.ambito==="online"?"":amb);
   const tags=r.temas.map(k=>esc(L3(D.temas[k]))).join(" · ");
-  const known=v=>v&&v!=="no consta";
-  const meta=[r.horario?`${t("hours")}: ${esc(r.horario)}.`:"",!pend&&r.gratuito==="sí"?`${t("free")}.`:"",!pend&&known(r.gratuito)&&r.gratuito!=="sí"?esc(r.gratuito)+".":"",!pend&&known(r.papeles)?`${t("papers")}: ${esc(r.papeles)}.`:""].filter(Boolean).join(" ");
+  const meta=[r.horario?`${t("hours")}: ${esc(LX(r.horario))}.`:"",!pend&&r.gratuito==="sí"?`${t("free")}.`:"",!pend&&known(r.gratuito)&&r.gratuito!=="sí"?esc(LX(r.gratisNota)||r.gratuito)+".":"",!pend&&known(r.papeles)?`${t("papers")}: ${esc(LX(r.papeles))}.`:""].filter(Boolean).join(" ");
   const onl=r.bloque==="online"&&pre==="s-";
   const line=[onl?"Online":where?esc(where):"",ses(r)?`<span class="esc">${t("recom")}</span>`:""].filter(Boolean).join(" ");
   const note=r.nota?`<p class="note">${esc(L3(r.nota))}</p>`:"";
   const pin=r.coords?`<button type="button" class="lnk pin" data-pin="${esc(r.id)}">${t("seeMap")}</button>`:"";
   const src=safeUrl(r.fuente)?` (<a href="${esc(r.fuente)}">${t("source")}</a>)`:"";
   const foot=pend?`<div class="foot"><b>${r.estado==="opcional"?t2("opt"):t("pending")}.</b><span>${esc(r.pendiente||"")}</span>${safeUrl(r.fuente)?`<a href="${esc(r.fuente)}">${t("source")}</a>`:""}</div>`
-    :`<div class="foot">${pin}<span>${t("checked")} ${fmtDate(r.comprobado)}${src}.</span><button type="button" class="lnk" data-fix="${esc(r.id)}">${t("changed")}</button></div>`;
-  const id=pre+esc(r.id);
-  return `<article class="${cls}" id="${id}">${line?`<p class="where">${line}</p>`:""}<h3><button type="button" class="tog" aria-expanded="false" aria-controls="m-${id}">${esc(r.nombre)}<i aria-hidden="true"></i></button></h3><p class="desc">${esc(L3(r.desc))}</p>${contactHtml(r.contacto,"main")}${note}<div class="more" id="m-${id}" hidden>${contactHtml(r.contacto,"more")}${meta?`<p class="meta">${meta}</p>`:""}${tags?`<p class="tg">${tags}</p>`:""}${foot}</div></article>`;
+    :`<div class="foot">${pin}<span>${t("checked")} ${fmtDate(r.comprobado)}${src}.</span><button type="button" class="lnk" data-link="${esc(r.id)}">${t4("share")}</button><button type="button" class="lnk" data-fix="${esc(r.id)}">${t("changed")}</button></div>`;
+  const id=pre+esc(r.id),miss=missing(r);
+  const list=miss.map(k=>t4(k));
+  const ask=miss.length?`<p class="miss">${esc(t4("miss").replace("{x}",list.length<2?list[0]:list.slice(0,-1).join(", ")+(lang==="en"?" or ":" ni ")+list.at(-1)))}</p>`:"";
+  const main=contactHtml(r.contacto,"main"),save=pend?"":saveBtn(r);
+  const row=main?main.replace("</div>",save+"</div>"):save?`<div class="acts2">${save}</div>`:"";
+  return `<article class="${cls}" id="${id}">${line?`<p class="where">${line}</p>`:""}<h3><button type="button" class="tog" aria-expanded="false" aria-controls="m-${id}">${esc(r.nombre)}<i aria-hidden="true"></i></button></h3><p class="desc">${esc(L3(r.desc))}</p>${row}${note}<div class="more" id="m-${id}" hidden>${contactHtml(r.contacto,"more")}${meta?`<p class="meta">${meta}</p>`:""}${ask}${tags?`<p class="tg">${tags}</p>`:""}${foot}</div></article>`;
 }
 
 const team=()=>$("#team").checked;
 function visible(r){return r.estado==="publicado"||team()}
-const T2={es:{gSes:"Salieron en la sesión",gMore:"Y también te pueden servir",gPend:"Pendientes de confirmar",gOpt:"Opcionales: por decidir si entran",opt:"Opcional, por decidir",legend:"Lleno: salió en la sesión. Hueco: recurso relacionado. Con número: varios juntos; tócalo para ampliar."},
-ca:{gSes:"Van sortir a la sessió",gMore:"I també et poden servir",gPend:"Pendents de confirmar",gOpt:"Opcionals: per decidir si hi entren",opt:"Opcional, per decidir",legend:"Ple: va sortir a la sessió. Buit: recurs relacionat. Amb número: n'hi ha més d'un; toca'l per ampliar."},
-en:{gSes:"Shared in the session",gMore:"Also useful",gPend:"Waiting for confirmation",gOpt:"Optional: still deciding",opt:"Optional, to be decided",legend:"Filled: shared in the session. Hollow: related resource. With a number: several together; tap to zoom in."}};
+const T2={es:{gSes:"Salieron en la sesión",gMore:"Y también te pueden servir",gPend:"Pendientes de confirmar",gOpt:"Opcionales: por decidir si entran",opt:"Opcional, por decidir",lg1:"Salió en la sesión",lg2:"Recurso relacionado",lg3:"Varios juntos: toca para ampliar"},
+ca:{gSes:"Van sortir a la sessió",gMore:"I també et poden servir",gPend:"Pendents de confirmar",gOpt:"Opcionals: per decidir si hi entren",opt:"Opcional, per decidir",lg1:"Va sortir a la sessió",lg2:"Recurs relacionat",lg3:"N'hi ha més d'un: toca per ampliar"},
+en:{gSes:"Shared in the session",gMore:"Also useful",gPend:"Waiting for confirmation",gOpt:"Optional: still deciding",opt:"Optional, to be decided",lg1:"Shared in the session",lg2:"Related resource",lg3:"Several together: tap to zoom in"}};
 const t2=k=>(T2[lang]||T2.es)[k];
 const ses=r=>!!r.origen&&r.origen!=="ampliacion";
 const grp=r=>r.estado==="opcional"?3:r.estado!=="publicado"?2:ses(r)?0:1;
@@ -396,6 +414,28 @@ const T3={
 es:{toMap:"Ver estos en el mapa",tapMap:"Toca el mapa para moverlo",zAll:"Todo",zGo:"Ir a una zona del mapa",clu:"{n} recursos en esta zona. Ampliar",ask:"¿Qué necesitas?",tema:"Tema",list:"Lista",map:"Mapa",view:"Ver como",more:"Ver {n} más",found:"<b>{n}</b> recursos para «{q}»",found1:"<b>1</b> recurso para «{q}»",near:"No aparece con esas palabras, pero aquí te pueden orientar. Llama o escribe antes para confirmarlo.",some:"No hay nada que lo reúna todo. Esto es lo más parecido.",zero:"No encontramos nada para «{q}».",zeroF:"Con estos filtros no hay nada.",zeroT:"Prueba con otra palabra o elige arriba lo que necesitas.",clear:"Quitar filtros",tell:"Cuéntanos qué falta",danger:"Si hay peligro ahora mismo, llama al 112."},
 ca:{toMap:"Veure aquests al mapa",tapMap:"Toca el mapa per moure'l",zAll:"Tot",zGo:"Ves a una zona del mapa",clu:"{n} recursos en aquesta zona. Amplia",ask:"Què necessites?",tema:"Tema",list:"Llista",map:"Mapa",view:"Veure com",more:"Veure'n {n} més",found:"<b>{n}</b> recursos per a «{q}»",found1:"<b>1</b> recurs per a «{q}»",near:"No hi surt amb aquestes paraules, però aquí et poden orientar. Truca o escriu abans per confirmar-ho.",some:"No hi ha res que ho reuneixi tot. Això és el que més s'hi assembla.",zero:"No trobem res per a «{q}».",zeroF:"Amb aquests filtres no hi ha res.",zeroT:"Prova una altra paraula o tria a dalt el que necessites.",clear:"Treure filtres",tell:"Explica'ns què hi falta",danger:"Si hi ha perill ara mateix, truca al 112."},
 en:{toMap:"See these on the map",tapMap:"Tap the map to move it",zAll:"All",zGo:"Go to an area of the map",clu:"{n} resources in this area. Zoom in",ask:"What do you need?",tema:"Topic",list:"List",map:"Map",view:"View as",more:"Show {n} more",found:"<b>{n}</b> resources for “{q}”",found1:"<b>1</b> resource for “{q}”",near:"Nobody lists it in those words, but they may be able to guide you. Call or write first to check.",some:"Nothing covers all of that. These are the closest.",zero:"We found nothing for “{q}”.",zeroF:"Nothing matches these filters.",zeroT:"Try another word, or choose what you need above.",clear:"Clear filters",tell:"Tell us what's missing",danger:"If there is danger right now, call 112."}};
+// v2 · Mi lista, enlaces, salida rápida y datos que faltan
+const T4={
+es:{exit:"Salida rápida",exitHint:"Cambia esta página por la del tiempo. No borra el historial.",trace:"Esta página se queda en el historial del navegador. Si alguien revisa tu móvil, bórrala después.",qHint:"Lo que escribes no sale de tu pantalla.",
+save:"Guardar",saved:"En mi lista",share:"Copiar enlace",copied:"Copiado",mine:"Mi lista",mineLead:"Para llevarla contigo o pasársela a alguien. No se guarda en ningún sitio: al cerrar la página, desaparece.",got:"Alguien te ha pasado esta lista. Puedes quitar o añadir lo que quieras.",
+wa:"Enviar por WhatsApp",copyList:"Copiar la lista",copyLink:"Copiar enlace a la lista",print:"Imprimir o guardar en PDF",empty:"Vaciar",none:"Tu lista está vacía. Pulsa «Guardar» en los recursos que quieras tener a mano.",rm:"Quitar",head:"Recursos de apoyo",foot:"Confirma antes de ir: la información cambia.",all:"Mapa completo",link:"Esta lista",
+miss:"No sabemos {x}. Pregunta antes de ir.",mFree:"si es gratis",mHours:"el horario",mPapers:"si piden papeles",hours:"Horario"},
+ca:{exit:"Sortida ràpida",exitHint:"Canvia aquesta pàgina per la del temps. No esborra l'historial.",trace:"Aquesta pàgina queda a l'historial del navegador. Si algú et mira el mòbil, esborra-la després.",qHint:"El que escrius no surt de la teva pantalla.",
+save:"Desa",saved:"A la meva llista",share:"Copia l'enllaç",copied:"Copiat",mine:"La meva llista",mineLead:"Per portar-la amb tu o passar-la a algú. No es desa enlloc: en tancar la pàgina, desapareix.",got:"Algú t'ha passat aquesta llista. Pots treure o afegir el que vulguis.",
+wa:"Envia per WhatsApp",copyList:"Copia la llista",copyLink:"Copia l'enllaç a la llista",print:"Imprimeix o desa en PDF",empty:"Buida",none:"La teva llista és buida. Prem «Desa» als recursos que vulguis tenir a mà.",rm:"Treu",head:"Recursos de suport",foot:"Confirma abans d'anar-hi: la informació canvia.",all:"Mapa complet",link:"Aquesta llista",
+miss:"No sabem {x}. Pregunta abans d'anar-hi.",mFree:"si és gratis",mHours:"l'horari",mPapers:"si demanen papers",hours:"Horari"},
+en:{exit:"Quick exit",exitHint:"Swaps this page for a weather site. It does not clear your history.",trace:"This page stays in your browser history. If someone checks your phone, delete it afterwards.",qHint:"What you type never leaves your screen.",
+save:"Save",saved:"In my list",share:"Copy link",copied:"Copied",mine:"My list",mineLead:"To take with you or pass on to someone. It is not stored anywhere: when you close the page, it is gone.",got:"Someone has passed this list on to you. You can remove or add anything you like.",
+wa:"Send by WhatsApp",copyList:"Copy the list",copyLink:"Copy a link to the list",print:"Print or save as PDF",empty:"Clear",none:"Your list is empty. Press “Save” on the resources you want to keep at hand.",rm:"Remove",head:"Support resources",foot:"Check before you go: details change.",all:"Full map",link:"This list",
+miss:"We don't know {x}. Ask before you go.",mFree:"whether it is free",mHours:"the opening hours",mPapers:"whether they ask for papers",hours:"Hours"}};
+const t4=k=>(T4[lang]||T4.es)[k];
+const LX=o=>o&&typeof o==="object"?L3(o):(o||"");
+// Dentro de un marco no se puede imprimir ni salir a otra web: esos botones solo salen cuando la página se abre directamente.
+const FRAMED=self!==top,PUBLIC="https://mareaslab.github.io/mapa-recursos/";
+const linkTo=h=>(FRAMED?PUBLIC:location.href.split("#")[0])+"#"+h;
+const mine=new Set();
+const known=v=>!!LX(v)&&v!=="no consta";
+const missing=r=>r.bloque!=="presencial"||r.estado!=="publicado"?[]:[known(r.gratuito)?"":"mFree",known(r.horario)?"":"mHours",known(r.papeles)?"":"mPapers"].filter(Boolean);
 const t3=k=>(T3[lang]||T3.es)[k];
 const norm=x=>String(x||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g," ").trim();
 const STOP=new Set("a al amb and any como con de del des el els em en es for han hay how i in is it la las les lo los me mi mis my necesito necessito need no o of on para per por que quiero se sin sense sobre su the to tu un una vull want with y yo donde help soy estoy tengo busco puedo am soc estic tinc puc cerca near ayudar".split(" "));
@@ -465,7 +505,7 @@ function renderMapList(){
   $("#list").innerHTML=items.length?head+(active?shown.map(one).join(""):grouped(shown,items))+(rest>0?`<button type="button" class="btn morebtn" data-more="1">${t3("more").replace("{n}",rest)}</button>`:"")
     :`<div class="zero"><h3>${esc(raw?t3("zero").replace("{q}",raw):t3("zeroF"))}</h3><p>${esc(t3("zeroT"))}</p><div class="btns"><button type="button" class="btn fill" data-clear="1">${esc(t3("clear"))}</button><button type="button" class="btn" data-tell="1">${esc(t3("tell"))}</button></div></div>`;
   const onmap=items.filter(r=>r.coords&&r.bloque!=="online");
-  $("#count").innerHTML=!items.length?"":(q?t3(items.length===1?"found1":"found").replace("{n}",items.length).replace("{q}",esc(q)):t("count").replace("{n}",items.length))+". "+t("onmap").replace("{m}",onmap.length)+". <span class=\"lgd\"><i class=\"d f\"></i><i class=\"d o\"></i><i class=\"d n\" aria-hidden=\"true\">3</i>"+esc(t2("legend"))+"</span>"+((active||need||refit)&&onmap.length&&items.length?` <button type="button" class="btn tomap" data-tomap="1">${esc(t3("toMap"))}</button>`:"");
+  $("#count").innerHTML=!items.length?"":(q?t3(items.length===1?"found1":"found").replace("{n}",items.length).replace("{q}",esc(q)):t("count").replace("{n}",items.length))+". "+t("onmap").replace("{m}",onmap.length)+". <span class=\"lgd\"><span><i class=\"d f\"></i>"+esc(t2("lg1"))+"</span><span><i class=\"d o\"></i>"+esc(t2("lg2"))+"</span><span><i class=\"d n\" aria-hidden=\"true\">3</i>"+esc(t2("lg3"))+"</span></span>"+((active||need||refit)&&onmap.length&&items.length?` <button type="button" class="btn tomap" data-tomap="1">${esc(t3("toMap"))}</button>`:"");
   rowsForExport=items.map(r=>({Nombre:r.nombre,Lugar:r.lugar||"",Descripción:L3(r.desc),Teléfono:r.contacto?.tel||"",Web:r.contacto?.web||"",Correo:r.contacto?.email||"",Estado:r.estado}));
   if(map){drawMarkers(onmap);if(refit&&$("#map").clientWidth){fitAll();refit=false}}
 }
@@ -502,18 +542,18 @@ function renderHelp(){
       const main=n?`<a class="num" href="${href}">${esc(n)}</a>`:c.web?`<a class="num w" href="${esc(c.web)}" target="_blank" rel="noopener">${esc(t("web"))}</a>`:"<span></span>";
       const extra=c.tel&&c.whatsapp&&c.tel!==c.whatsapp?` ${esc(t("wa"))}: <a href="${waHref(c.whatsapp)}">${esc(c.whatsapp)}</a>.`:"";
       const reg=["estatal","online"].includes(r.ambito)?"":esc(L3(D.ambitos[r.ambito]))+". ";
-      return `<li><b>${esc(r.nombre)}</b>${main}<small>${reg}${esc(L3(r.desc))}${r.horario?" "+esc(r.horario)+".":""}${extra}</small></li>`}).join("");
+      return `<li><b>${esc(r.nombre)}</b>${main}<small>${reg}${esc(L3(r.desc))}${r.horario?" "+esc(LX(r.horario))+".":""}${extra}</small></li>`}).join("");
     return `<section class="hg">${k==="emer"?"":`<h3 id="hg-${k}" tabindex="-1">${esc(L3(HG[k]))}</h3>`}<ul class="hl">${items}</ul></section>`}).join("");
 }
-function renderAll(){renderMapList();renderOnline();renderRefs();renderIma();renderHelp();$("#upd").textContent=fmtDate(D.actualizado)}
+function renderAll(){renderMapList();renderOnline();renderRefs();renderIma();renderHelp();renderMine();renderTeam();$("#upd").textContent=fmtDate(D.actualizado)}
 
 function initMap(base){
   map=L.map("map",{zoomControl:false,maxZoom:18,attributionControl:true,scrollWheelZoom:false,zoomSnap:.25}).setView([41.26,1.65],9);
   map.createPane("base").style.zIndex=150;map.createPane("labels").style.zIndex=160;
   if(base){
     L.geoJSON(base,{pane:"base",interactive:false,style:f=>({className:"b-"+f.properties.k,weight:f.properties.k==="prov"?1.6:f.properties.k==="muni"?.5:0})}).addTo(map);
-    [["Barcelona",41.3874,2.1686],["Tarragona",41.1189,1.2445],["Reus",41.1561,1.1069],["Salou",41.0763,1.1416],["Mataró",41.5381,2.4445],["Girona",41.9794,2.8214],["Lleida",41.6176,.62]]
-      .forEach(([n,a,b])=>L.marker([a,b],{pane:"labels",interactive:false,icon:L.divIcon({className:"city",html:esc(n),iconSize:null,iconAnchor:[-18,20]})}).addTo(map));
+    [["Barcelona",41.3874,2.1686,"w"],["Tarragona",41.1189,1.2445,"e"],["Reus",41.1561,1.1069,"n"],["Salou",41.0763,1.1416,"s"],["Sitges",41.2372,1.8059,"n c-x"],["Vilafranca",41.3463,1.6997,"n c-x"],["Mataró",41.5381,2.4445,"n"],["Girona",41.9794,2.8214,"n"],["Lleida",41.6176,.62,"n"]]
+      .forEach(([n,a,b,d])=>L.marker([a,b],{pane:"labels",interactive:false,icon:L.divIcon({className:"city",html:`<span class="c-${d}">${esc(n)}</span>`,iconSize:[0,0],iconAnchor:[0,0]})}).addTo(map));
   }
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).on("tileload",()=>$("#map").classList.add("tiles")).addTo(map);
   map.on("click",()=>map.scrollWheelZoom.enable());
@@ -544,7 +584,7 @@ const ZONES=[["tarragona","Tarragona"],["barcelona","Barcelona"]];
 function goZone(z){
   const ms=D.recursos.filter(r=>markers[r.id]&&r.ambito===z).map(r=>markers[r.id]);
   if(z==="todo"||!ms.length)fitAll();
-  else map.fitBounds(L.latLngBounds(ms.map(m=>m.getLatLng())),{paddingTopLeft:[34,104],paddingBottomRight:[34,40],maxZoom:14});
+  else map.fitBounds(L.latLngBounds(ms.map(m=>m.getLatLng())),{paddingTopLeft:[56,104],paddingBottomRight:[56,64],animate:!calm(),maxZoom:14});
 }
 function drawZones(){
   const tip=$("#map .tap");if(tip)tip.textContent=t3("tapMap");
@@ -583,17 +623,75 @@ function focusCard(id,fromList){
 }
 function clearAllKeep(){clearAll();limit=Infinity;renderMapList()}
 
-const VIEWS=["mapa","online","referentes","imaginamos","propon"];
+// Mi lista: vive solo en esta pestaña. No se guarda en el navegador a propósito: puede haber alguien mirando el móvil.
+const inMine=()=>[...mine].map(id=>D.recursos.find(r=>r.id===id)).filter(r=>r&&r.estado==="publicado");
+const mainLink=r=>{const c=r.contacto||{};return c.tel||c.whatsapp||c.web||(c.instagram?igHref(c.instagram):"")||c.email||""};
+const mineHash=()=>"lista-"+inMine().map(r=>r.id).join("--");
+let gotList=false;
+function mineText(){
+  const c=r=>{const k=r.contacto||{};return [`*${r.nombre}*`,[r.lugar,/^(C\.|Pl\.|Av|Rambla|Pg)/.test(k.otros||"")?k.otros:""].filter(Boolean).join(" · "),k.tel?`${t("tel")}: ${k.tel}`:"",k.whatsapp&&k.whatsapp!==k.tel?`WhatsApp: ${k.whatsapp}`:"",k.web||(k.instagram?igHref(k.instagram):""),r.horario?`${t4("hours")}: ${LX(r.horario)}`:""].filter(Boolean).join("\n")};
+  return `${t4("head")} · Mareas\n\n${inMine().map(c).join("\n\n")}\n\n${t4("foot")}\n${t4("link")}: ${linkTo(mineHash())}`;
+}
+function renderMine(){
+  const it=inMine(),b=$("#mineOpen");
+  b.hidden=!it.length;b.innerHTML=`${BM}<span>${esc(t4("mine"))}</span> <b>${it.length}</b>`;
+  $("#mineBody").innerHTML=`<p>${esc(t4(gotList?"got":"mineLead"))}</p>`+(it.length?`<ul class="hl">${it.map(r=>{
+    const c=r.contacto||{},n=c.tel||c.whatsapp,href=c.tel?telHref(c.tel):c.whatsapp?waHref(c.whatsapp):safeUrl(c.web)||(c.instagram?igHref(c.instagram):"");
+    return `<li><b>${esc(r.nombre)}</b>${href?`<a class="num${n?"":" w"}" href="${esc(href)}">${esc(n||t(c.web?"web":"ig"))}</a>`:"<span></span>"}<small>${[r.lugar,LX(r.horario)].filter(Boolean).map(esc).join(" · ")}</small><button type="button" class="lnk" data-save="${esc(r.id)}">${esc(t4("rm"))}<span class="vh"> · ${esc(r.nombre)}</span></button></li>`}).join("")}</ul>
+    <div class="btns"><a class="btn fill" href="https://wa.me/?text=${encodeURIComponent(mineText())}" target="_blank" rel="noopener">${esc(t4("wa"))}</a><button type="button" class="btn" data-mine="text">${esc(t4("copyList"))}</button><button type="button" class="btn" data-mine="link">${esc(t4("copyLink"))}</button>${FRAMED?"":`<button type="button" class="btn" data-mine="print">${esc(t4("print"))}</button>`}<button type="button" class="btn" data-mine="empty">${esc(t4("empty"))}</button></div>`
+    :`<p class="meta">${esc(t4("none"))}</p>`);
+}
+function toggleMine(id){
+  mine.has(id)?mine.delete(id):mine.add(id);
+  document.querySelectorAll(`.save[data-save="${id}"]`).forEach(b=>{b.setAttribute("aria-pressed",mine.has(id));b.querySelector("span").textContent=t4(mine.has(id)?"saved":"save")});
+  const open=$("#mine").open;renderMine();if(open)$("#mineTitle").focus();
+}
+async function copyFrom(b,txt){const old=b.innerHTML;try{await navigator.clipboard.writeText(txt);b.textContent=t4("copied")}catch(x){b.textContent=txt;b.style.userSelect="all";return}setTimeout(()=>{b.innerHTML=old},2200)}
+function printMine(){
+  $("#sheet").innerHTML=`<header><svg viewBox="0 0 890 140"><use href="#mlogo"/></svg><h1>${esc(t4("head"))}</h1></header><ul>${inMine().map(r=>{const c=r.contacto||{};return `<li><h2>${esc(r.nombre)}</h2><p>${esc(L3(r.desc))}</p><p><b>${esc([c.tel,c.whatsapp&&c.whatsapp!==c.tel?"WhatsApp "+c.whatsapp:""].filter(Boolean).join(" · "))}</b> ${esc([r.lugar,c.otros,c.web,c.email,LX(r.horario)].filter(Boolean).join(" · "))}</p></li>`}).join("")}</ul><footer><p>${esc(t4("foot"))} ${esc(t4("all"))}: ${esc(linkTo("mapa").split("#")[0])}</p><p>${esc(t("collab"))}</p><img src="img/calala-fondo-de-mujeres-morado.png" alt="Calala Fondo de Mujeres"><img src="img/instituto-de-las-mujeres-ministerio-de-igualdad.png" alt="Ministerio de Igualdad, Instituto de las Mujeres"></footer>`;
+  $("#mine").close();$("#sheet").hidden=false;document.documentElement.classList.add("printing");
+  addEventListener("afterprint",()=>{document.documentElement.classList.remove("printing");$("#sheet").hidden=true},{once:true});
+  Promise.all([...$("#sheet").querySelectorAll("img")].map(i=>i.decode().catch(()=>{}))).then(()=>print());
+}
+
+// Equipo: qué falta por saber de cada entidad y un mensaje listo para preguntarlo. Solo con la casilla «equipo».
+let askLang="ca";
+const ASK={
+es:{hi:"Hola:\n\nSomos Mareas, Lab de innovación social y digital (mareas.org). Hemos hecho un mapa de recursos de apoyo en Camp de Tarragona y Barcelona, y aparecéis en él: {n}.\n\nQueremos que la información sea correcta. ¿Nos podéis confirmar esto?",mFree:"¿La atención es gratuita?",mHours:"¿Qué horario tenéis? ¿Hace falta cita?",mPapers:"¿Se puede ir sin papeles (sin NIE ni permiso de residencia)?",ok:"¿Este contacto es correcto? {c}",bye:"Si preferís no aparecer, decidlo y os quitamos.\n\nPodéis ver el mapa aquí: {u}\n\nMuchas gracias.\nEquipo de Mareas · info@mareas.org",subj:"Una consulta para el mapa de recursos de Mareas"},
+ca:{hi:"Hola:\n\nSom Mareas, Lab d'innovació social i digital (mareas.org). Hem fet un mapa de recursos de suport al Camp de Tarragona i a Barcelona, i hi apareixeu: {n}.\n\nVolem que la informació sigui correcta. Ens podeu confirmar això?",mFree:"L'atenció és gratuïta?",mHours:"Quin horari teniu? Cal cita?",mPapers:"S'hi pot anar sense papers (sense NIE ni permís de residència)?",ok:"Aquest contacte és correcte? {c}",bye:"Si preferiu no aparèixer-hi, digueu-ho i us en traiem.\n\nPodeu veure el mapa aquí: {u}\n\nMoltes gràcies.\nEquip de Mareas · info@mareas.org",subj:"Una consulta per al mapa de recursos de Mareas"}};
+function askText(r){const a=ASK[askLang];return [a.hi.replace("{n}",/ · Fundació/.test(r.nombre)?r.nombre:r.nombre.split(" · ")[0]),"",...[...missing(r).map(k=>a[k]),a.ok.replace("{c}",mainLink(r))].map((x,i)=>`${i+1}. ${x}`),"",a.bye.replace("{u}",PUBLIC)].join("\n")}
+const LACK={mFree:"Si es gratis",mHours:"Horario",mPapers:"Papeles"};
+function renderTeam(){
+  $("#tabEq").hidden=!team();
+  if(!team()){$("#v-equipo").innerHTML="";return}
+  const pub=D.recursos.filter(r=>r.estado==="publicado"&&r.bloque==="presencial"),todo=pub.filter(r=>missing(r).length).sort((a,b)=>grp(a)-grp(b)||a.nombre.localeCompare(b.nombre));
+  const n=k=>pub.filter(r=>missing(r).includes(k)).length;
+  $("#v-equipo").innerHTML=`<div class="vhead"><h2 id="h-eq">Qué falta por preguntar</h2><p>De ${pub.length} entidades presenciales publicadas, esto es lo que todavía no sabemos. Es lo que más cambia que alguien se decida a ir. Cada mensaje pregunta solo lo que falta: revísalo y envíalo desde vuestro correo o WhatsApp.</p></div>
+  <dl class="gaps">${Object.keys(LACK).map(k=>`<div><dt>${LACK[k]}</dt><dd>${n(k)}<small> de ${pub.length}</small></dd><i style="width:${Math.round(100*n(k)/pub.length)}%"></i></div>`).join("")}</dl>
+  <div class="btns asklang" role="group" aria-label="Idioma del mensaje"><button type="button" class="btn${askLang==="ca"?" fill":""}" data-asklang="ca" aria-pressed="${askLang==="ca"}">Mensaje en catalán</button><button type="button" class="btn${askLang==="es"?" fill":""}" data-asklang="es" aria-pressed="${askLang==="es"}">Mensaje en castellano</button></div>
+  <ul class="hl asks">${todo.map(r=>{const c=r.contacto||{},w=c.whatsapp||(/^[67]/.test(digits(c.tel||""))?c.tel:"");
+    return `<li><b>${esc(r.nombre)}</b><small>Falta: ${missing(r).map(k=>LACK[k].toLowerCase()).join(", ")}. ${esc([c.email,c.tel].filter(Boolean).join(" · "))}</small><div class="btns">${c.email?`<a class="btn" href="mailto:${esc(c.email)}?subject=${encodeURIComponent(ASK[askLang].subj)}&body=${encodeURIComponent(askText(r))}">Correo</a>`:""}${w?`<a class="btn" href="${waHref(w)}?text=${encodeURIComponent(askText(r))}" target="_blank" rel="noopener">WhatsApp</a>`:""}<button type="button" class="btn" data-ask="${esc(r.id)}">Copiar mensaje</button></div></li>`}).join("")}</ul>`;
+}
+
+const VIEWS=["mapa","online","referentes","imaginamos","propon","equipo"];
 function route(){
   let h=location.hash.slice(1),target=null;
   if(h.startsWith("r-")&&D){const r=D.recursos.find(x=>"r-"+x.id===h);if(r){target=r.id;h=r.bloque==="online"?"online":"mapa"}}
-  if(!VIEWS.includes(h))h="mapa";
+  if(h.startsWith("lista-")&&D){
+    h.slice(6).split("--").forEach(id=>{const r=D.recursos.find(x=>x.id===id);if(r&&r.estado==="publicado")mine.add(id)});
+    gotList=mine.size>0;history.replaceState(null,"","#mapa");h="mapa";renderAll();if(gotList)openMine();
+  }
+  if(!VIEWS.includes(h)||(h==="equipo"&&!team()))h="mapa";
+  const moved=$("#v-"+h).hidden;
   VIEWS.forEach(v=>{$("#v-"+v).hidden=v!==h});
+  // Al cambiar de pestaña con la página bajada, la sección nueva empieza por arriba.
+  if(moved&&!target){const y=$("main").offsetTop-$("nav.tabs").offsetHeight;if(scrollY>y)scrollTo({top:y,behavior:"instant"})}
   document.querySelectorAll("nav.tabs a").forEach(a=>{if(a.dataset.v===h)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
   if(h==="mapa"&&map)setTimeout(()=>{map.invalidateSize();if(!fitted&&$("#map").clientWidth){fitAll();fitted=true}},0);
   if(target){setTimeout(()=>focusCard(target,false),50)}
 }
 
+function openMine(){try{$("#mine").showModal()}catch(x){$("#mine").setAttribute("open","")}$("#mineTitle").focus()}
 function openForm(kind,name){
   $("#f-type").value=kind;if(name!==undefined)$("#f-name").value=name;
   location.hash="propon";setTimeout(()=>$("#f-name").focus(),50);
@@ -614,13 +712,24 @@ document.addEventListener("click",e=>{
   else if(b.dataset.ima){const i=D.imaginamos.find(x=>x.id===b.dataset.ima);openForm("ima",i?L3(i.titulo):"");if(b.dataset.create)$("#f-note").value=t("create")+".";}
   else if(b.id==="helpOpen"){try{$("#help").showModal()}catch(x){$("#help").setAttribute("open","")}}
   else if(b.id==="helpClose")$("#help").close();
+  else if(b.dataset.save)toggleMine(b.dataset.save);
+  else if(b.dataset.link)copyFrom(b,linkTo("r-"+b.dataset.link));
+  else if(b.id==="mineOpen"){gotList=false;renderMine();openMine()}
+  else if(b.id==="mineClose")$("#mine").close();
+  else if(b.dataset.mine==="text")copyFrom(b,mineText());
+  else if(b.dataset.mine==="link")copyFrom(b,linkTo(mineHash()));
+  else if(b.dataset.mine==="print")printMine();
+  else if(b.dataset.mine==="empty"){mine.clear();gotList=false;renderAll();$("#mineTitle").focus()}
+  else if(b.dataset.ask)copyFrom(b,askText(D.recursos.find(r=>r.id===b.dataset.ask)));
+  else if(b.dataset.asklang){askLang=b.dataset.asklang;renderTeam();document.querySelector(`[data-asklang="${askLang}"]`).focus()}
+  else if(b.dataset.exit){document.body.hidden=true;location.replace("https://www.aemet.es/")}
 });
 ["mouseover","mouseout"].forEach(ev=>$("#list").addEventListener(ev,e=>{const c=e.target.closest(".card");if(!c||!cluster||c.contains(e.relatedTarget))return;mark(c.id.slice(2),"hot",ev==="mouseover")}));
 $("#q").addEventListener("input",()=>{if(!D)return;if(need){need="";fillControls()}limit=12;refit=true;renderMapList()});
 $("#gratis").addEventListener("change",()=>{limit=12;refit=true;renderMapList()});
 $("#temaSel").addEventListener("change",e=>{tema=e.target.value;limit=12;refit=true;renderMapList()});
 $("#amb").addEventListener("change",()=>{limit=12;refit=true;renderMapList()});
-$("#team").addEventListener("change",()=>{fillControls();renderAll()});
+$("#team").addEventListener("change",()=>{fillControls();renderAll();if(!team()&&location.hash==="#equipo")location.hash="mapa"});
 addEventListener("hashchange",route);
 
 $("#prop").addEventListener("submit",e=>{
@@ -906,6 +1015,67 @@ footer .support a:focus-visible{outline:3px solid var(--turquesa);outline-offset
  .card{padding:16px 18px}.card.sel{padding:16px 18px 16px 26px}
 }
 @media (prefers-reduced-motion:reduce){.needs button:hover{transform:none}}
+/* v2.0 · Mi lista, equipo, lectura a 16 px */
+.exitbtn{min-height:48px;padding:10px 18px;border:2px solid var(--noche);border-radius:999px;background:#fff;color:var(--noche);font:700 15px var(--mono);cursor:pointer;white-space:nowrap}
+.exitbtn[hidden]{display:none}
+.dh{flex-wrap:wrap}.dhb{display:flex;flex-wrap:wrap;gap:8px}.dh .exitbtn{background:#fff;color:var(--noche);border:2px solid var(--noche)}
+#mine .dh{background:var(--turquesa)}
+.pill svg,.minebtn svg{flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}
+button.pill{cursor:pointer;background:#fff}
+.save[aria-pressed=true]{background:var(--turquesa)}.save[aria-pressed=true]:hover{background:var(--turquesa)}
+.save[aria-pressed=true] svg{fill:currentColor}
+.minebtn{position:fixed;right:max(16px,calc(50vw - 604px));bottom:18px;z-index:1100;display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:10px 20px;border:2px solid var(--noche);border-radius:999px;background:var(--turquesa);color:var(--noche);font:600 16px/1.2 var(--display);cursor:pointer;transition:transform .15s}
+.minebtn[hidden]{display:none}.minebtn:hover{transform:translateY(-2px)}
+.minebtn b{display:grid;place-items:center;min-width:28px;height:28px;padding:0 6px;border-radius:999px;background:var(--noche);color:#fff;font:700 16px/1 var(--mono)}
+#mine .hl .lnk{justify-self:start;grid-column:1/-1;padding:4px 0}
+#mine .hl small:empty{display:none}
+#mine .btns{margin-top:20px;gap:10px}
+a.btn{display:inline-flex;align-items:center;text-decoration:none}
+.miss{padding:10px 14px;background:var(--lila);font:400 17px/1.45 var(--serif)}
+.where,.foot,.lnk,.ima .de,.rel span,.hnav button,.filters label>span{font-size:16px}
+.where,.ima .de,.rel span,.filters label>span,form.prop label,form.prop fieldset{letter-spacing:.05em}
+form.prop label,form.prop fieldset{font-size:16px}
+.filters .chk span{text-transform:none;letter-spacing:0;font-weight:400;white-space:nowrap}
+.filters .f-q{align-self:start}.filters{align-items:start}.filters .chk{margin-top:33px}
+.filters small{font:400 16px/1.4 var(--serif);color:var(--mute)}
+.lgd{display:flex;flex-wrap:wrap;gap:4px 22px;margin:8px 0 0}
+.lgd>span{display:inline-flex;align-items:center;gap:8px}
+.city{width:0!important;height:0!important}.city span{position:absolute;white-space:nowrap}
+.city .c-n{transform:translate(-50%,-40px)}.city .c-s{transform:translate(-50%,16px)}.city .c-e{transform:translate(30px,2px)}.city .c-w{transform:translate(calc(-100% - 28px),-22px)}
+.gaps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:0 0 28px}
+.gaps div{border:2px solid var(--noche);background:#fff;padding:16px 20px 0;display:grid;gap:4px}
+.gaps dt{font:400 16px var(--mono)}.gaps dd{margin:0;font:700 2.6rem/1 var(--display);color:var(--violeta)}.gaps small{font:400 16px var(--mono);color:var(--mute)}
+.gaps i{height:10px;background:var(--fucsia);margin:12px 0 0 -20px}
+.asklang{margin-bottom:10px}
+.asks li{grid-template-columns:1fr;gap:6px;border-color:var(--noche)}.asks small{font-size:17px}.asks .btns{margin-top:6px}
+#sheet{display:none}
+@media print{
+ html.printing body>*{display:none!important}
+ html.printing #sheet{display:block!important;color:#1A0B3D;background:#fff;font:11.5pt/1.4 var(--serif)}
+ html.printing body{background:#fff}
+ #sheet header{display:flex;align-items:center;justify-content:space-between;border-bottom:2px solid #1A0B3D;padding-bottom:4mm;background:none}
+ #sheet header svg{width:42mm;height:7mm}#sheet h1{font-size:18pt}
+ #sheet ul{list-style:none;margin:0;padding:0}#sheet li{break-inside:avoid;padding:3.5mm 0;border-bottom:1px solid #1A0B3D}
+ #sheet h2{font-size:12.5pt;margin:0 0 1mm}#sheet p{margin:0 0 1mm}#sheet li b{font:700 13pt var(--mono)}
+ #sheet footer{background:none;color:inherit;font-size:10pt;padding:5mm 0 0}#sheet footer img{height:12mm;margin:2mm 6mm 0 0}
+}
+@media(max-width:760px){
+ .top .wrap{grid-template-areas:"brand langs" "help exit" "title title" "copy copy"}
+ .top .exitbtn{grid-area:exit;padding:10px 14px}.top:not(:has(.exitbtn:not([hidden]))) .wrap{grid-template-areas:"brand langs" "help help" "title title" "copy copy"}
+ .helpbtn{font-size:14px;padding-inline:14px}
+ .filters .chk{margin-top:0;align-self:end}
+ .gaps{grid-template-columns:1fr}
+ .minebtn{right:14px;bottom:14px}
+ .lgd{flex-direction:column}
+ #mine .btns .btn{flex:1 1 100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){.minebtn:hover{transform:none}}
+nav.tabs a[hidden]{display:none}
+.helpbtn i{flex:none}
+@media(min-width:1000px){.top .acts{flex-wrap:nowrap;justify-self:end;width:max-content}.helpbtn{white-space:nowrap}}
+@media(max-width:900px){.city .c-x{display:none}}
+#sheet header svg{--lw:#5527E8;--lt:#1A0B3D}
+@media(max-width:760px){.lgd{align-items:flex-start}footer{padding-bottom:96px}}
 </style>
 </body>
 </html>

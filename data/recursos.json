@@ -1,6 +1,6 @@
 {
- "version": "1.2",
- "actualizado": "2026-12-23",
+ "version": "2.0",
+ "actualizado": "2026-12-24",
  "nota": "Datos públicos del Mapa vivo de recursos de Mareas.",
  "ambitos": {
   "tarragona": {
@@ -142,7 +142,11 @@
    "contacto": {
     "tel": "112"
    },
-   "horario": "24 h",
+   "horario": {
+    "es": "24 h",
+    "ca": "24 h",
+    "en": "24 hours"
+   },
    "fuente": "https://beteve.cat/societat/que-fer-violencia-genere-telefons-whatsapp/",
    "comprobado": "2026-12-19",
    "origen": "ampliacion",
@@ -174,7 +178,11 @@
     "email": "016-online@igualdad.gob.es",
     "web": "https://violenciagenero.igualdad.gob.es/"
    },
-   "horario": "24 h",
+   "horario": {
+    "es": "24 h",
+    "ca": "24 h",
+    "en": "24 hours"
+   },
    "fuente": "https://violenciagenero.igualdad.gob.es/",
    "comprobado": "2026-12-16",
    "origen": "transcripcion",
@@ -204,7 +212,11 @@
     "tel": "900 900 120",
     "email": "900900120@gencat.cat"
    },
-   "horario": "24 h, 365 días",
+   "horario": {
+    "es": "24 h, 365 días",
+    "ca": "24 h, 365 dies",
+    "en": "24 hours, 365 days"
+   },
    "fuente": "https://www.3cat.cat/3catinfo/on-demanar-ajuda-si-es-pateix-violencia-masclista/noticia/2906284/",
    "comprobado": "2026-12-19",
    "origen": "transcripcion",
@@ -234,7 +246,11 @@
     "whatsapp": "601 001 122",
     "email": "mossos.atenciovictimes@gencat.cat"
    },
-   "horario": "24 h",
+   "horario": {
+    "es": "24 h",
+    "ca": "24 h",
+    "en": "24 hours"
+   },
    "fuente": "https://ajuntament.barcelona.cat/dones/sites/default/files/documents/guia_del_bon_tracte_gracia_2025_v3_0.pdf",
    "comprobado": "2026-12-19",
    "origen": "ampliacion",
@@ -268,7 +284,11 @@
     "email": "atencio.siedigital.igualtat@gencat.cat",
     "web": "https://siedigital.gencat.cat/es/"
    },
-   "horario": "L–J 9–19 h · V 9–15 h · presencial con cita",
+   "horario": {
+    "es": "L–J 9–19 h · V 9–15 h · presencial con cita",
+    "ca": "dl–dj 9–19 h · dv 9–15 h · presencial amb cita",
+    "en": "Mon–Thu 9–19 h · Fri 9–15 h · in person by appointment"
+   },
    "fuente": "https://siedigital.gencat.cat/en/",
    "comprobado": "2026-12-19",
    "origen": "transcripcion",
@@ -306,7 +326,11 @@
     "email": "atencio@fembloc.cat",
     "web": "https://fembloc.cat/"
    },
-   "horario": "L, M y J 10–19 h",
+   "horario": {
+    "es": "L, M y J 10–19 h",
+    "ca": "dl, dt i dj 10–19 h",
+    "en": "Mon, Tue and Thu 10–19 h"
+   },
    "fuente": "https://fembloc.cat/",
    "comprobado": "2026-12-19",
    "origen": "transcripcion",
@@ -337,7 +361,11 @@
     "whatsapp": "900 116 117",
     "otros": "Telegram @INCIBE017"
    },
-   "horario": "8–23 h",
+   "horario": {
+    "es": "8–23 h",
+    "ca": "8–23 h",
+    "en": "8–23 h"
+   },
    "fuente": "https://www.incibe.es/",
    "comprobado": "2026-12-16",
    "origen": "ampliacion",
@@ -372,7 +400,11 @@
    "contacto": {
     "tel": "900 703 030"
    },
-   "horario": "24 h, 365 días",
+   "horario": {
+    "es": "24 h, 365 días",
+    "ca": "24 h, 365 dies",
+    "en": "24 hours, 365 days"
+   },
    "fuente": "https://ajuntament.barcelona.cat/lescorts/ca/coneixeu-el-districte/feminismes-i-lgtbi/noticies/serveis-per-prevenir-detectar-i-abordar-els-casos-dlgtbifobia-1526431",
    "comprobado": "2026-12-19",
    "origen": "ampliacion",
@@ -402,7 +434,11 @@
     "tel": "900 922 357",
     "web": "https://ajuntament.barcelona.cat/dones/en/bcn-antimasclista"
    },
-   "horario": "Teléfono L–V 9–14 h y L–J 16–19 h · urgencias sin cita L–V 9–13 h",
+   "horario": {
+    "es": "Teléfono L–V 9–14 h y L–J 16–19 h · urgencias sin cita L–V 9–13 h",
+    "ca": "Telèfon dl–dv 9–14 h i dl–dj 16–19 h · urgències sense cita dl–dv 9–13 h",
+    "en": "Phone Mon–Fri 9–14 h and Mon–Thu 16–19 h · walk-in emergencies Mon–Fri 9–13 h"
+   },
    "fuente": "https://naciodigital.cat/societat/barcelona-lliure-de-violencies-masclistes.html",
    "comprobado": "2026-12-19",
    "origen": "ampliacion",
@@ -460,7 +496,11 @@
    "contacto": {
     "web": "https://tramits.gencat.cat/es/tramits/tramits-temes/22628-Denuncia-per-discriminacio"
    },
-   "horario": "Online en cualquier momento · presencial con cita",
+   "horario": {
+    "es": "Online en cualquier momento · presencial con cita",
+    "ca": "En línia en qualsevol moment · presencial amb cita",
+    "en": "Online any time · in person by appointment"
+   },
    "fuente": "https://tramits.gencat.cat/es/tramits/tramits-temes/22628-Denuncia-per-discriminacio",
    "comprobado": "2026-12-19",
    "origen": "ampliacion",
@@ -533,7 +573,11 @@
     "instagram": "palantemujeres",
     "web": "https://guia.barcelona.cat/en/detall/mujeres-pa-lante-s-c-c-l_99400324480.html"
    },
-   "horario": "L–V 10–17 h",
+   "horario": {
+    "es": "L–V 10–17 h",
+    "ca": "dl–dv 10–17 h",
+    "en": "Mon–Fri 10–17 h"
+   },
    "fuente": "https://barcelona.cat/ciutatcuidadora/es/detail/99400324480",
    "comprobado": "2026-12-19",
    "origen": "pizarra"
@@ -558,7 +602,11 @@
    "ambito": "barcelona",
    "lugar": "Barcelona",
    "gratuito": "no consta",
-   "papeles": "Conexus pedía permiso de residencia o estatuto de refugiada en ediciones anteriores",
+   "papeles": {
+    "es": "Conexus pedía permiso de residencia o estatuto de refugio en ediciones anteriores",
+    "ca": "Conexus demanava permís de residència o estatut de refugi en edicions anteriors",
+    "en": "Conexus required a residence permit or refugee status in past editions"
+   },
    "contacto": {
     "web": "https://singa-espana.com/",
     "instagram": "singa_espana"
@@ -634,7 +682,12 @@
    "horario": "",
    "fuente": "https://ajuntament.barcelona.cat/santmarti/ca/detall/99400497858",
    "comprobado": "2026-12-19",
-   "origen": "pizarra"
+   "origen": "pizarra",
+   "gratisNota": {
+    "es": "Entrada gratuita para quien forma parte del club (apuntarse es gratis)",
+    "ca": "Entrada gratuïta per a qui forma part del club (apuntar-s'hi és gratis)",
+    "en": "Free entry for club members (joining is free)"
+   }
   },
   {
    "id": "b-caladona",
@@ -665,7 +718,11 @@
     "web": "https://caladona.org",
     "otros": "C. Ripoll, 25"
    },
-   "horario": "Secretaría L–V 11–14 h y 16–20 h",
+   "horario": {
+    "es": "Secretaría L–V 11–14 h y 16–20 h",
+    "ca": "Secretaria dl–dv 11–14 h i 16–20 h",
+    "en": "Office Mon–Fri 11–14 h and 16–20 h"
+   },
    "fuente": "https://ajuntament.barcelona.cat/memoriademocratica/en/detail/ca-la-dona_97027174315",
    "comprobado": "2026-12-19",
    "origen": "pizarra"
@@ -762,7 +819,11 @@
     "email": "ond@bcn.cat",
     "web": "https://ajuntament.barcelona.cat/oficina-no-discriminacio"
    },
-   "horario": "L y V 9–14 h · M, X y J 9–20 h",
+   "horario": {
+    "es": "L y V 9–14 h · M, X y J 9–20 h",
+    "ca": "dl i dv 9–14 h · dt, dc i dj 9–20 h",
+    "en": "Mon and Fri 9–14 h · Tue, Wed and Thu 9–20 h"
+   },
    "fuente": "https://medicosdelmundo.org/app/uploads/2024/12/DIRECTORIO-DELITOS-DE-ODIO-CATALUNYA-CAT-OK.pdf",
    "comprobado": "2026-12-19",
    "origen": "ampliacion"
@@ -953,7 +1014,11 @@
     "email": "cjb@cjb.cat",
     "web": "https://www.cjb.cat/"
    },
-   "horario": "Teléfono L–J 10–14 h · WhatsApp L–V 10–14 h",
+   "horario": {
+    "es": "Teléfono L–J 10–14 h · WhatsApp L–V 10–14 h",
+    "ca": "Telèfon dl–dj 10–14 h · WhatsApp dl–dv 10–14 h",
+    "en": "Phone Mon–Thu 10–14 h · WhatsApp Mon–Fri 10–14 h"
+   },
    "fuente": "https://www.cjb.cat/",
    "comprobado": "2026-12-19",
    "origen": "transcripcion"
@@ -1051,7 +1116,11 @@
     "email": "sai@tarragona.cat",
     "instagram": "sai.tarragona"
    },
-   "horario": "L y X 9–14 h · lunes por la tarde con cita",
+   "horario": {
+    "es": "L y X 9–14 h · lunes por la tarde con cita",
+    "ca": "dl i dc 9–14 h · dilluns a la tarda amb cita",
+    "en": "Mon and Wed 9–14 h · Monday afternoons by appointment"
+   },
    "fuente": "https://www.tarragona.cat/serveis-a-la-persona/fitxers/fitxers-dones/altres/xarxa-que-abraca",
    "comprobado": "2026-12-19",
    "origen": "ampliacion",
@@ -1158,7 +1227,11 @@
     "email": "associaciondemujerestarragona@gmail.com",
     "instagram": "asociaciodedonesafricanes"
    },
-   "horario": "M 16–18 h · X 17–19 h · J 9–12 h",
+   "horario": {
+    "es": "M 16–18 h · X 17–19 h · J 9–12 h",
+    "ca": "dt 16–18 h · dc 17–19 h · dj 9–12 h",
+    "en": "Tue 16–18 h · Wed 17–19 h · Thu 9–12 h"
+   },
    "fuente": "https://www.tarragona.cat/serveis-a-la-persona/fitxers/fitxers-dones/altres/xarxa-que-abraca",
    "comprobado": "2026-12-19",
    "origen": "ampliacion"
@@ -1195,7 +1268,12 @@
    "horario": "",
    "fuente": "https://www.tarragona.cat/serveis-a-la-persona/fitxers/fitxers-dones/altres/xarxa-que-abraca",
    "comprobado": "2026-12-19",
-   "origen": "ampliacion"
+   "origen": "ampliacion",
+   "gratisNota": {
+    "es": "Asesoría jurídica gratuita",
+    "ca": "Assessoria jurídica gratuïta",
+    "en": "Free legal advice"
+   }
   },
   {
    "id": "t-heroines",
@@ -1297,7 +1375,11 @@
     "email": "info@logostgn.cat",
     "web": "https://www.logostgn.cat"
    },
-   "horario": "M y J 17:30–20 h",
+   "horario": {
+    "es": "M y J 17:30–20 h",
+    "ca": "dt i dj 17:30–20 h",
+    "en": "Tue and Thu 17:30–20 h"
+   },
    "fuente": "https://www.tarragona.cat/serveis-a-la-persona/fitxers/fitxers-dones/altres/xarxa-que-abraca",
    "comprobado": "2026-12-19",
    "origen": "ampliacion"
@@ -1366,7 +1448,11 @@
     "email": "TARRAGONA1@CCOO.cat",
     "web": "https://www.ccoo.cat/tarragona/contacta"
    },
-   "horario": "L–V 8:30–14:30 h y 15:30–19 h",
+   "horario": {
+    "es": "L–V 8:30–14:30 h y 15:30–19 h",
+    "ca": "dl–dv 8:30–14:30 h i 15:30–19 h",
+    "en": "Mon–Fri 8:30–14:30 h and 15:30–19 h"
+   },
    "fuente": "https://www.tarragona.cat/serveis-a-la-persona/fitxers/fitxers-dones/altres/xarxa-que-abraca",
    "comprobado": "2026-12-19",
    "origen": "ampliacion"
@@ -1564,7 +1650,11 @@
     "email": "tarragones@ocelldefoctac.org",
     "instagram": "ocelldefoctac"
    },
-   "horario": "M y J 16:30–19 h",
+   "horario": {
+    "es": "M y J 16:30–19 h",
+    "ca": "dt i dj 16:30–19 h",
+    "en": "Tue and Thu 16:30–19 h"
+   },
    "fuente": "https://www.tarragona.cat/serveis-a-la-persona/fitxers/fitxers-dones/altres/xarxa-que-abraca",
    "comprobado": "2026-12-19",
    "origen": "ampliacion"
@@ -1664,7 +1754,11 @@
     "email": "dodepittarragona@gmail.com",
     "instagram": "dodepit"
    },
-   "horario": "Viernes por la tarde durante el curso escolar",
+   "horario": {
+    "es": "Viernes por la tarde durante el curso escolar",
+    "ca": "Divendres a la tarda durant el curs escolar",
+    "en": "Friday afternoons during the school year"
+   },
    "fuente": "https://www.tarragona.cat/serveis-a-la-persona/fitxers/fitxers-dones/altres/xarxa-que-abraca",
    "comprobado": "2026-12-19",
    "origen": "ampliacion"
@@ -1754,7 +1848,12 @@
    "horario": "",
    "fuente": "https://mujeresnegrasquecambiaronelmundo.es",
    "comprobado": "2026-12-19",
-   "origen": "pizarra"
+   "origen": "pizarra",
+   "gratisNota": {
+    "es": "Libros de pago; redes gratuitas",
+    "ca": "Llibres de pagament; xarxes gratuïtes",
+    "en": "Books for sale; free social media"
+   }
   },
   {
    "id": "o-radioambulante",
@@ -2146,7 +2245,11 @@
    "contacto": {
     "tel": "900 58 08 88"
    },
-   "horario": "24 h, 365 días",
+   "horario": {
+    "es": "24 h, 365 días",
+    "ca": "24 h, 365 dies",
+    "en": "24 hours, 365 days"
+   },
    "fuente": "https://www.valencia.es/cas/igualdad/mujeres-e-igualdad/contacto",
    "comprobado": "2026-12-19",
    "origen": "ampliacion",
@@ -2175,7 +2278,11 @@
    "contacto": {
     "tel": "900 200 999"
    },
-   "horario": "24 h, 365 días",
+   "horario": {
+    "es": "24 h, 365 días",
+    "ca": "24 h, 365 dies",
+    "en": "24 hours, 365 days"
+   },
    "fuente": "https://www.juntadeandalucia.es/institutodelamujer/index.php/2013-08-08-10-31-21/servicios-especializados-en-violencia-de-genero/telefono-900-atencion",
    "comprobado": "2026-12-19",
    "origen": "ampliacion",
@@ -2263,7 +2370,11 @@
    "contacto": {
     "web": "https://www.accessnow.org/help/"
    },
-   "horario": "24 h, 365 días",
+   "horario": {
+    "es": "24 h, 365 días",
+    "ca": "24 h, 365 dies",
+    "en": "24 hours, 365 days"
+   },
    "fuente": "https://www.accessnow.org/help/helpline-faq/",
    "comprobado": "2026-12-19",
    "origen": "ampliacion",
@@ -2343,7 +2454,11 @@
    "lugar": "",
    "gratuito": "sí",
    "papeles": "no consta",
-   "horario": "24 h, 365 días",
+   "horario": {
+    "es": "24 h, 365 días",
+    "ca": "24 h, 365 dies",
+    "en": "24 hours, 365 days"
+   },
    "comprobado": "2026-12-19",
    "origen": "ampliacion",
    "id": "l-024",
@@ -2373,7 +2488,11 @@
    "lugar": "",
    "gratuito": "no consta",
    "papeles": "no consta",
-   "horario": "24 h, 365 días",
+   "horario": {
+    "es": "24 h, 365 días",
+    "ca": "24 h, 365 dies",
+    "en": "24 hours, 365 days"
+   },
    "comprobado": "2026-12-19",
    "origen": "ampliacion",
    "id": "l-061",
@@ -3064,7 +3183,8 @@
     "burocra",
     "paperwork",
     "registro",
-    "certificado"
+    "certificado",
+    "homolog"
    ],
    "recursos": [
     "b-saier",
@@ -3086,7 +3206,9 @@
     "juici",
     "juridic",
     "asesoria",
-    "assessoria"
+    "assessoria",
+    "advocat",
+    "advocac"
    ],
    "recursos": [
     "b-saier",
@@ -3166,7 +3288,10 @@
     "duelo",
     "agobi",
     "panico",
-    "panic"
+    "panic",
+    "anxiet",
+    "psicoleg",
+    "solitud"
    ],
    "recursos": [
     "l-061",
@@ -3216,7 +3341,9 @@
     "preservativ",
     "condom",
     "regla",
-    "menstru"
+    "menstru",
+    "avort",
+    "condon"
    ],
    "recursos": [
     "s-assir",
@@ -3337,7 +3464,10 @@
     "atur",
     "curricul",
     "cv",
-    "laboral"
+    "laboral",
+    "nomina",
+    "fired",
+    "unemploy"
    ],
    "recursos": [
     "b-sindillar",
@@ -3404,7 +3534,8 @@
     "miedo",
     "pes",
     "por",
-    "control"
+    "control",
+    "maltract"
    ],
    "recursos": [
     "l-112",
@@ -3485,7 +3616,10 @@
     "xenophob",
     "negra",
     "gitan",
-    "gitana"
+    "gitana",
+    "islamofob",
+    "musulman",
+    "islam"
    ],
    "recursos": [
     "l-021",
@@ -3514,7 +3648,8 @@
     "homosex",
     "homofob",
     "transfob",
-    "binari"
+    "binari",
+    "hormon"
    ],
    "recursos": [
     "l-028",
@@ -3587,7 +3722,11 @@
     "family",
     "maternid",
     "maternit",
-    "parenting"
+    "parenting",
+    "nino",
+    "nina",
+    "nens",
+    "guarderia"
    ],
    "recursos": [
     "t-dodepit",
